@@ -1,148 +1,148 @@
 {
- "aggiornato": "2026-11-30T15:02:06.921431+00:00",
+ "aggiornato": "2026-12-01T06:35:00.098563+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Garlasco, la procura chiede la revisione della sentenza di condanna di Alberto Stasi. 'Nuovi elementi per un'assoluzione'",
-    "descrizione": "Indagati Sempio, il padre, e tre ex legali per presunta corruzione nel caso del delitto di Chiara Poggi, si cercano prove su presunti passaggi di denaro. Indagato anche Sapone, l'ex luogotenente dei Cc. In tutto gli inqu",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/tg1-perquisizioni-nelle-abitazioni-degli-ex-legali-di-andrea-sempio-_3925b9da-766a-4745-8836-0540f8715cd3.html",
-    "ora": "30/11 14:49",
-    "ts": 1796050149.0
+    "titolo": "++ Eisenkot parla per la prima volta con Trump, auspica di lavorare presto insieme ++",
+    "descrizione": "Lo comunica il suo partito, dicusso anche di Iran e Hamas",
+    "link": "https://www.ansa.it/sito/notizie/flash/2026/12/01/eisenkot-parla-per-la-prima-volta-con-trump-auspica-di-lavorare-presto_43d8d85f-7eea-4917-9be1-2e5feacf0baf.html",
+    "ora": "01/12 06:17",
+    "ts": 1796105830.0
+   },
+   {
+    "titolo": "Monossido in un locale, un morto e 11 feriti nel Bolognese",
+    "descrizione": "A San Lazzaro, intossicati anche quattro sanitari, nessuno è grave",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/monossido-in-un-locale-un-morto-e-feriti-nel-bolognese_fcd49e8e-e802-4136-b736-8c10061d62c9.html",
+    "ora": "30/11 23:39",
+    "ts": 1796081976.0
+   },
+   {
+    "titolo": "Giudice Usa sospende la fucilazione del killer di Fort Hood",
+    "descrizione": "La decisione è temporanea",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/giudice-usa-sospende-la-fucilazione-del-killer-di-fort-hood_344032ac-d68c-4b09-bae3-22c4db70a98e.html",
+    "ora": "30/11 22:45",
+    "ts": 1796078732.0
+   },
+   {
+    "titolo": "Trump avverte Netanyahu: 'Non attacchi l'Iran prima del nuovo governo'",
+    "descrizione": "Bibi si scatena, manifestazione davanti alla Knesset contro governo sostenuto dagli arabi",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/trump-avverte-netanyahu-non-attacchi-liran-prima-del-nuovo-governo_77e4b56d-8a84-4ee4-8f0d-430c218dd2bb.html",
+    "ora": "30/11 22:32",
+    "ts": 1796077968.0
+   },
+   {
+    "titolo": "Serie A: il Milan batte il Cagliari 1-0",
+    "descrizione": "Rabiot segna in avvio, i rossoneri tornano al quarto posto",
+    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/30/serie-a-il-milan-batte-il-cagliari-1-0_e790d5bb-f711-433d-bb8a-f40ffff405a8.html",
+    "ora": "30/11 22:15",
+    "ts": 1796076903.0
+   },
+   {
+    "titolo": "Garlasco, la procura generale chiede la revisione: 'Cinque elementi scagionano Stasi'",
+    "descrizione": "Anche la difesa presenta istanza per azzerare la condanna. I Poggi, colpevole resta Alberto",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/garlasco-la-procura-generale-chiede-la-revisione-cinque-elementi-scagionano-stasi_3925b9da-766a-4745-8836-0540f8715cd3.html",
+    "ora": "30/11 20:57",
+    "ts": 1796072257.0
+   },
+   {
+    "titolo": "Spagna: Sanchez lascia la guida del Psoe e il Parlamento, Pp e Vox scaldano i motori",
+    "descrizione": "Feijoo e Abascal sondano l'alleanza. Resa dei conti nelle sinistre",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/la-spagna-vira-a-destra-sanchez-si-dimette-da-segretario-del-psoe-e-da-deputato-saro_e41c1862-04f9-41a9-b40b-943413160914.html",
+    "ora": "30/11 20:52",
+    "ts": 1796071943.0
    },
    {
     "titolo": "A Torino la terza edizione del DisFestival",
-    "descrizione": "Lunedì 30 novembre la quarta edizione del premio Paolo Osiride Ferrero. La diretta alle 17:45",
-    "link": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/11/28/a-torino-la-terza-edizione-del-disfestival_a1f02b11-0e9a-417f-8805-df0e53942fb9.html",
-    "ora": "30/11 14:48",
-    "ts": 1796050102.0
+    "descrizione": "La quarta edizione del premio Paolo Osiride Ferrero. Il video",
+    "link": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/11/30/a-torino-la-terza-edizione-del-disfestival_a1f02b11-0e9a-417f-8805-df0e53942fb9.html",
+    "ora": "30/11 20:25",
+    "ts": 1796070328.0
    },
    {
-    "titolo": "A Roma i funerali solenni di De Gennaro con Mattarella. Il vescovo nell'omelia: 'La libertà si ottiene solo con la verità'",
-    "descrizione": "'Lui dedito a difendere le istituzioni e fedele alla Repubblica'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/oggi-a-roma-i-funerali-di-de-gennaro_baf21557-8251-49df-9585-84a4a426a838.html",
-    "ora": "30/11 14:48",
-    "ts": 1796050092.0
+    "titolo": "Affondo della Bce sulla manovra: 'Con la stretta sulle banche rischi per l'economia'",
+    "descrizione": "Alert anche sullo spalma-crediti. Interlocuzioni in corso fra il governo e l'Abi",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html",
+    "ora": "30/11 20:20",
+    "ts": 1796070056.0
    },
    {
-    "titolo": "Meloni riceve Merz: 'Favorevoli a coinvolgere la Germania nel progetto Gcap'",
-    "descrizione": "'Da Italia e Germania dipende la competitività dell'industria europea. Tanto da fare sul bilancio Ue, tempi non più importanti del merito'",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-riceve-merz-favorevoli-a-coinvolgere-la-germania-nel-progetto-gcap_ae020a9f-1702-436a-9bcb-fa48f9ef8f47.html",
-    "ora": "30/11 14:47",
-    "ts": 1796050039.0
-   },
-   {
-    "titolo": "Garlasco, la procuratrice di Milano: 'Nuovi elementi possono portare all'assoluzione di Stasi'",
-    "descrizione": "“La Corte d'Appello di Brescia controlli requisiti di gravità sulla base dei nuovi elementi\"",
-    "link": "https://www.ansa.it/sito/videogallery/italia/2026/11/30/garlasco-la-procuratrice-di-milano-nuovi-elementi-possono-portare-allassoluzione-di-stasi_473fa462-e105-4721-9980-f20ff9a7b022.html",
-    "ora": "30/11 14:43",
-    "ts": 1796049806.0
-   },
-   {
-    "titolo": "Teheran contesta la presenza dei due italiani nella base attaccata in Kuwait",
-    "descrizione": "Baghaei: 'L'attacco è stata un'operazione sotto falsa bandiera per incriminarci'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/teheran-contesta-la-presenza-dei-2-italiani-nella-base-attaccata-in-kuwait_9cfa9fbf-e033-45c2-bb16-4dbc92113c30.html",
-    "ora": "30/11 14:38",
-    "ts": 1796049535.0
-   },
-   {
-    "titolo": "Nuova condanna per Sarkozy per il caso dei fondi libici",
-    "descrizione": "'Patto di corruzione', confermata in appello l'associazione per delinquere",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/giudici-confermano-in-appello-lassociazione-per-delinquere-a-sarkozy_9207d6a5-951e-4063-9dde-bd451bcfba24.html",
-    "ora": "30/11 14:14",
-    "ts": 1796048057.0
-   },
-   {
-    "titolo": "Gozzi (Federacciai): 'La siderurgia italiana sarà ferma sino al 15 gennaio'",
-    "descrizione": "'L'obiettivo dell'1% di incremento del Pil con questa fermata probabilmente salta'",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/gozzi-federacciai-siderurgia-italiana-ferma-sino-al-15-gennaio_169a0cb0-c93f-43d1-9b3c-f37d8556f14d.html",
-    "ora": "30/11 14:03",
-    "ts": 1796047382.0
-   },
-   {
-    "titolo": "Aids, l'allarme degli infettivologi: 'No ai tagli al Fondo Globale o si rischia la ripresa dell'epidemia'",
-    "descrizione": "Da Roma forniti 150 milioni per 2026-2028 rispetto a 185 milioni del triennio precedente",
-    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/aids-infettivologi-no-a-tagli-fondo-globale-o-si-rischia-ripresa-epidemia_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
-    "ora": "30/11 13:44",
-    "ts": 1796046282.0
-   },
-   {
-    "titolo": "Avvocato italiano spara alla moglie e si suicida a Miami, lei è grave",
-    "descrizione": "Ferito anche un amico della donna",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/avvocato-italiano-spara-alla-moglie-e-si-suicida-a-miami-lei-e-grave_d3f83031-993f-4507-8b5c-2da6dbb35868.html",
-    "ora": "30/11 13:43",
-    "ts": 1796046235.0
+    "titolo": "Il Papa convoca il suo terzo concistoro, dal 22 al 25 febbraio",
+    "descrizione": "Partita la lettera del Decano del collegio cardinalizio ma non ci saranno nuove berrette",
+    "link": "https://www.ansa.it/vaticano/notizie/2026/11/30/il-papa-convoca-il-suo-terzo-concistoro-dal-22-al-25-febbraio_d5462b96-c629-4483-830f-c6112444f862.html",
+    "ora": "30/11 20:15",
+    "ts": 1796069730.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Garlasco, la procura chiede la revisione della sentenza di condanna di Alberto Stasi. 'Nuovi elementi per un'assoluzione'",
-    "descrizione": "Indagati Sempio, il padre, e tre ex legali per presunta corruzione nel caso del delitto di Chiara Poggi, si cercano prove su presunti passaggi di denaro. Indagato anche Sapone, l'ex luogotenente dei Cc. In tutto gli inqu",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/tg1-perquisizioni-nelle-abitazioni-degli-ex-legali-di-andrea-sempio-_3925b9da-766a-4745-8836-0540f8715cd3.html",
-    "ora": "30/11 14:49",
-    "ts": 1796050149.0
+    "titolo": "Cold case di 'ndrangheta, arrestati presunti autori di cinque omicidi",
+    "descrizione": "Delitti commessi tra il 2003 e il 2008 tra la Calabria e Arezzo in scontro tra cosche",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/cold-case-di-ndrangheta-arrestati-presunti-autori-di-cinque-omicidi_468a81fe-ba1e-46a4-b7df-332fc77a954e.html",
+    "ora": "01/12 06:25",
+    "ts": 1796106345.0
    },
    {
-    "titolo": "A Roma i funerali solenni di De Gennaro con Mattarella. Il vescovo nell'omelia: 'La libertà si ottiene solo con la verità'",
-    "descrizione": "'Lui dedito a difendere le istituzioni e fedele alla Repubblica'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/oggi-a-roma-i-funerali-di-de-gennaro_baf21557-8251-49df-9585-84a4a426a838.html",
-    "ora": "30/11 14:48",
-    "ts": 1796050092.0
+    "titolo": "Ricettazione e riciclaggio di veicoli rubati, arresti nel Foggiano",
+    "descrizione": "Sono 16 le misure cautelari eseguite dai carabinieri. In corso perquisizioni",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/ricettazione-e-riciclaggio-di-veicoli-rubati-arresti-nel-foggiano_8635993f-435b-4afc-ad7d-3486fdc00505.html",
+    "ora": "01/12 06:18",
+    "ts": 1796105923.0
    },
    {
-    "titolo": "Pisani: 'Caro capo, ci hai insegnato il valore del silenzio. L'indagine un punto di rottura'",
-    "descrizione": "Il numero uno della polizia dal pulpito ai funerali di De Gennaro, 30 secondi di applausi in chiesa",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/pisani-caro-capo-ci-hai-insegnato-il-valore-del-silenzio.-lindagine-un-punto_08f79172-cc2c-4044-8790-8bb2f1d19f25.html",
-    "ora": "30/11 14:36",
-    "ts": 1796049414.0
+    "titolo": "Monossido in un locale, un morto e 11 feriti nel Bolognese",
+    "descrizione": "A San Lazzaro, intossicati anche quattro sanitari, nessuno è grave",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/monossido-in-un-locale-un-morto-e-feriti-nel-bolognese_fcd49e8e-e802-4136-b736-8c10061d62c9.html",
+    "ora": "30/11 23:39",
+    "ts": 1796081976.0
    },
    {
-    "titolo": "Sarà effettuata l'autopsia sul corpo di Michelle",
-    "descrizione": "Dopo i funerali la Procura di Nola ha disposto il sequestro della salma della 14enne",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/sara-effettuata-lautopsia-sul-corpo-di-michelle_138b6f8e-b8d0-4594-973d-c8cbbdf53cc9.html",
-    "ora": "30/11 14:27",
-    "ts": 1796048848.0
+    "titolo": "Monossido in un locale, un morto e feriti nel Bolognese",
+    "descrizione": "A San Lazzaro, la vittima era un socio dell'attività",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/monossido-in-un-locale-un-morto-e-feriti-nel-bolognese_a1917d6f-1e7b-4317-b510-b4e09931cfe4.html",
+    "ora": "30/11 23:29",
+    "ts": 1796081368.0
    },
    {
-    "titolo": "Avvocato italiano spara alla moglie e si suicida a Miami, lei è grave",
-    "descrizione": "Ferito anche un amico della donna",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/avvocato-italiano-spara-alla-moglie-e-si-suicida-a-miami-lei-e-grave_d3f83031-993f-4507-8b5c-2da6dbb35868.html",
-    "ora": "30/11 13:43",
-    "ts": 1796046235.0
+    "titolo": "Garlasco, la procura generale chiede la revisione: 'Cinque elementi scagionano Stasi'",
+    "descrizione": "Anche la difesa presenta istanza per azzerare la condanna. I Poggi, colpevole resta Alberto",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/garlasco-la-procura-generale-chiede-la-revisione-cinque-elementi-scagionano-stasi_3925b9da-766a-4745-8836-0540f8715cd3.html",
+    "ora": "30/11 20:57",
+    "ts": 1796072257.0
    },
    {
-    "titolo": "Omelia a funerali De Gennaro, 'la libertà si ottiene solo con la verità'",
-    "descrizione": "'Lui dedito a difendere le istituzioni e fedele alla Repubblica'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/omelia-a-funerali-de-gennaro-la-liberta-si-ottiene-solo-con-la-verita_13a2b8e6-51e2-4891-b371-5aa50a4b2f24.html",
-    "ora": "30/11 12:37",
-    "ts": 1796042220.0
+    "titolo": "Pensiero Solido, Premio Nazionale Comunicazione Costruttiva 2026",
+    "descrizione": "L'evento riguarda comunicare fiducia",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/pensiero-solido-premio-nazionale-comunicazione-costruttiva-2026_d9bde169-49a2-4cd1-8712-faba609bec0f.html",
+    "ora": "30/11 19:59",
+    "ts": 1796068788.0
    },
    {
-    "titolo": "Asaps, strage senza fine tra i pedoni con più di 400 vittime da inizio anno",
-    "descrizione": "Dodici solo nell'ultima settimana, novembre il mese più tragico con 49 morti",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/asaps-strage-senza-fine-tra-i-pedoni-con-piu-di-400-vittime_00223df4-5729-4460-b25b-25e716febd62.html",
-    "ora": "30/11 12:34",
-    "ts": 1796042075.0
+    "titolo": "Nel caso Hydra i pentiti salgono a 8, c'è anche Rosario Bonvissuto",
+    "descrizione": "Ritenuto uno degli esponenti del gruppo di Gela",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/nel-caso-hydra-i-pentiti-salgono-a-8-ce-anche-rosario-bonvissuto_875480aa-f327-477f-b8c9-299d2effbcb8.html",
+    "ora": "30/11 19:50",
+    "ts": 1796068225.0
    },
    {
-    "titolo": "Conducente Ncc arrestato per tentata violenza sessuale a Milano",
-    "descrizione": "Ragazza aggredita appena scaricata davanti a casa",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/conducente-ncc-arrestato-per-tentata-violenza-sessuale-a-milano_0fa11426-2243-441d-a66f-07f4034174e8.html",
-    "ora": "30/11 12:33",
-    "ts": 1796042036.0
+    "titolo": "I guai di Sempio, indagato con il padre e tre ex legali",
+    "descrizione": "Per l'ipotesi dei 45mila euro usati per velocizzare l'archiviazione del 2017",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/i-guai-di-sempio-indagato-con-il-padre-e-tre-ex-legali_7f480b10-cfb6-4525-984c-d1a5713bad22.html",
+    "ora": "30/11 19:43",
+    "ts": 1796067810.0
    },
    {
-    "titolo": "Due sorelle partoriscono lo stesso giorno, fiocco rosa e azzurro",
-    "descrizione": "Parti nell'unità di Ginecologia del Policlinico a Messina",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/due-sorelle-partoriscono-lo-stesso-giorno-fiocco-rosa-e-azzurro_0b6e9539-5cb0-4619-8361-944645cf9e64.html",
-    "ora": "30/11 12:33",
-    "ts": 1796041983.0
+    "titolo": "Dai tappetini al Dna sui pedali, 'nuove prove a favore di Stasi'",
+    "descrizione": "Il pg: 'Tra elementi che lo scagionano anomalie del Ris'. Processo revisione può durare mesi",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/dai-tappetini-al-dna-sui-pedali-nuove-prove-a-favore-di-stasi_21b5f7c6-558b-472a-8503-7e4c5295e1e3.html",
+    "ora": "30/11 19:13",
+    "ts": 1796066025.0
    },
    {
-    "titolo": "De Gennaro, il 2 dicembre vertice tra Procure alla Dna",
-    "descrizione": "Interessati i pm di Grosseto, Firenze e Caltanissetta",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/de-gennaro-il-2-dicembre-vertice-tra-procure-alla-dna_4f0822c9-e184-4cb3-9399-1acb7f9a7b9f.html",
-    "ora": "30/11 12:32",
-    "ts": 1796041960.0
+    "titolo": "L'addio a De Gennaro, 'la libertà si ottiene con la verità'",
+    "descrizione": "Funerali solenni a Roma con Mattarella. Pisani: 'Ci hai insegnato il silenzio, voleva serenità'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/laddio-a-de-gennaro-la-liberta-si-ottiene-con-la-verita_baf21557-8251-49df-9585-84a4a426a838.html",
+    "ora": "30/11 19:09",
+    "ts": 1796065743.0
    }
   ],
   "abruzzo": [
@@ -182,39 +182,39 @@
     "ts": 1795694146.0
    },
    {
-    "titolo": "Sanità, il 4 dicembre 'open day' delle Case della Comunità in Abruzzo",
-    "descrizione": "Nei primi 6 mesi dall'apertura sono state circa 200mila le prestazioni erogate nelle 4 Asl",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/11/30/sanita-il-4-dicembre-open-day-delle-case-della-comunita-in-abruzzo_5fc137e9-1459-4374-a377-5f989732dc7f.html",
-    "ora": "30/11 14:36",
-    "ts": 1796049398.0
+    "titolo": "Consiglio comunale L'Aquila approva variazione di bilancio da 87 milioni",
+    "descrizione": "Sindaco su ricostruzione, mai interrotto un cantiere per mancanza di risorse",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/11/30/consiglio-comunale-laquila-approva-variazione-di-bilancio-da-87-milioni_4a2c15d5-22ed-4fc2-b7c7-7b3e94d0754d.html",
+    "ora": "30/11 19:18",
+    "ts": 1796066298.0
    },
    {
-    "titolo": "Abi e Confindustria Abruzzo, 'prorogare il Fondo di garanzia per le Pmi'",
-    "descrizione": "Il richiamo ad un'alleanza strategica, 'L'economia dell'Abruzzo tiene'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/11/30/abi-e-confindustria-abruzzo-prorogare-il-fondo-di-garanzia-per-le-pmi_0f36852c-3727-40af-9540-b7841206b321.html",
-    "ora": "30/11 14:14",
-    "ts": 1796048082.0
+    "titolo": "Marsilio, 'in Abruzzo perdite idriche scese di dieci punti percentuali'",
+    "descrizione": "Ammontano a circa 400 milioni di euro le risorse messe a disposizione dei gestori",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/11/30/marsilio-in-abruzzo-perdite-idriche-scese-di-dieci-punti-percentuali_832ce222-0c1a-45c2-9616-d4a2fe75557f.html",
+    "ora": "30/11 18:54",
+    "ts": 1796064844.0
    },
    {
-    "titolo": "Scuola e volontariato, 700 studenti al porto turistico di Pescara",
-    "descrizione": "Mercoledì 2 esercitazioni di protezione civile e incontri con le associazioni locali",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/11/30/scuola-e-volontariato-700-studenti-al-porto-turistico-di-pescara_a9dfdf86-7875-42a3-9f3e-08ac91a6c678.html",
-    "ora": "30/11 14:12",
-    "ts": 1796047960.0
+    "titolo": "Lavoro, in Abruzzo 126.210 ingressi programmati nel 2026, +1,9%",
+    "descrizione": "In regione le previsioni delle imprese salgono dell'1,9% sul 2025",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/11/30/lavoro-in-abruzzo-126.210-ingressi-programmati-nel-2026-19_9bec1ad0-f67a-4ba2-a4d5-243a0b1b32b3.html",
+    "ora": "30/11 18:53",
+    "ts": 1796064839.0
    },
    {
-    "titolo": "Lavori per parcheggio, pioppo centenario abbattuto a Pescara tra le polemiche",
-    "descrizione": "Pd 'radici danneggiate da scavi. Danno diventato motivo per negare la tutela e abbatterlo'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/11/30/lavori-per-parcheggio-pioppo-centenario-abbattuto-a-pescara-tra-le-polemiche_df39a2b7-e7d2-41ba-83ac-3368987fed55.html",
-    "ora": "30/11 14:01",
-    "ts": 1796047282.0
+    "titolo": "Investì e uccise il fratello all'Aquila, condannato all'ergastolo",
+    "descrizione": "Riconosciuta la premeditazione, escluse le aggravanti della crudeltà e dei futili motivi",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/11/30/investi-e-uccise-il-fratello-allaquila-condannato-allergastolo_85b358b8-2b5f-4c61-a584-898438d831a2.html",
+    "ora": "30/11 18:53",
+    "ts": 1796064828.0
    },
    {
-    "titolo": "Musiche per film, torna il 'Mario Nascimbene Award', presiede Veronesi",
-    "descrizione": "Candidati devono comporre colonna sonora originale su sequenza di 5'. Bando scade il 6/12",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/11/30/musiche-per-film-torna-il-mario-nascimbene-award-presiede-veronesi_840f0c39-010e-43ba-aecd-9b388ac61ee3.html",
-    "ora": "30/11 12:59",
-    "ts": 1796043583.0
+    "titolo": "L'Aquila conferirà la cittadinanza onoraria a Michelangelo Pistoletto",
+    "descrizione": "Cerimonia il 4 dicembre per l'artista dell'Arte povera",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/11/30/laquila-conferira-la-cittadinanza-onoraria-a-michelangelo-pistoletto_fe422cd1-00ae-4cee-90ea-8ea73d00673d.html",
+    "ora": "30/11 17:27",
+    "ts": 1796059634.0
    }
   ]
  }
