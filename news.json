@@ -1,151 +1,158 @@
 {
- "aggiornato": "2026-12-02T04:08:27.665476+00:00",
+ "aggiornato": "2026-12-03T08:48:54.007348+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Coppa Italia: Provedel para rigore al 94', Inter ai quarti col brivido",
-    "descrizione": "Messias sbaglia per il Genoa, Chivu avanti con rete di Pavard e due pali",
-    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/01/coppa-italia-provedel-para-rigore-al-94-inter-ai-quarti-col-brivido_3336553c-d0ad-4767-8881-f8b82a983271.html",
-    "ora": "01/12 22:19",
-    "ts": 1796163592.0
+    "titolo": "Kiev: 'Raid russo su centro commerciale della capitale, 4 morti'",
+    "descrizione": "Lo annuncia il sindaco della capitale. Colpite due navi militari ucraine vicino a Odessa",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/kiev-raid-russo-su-centro-commerciale-della-capitale-4-morti_bf5952b3-aada-4317-88b0-9ca35ffd7e0c.html",
+    "ora": "03/12 08:31",
+    "ts": 1796286691.0
    },
    {
-    "titolo": "I coloni violenti assaltano e bruciano le chiese cristiane in Cisgiordania",
-    "descrizione": "Profanati tre siti, l'ira di Herzog e Eisenkot. La condanna dell'Italia e della Santa Sede",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/tre-chiese-incendiate-in-un-attacco-di-coloni-in-cisgiordania.-netanyahu-sconvolto.-eisenkot-atti_80195cbb-fc82-4a11-967d-fc38fe25ebf0.html",
-    "ora": "01/12 20:00",
-    "ts": 1796155234.0
+    "titolo": "ANSA Newsroom | Ritorno a Nvidia, la parabola di Jensen Huang",
+    "descrizione": "La vicenda del ceo del colosso tech al centro dell'approfondimento del giovedì",
+    "link": "https://www.ansa.it/sito/notizie/speciali/ansa-newsroom/2026/12/02/ansa-newsroom-ritorno-a-nvidia-la-parabola-di-jensen-huang_8692a8b1-9914-4299-acee-7a9bc9717301.html",
+    "ora": "03/12 08:22",
+    "ts": 1796286148.0
    },
    {
-    "titolo": "Feijoo apre il tavolo: 'La mia missione è un governo stabile'",
-    "descrizione": "Ma Vox non scioglie le riserve: 'Prima l'accordo programmatico, poi incarichi e poltrone'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/spagna-feijoo-impegno-per-un-governo-stabile-non-per-resistere-a-ogni_88735f0d-8eab-4d2f-8d8d-22fa8460b0d4.html",
-    "ora": "01/12 19:53",
-    "ts": 1796154805.0
+    "titolo": "Uomo trovato carbonizzato in un ex stabilimento balneare a Genova",
+    "descrizione": "La notte scorsa a Boccadasse, il fuoco forse è stato usato per scaldarsi",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/uomo-trovato-carbonizzato-in-ex-stabilimento-balneare-a-genova_cc0465da-460e-4b0d-943e-da7264f626c4.html",
+    "ora": "03/12 07:55",
+    "ts": 1796284536.0
    },
    {
-    "titolo": "Litiga in strada e aggredisce gli agenti, denunciato Guede",
-    "descrizione": "Era in libertà dopo il carcere per l'omicidio di Meredith. Foglio di via da Roma per 4 anni",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/litiga-in-strada-e-aggredisce-agenti-denunciato-rudy-guede_baaa2b72-72e9-4d8d-9677-68c9b9138d2a.html",
-    "ora": "01/12 19:52",
-    "ts": 1796154758.0
+    "titolo": "La maggioranza lima l'intesa sul condono, più tempo ai comuni",
+    "descrizione": "Iter a tappe fino al 2028, poi silenzio-assenso. Vale anche per istanze prive di requisiti",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/03/la-maggioranza-lima-lintesa-sul-condono-piu-tempo-ai-comuni-_b87587e7-c57b-4fb2-bb83-a61dee427ef9.html",
+    "ora": "03/12 07:47",
+    "ts": 1796284046.0
    },
    {
-    "titolo": "Misure dopo gli scontri tra tifosi sull'A1, 'possibile stop trasferte'",
-    "descrizione": "Piantedosi: 'Decisioni prese con rammarico indispensabili per limitare questi incidenti'",
-    "link": "https://www.ansa.it/sito/notizie/sport/2026/12/01/scontri-in-a1-piantedosi-possibile-stop-alle-trasferte-dei-supporter-di-fiorentina-a-napoli_eed2b65c-bf80-46d7-8f15-772596e60007.html",
-    "ora": "01/12 19:52",
-    "ts": 1796154732.0
+    "titolo": "In Italia 21 ospedali con voti eccellenti, 10 in Veneto e nessuno a Sud",
+    "descrizione": "Mezzo milione di italiani rinuncia alle cure e oltre 800 ospedali hanno lacune negli standard di qualità",
+    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/02/agenas-848-ospedali-con-lacune-in-standard-qualita-18-a-livelli-piu-bassi_29a11547-a2ae-465f-b0a2-abc7eb358295.html",
+    "ora": "03/12 07:02",
+    "ts": 1796281337.0
    },
    {
-    "titolo": "Istanza di revisione per Stasi, 'logico il racconto sul ritrovamento del corpo'",
-    "descrizione": "A marzo il giudizio di ammissibilità da parte della Corte d'appello di Brescia",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/a-marzo-udienza-a-brescia-per-le-istanze-di-revisione-della-condanna-di-stasi_d99506bc-849f-462d-9304-51b541f94460.html",
-    "ora": "01/12 19:43",
-    "ts": 1796154205.0
+    "titolo": "Huang a sorpresa alla conferenza annuale di Nvidia dopo l'audizione al Congresso",
+    "descrizione": "Accolto da acclamazioni e applausi",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/huang-a-sorpresa-alla-conferenza-annuale-di-nvidia-dopo-laudizione-al-congresso_83439fea-4ebc-4350-844b-9cb6c13714ee.html",
+    "ora": "03/12 07:01",
+    "ts": 1796281265.0
    },
    {
-    "titolo": "Calcio: Galliani e Malagò verso il voto Figc, tappa dai Dilettanti",
-    "descrizione": "I candidati proseguono il tour elettorale. Abete: 'Confronto su priorità Lnd e contenuti'",
-    "link": "https://www.ansa.it/sito/notizie/sport/2026/12/01/calcio-galliani-e-malago-verso-il-voto-figc-tappa-dai-dilettanti_0f897734-4025-4015-adcf-76d038da73f3.html",
-    "ora": "01/12 19:40",
-    "ts": 1796154005.0
+    "titolo": "PRIME PAGINE | Manovra, intesa sul condono",
+    "descrizione": "",
+    "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/03/prime-pagine-manovra-intesa-sul-condono_1b0ab164-f3c4-4284-bce8-c47205437ab8.html",
+    "ora": "03/12 07:00",
+    "ts": 1796281213.0
    },
    {
-    "titolo": "Meloni con Le Pen e Abascal, da Atreju un asse per l'Europa del futuro",
-    "descrizione": "Sabato interviene la premier. FdI non invita Vannacci: 'No al confronto con chi tradisce'",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/01/le-pen-e-abascal-ad-atreju-tra-gli-ospiti-internazionali-della-festa-di-fdi_a82742d7-7c6d-4e10-8032-b04d88dca2db.html",
-    "ora": "01/12 19:18",
-    "ts": 1796152725.0
+    "titolo": "Edificio colpito dai detriti di un missile Houthi su Riad, quattro feriti",
+    "descrizione": "I feriti sono due sauditi e due egiziani",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/edificio-colpito-dai-detriti-di-un-missile-houthi-su-riad-quattro-feriti_3d591256-b478-4df8-8a01-509778363df2.html",
+    "ora": "03/12 05:42",
+    "ts": 1796276521.0
    },
    {
-    "titolo": "L'insonnia è una malattia, pesa sulla salute e sull'economia",
-    "descrizione": "Un'ANSA Incontra dedicata ad una condizione sottovalutata e poco curata",
-    "link": "https://www.ansa.it/sito/notizie/ansa_incontra/2026/12/01/linsonnia-e-una-malattia-pesa-sulla-salute-e-sulleconomia_6b69a9f9-0deb-4232-8275-450ee25d5ce5.html",
-    "ora": "01/12 19:13",
-    "ts": 1796152423.0
+    "titolo": "Riprogrammata per sabato l'esecuzione dell'autore della strage di Fort Hood",
+    "descrizione": "Previsto un plotone d'esecuzione per Nidal Hasan. E' la prima volta negli Usa dal 1945",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/riprogrammata-per-sabato-lesecuzione-dellautore-della-strage-di-fort-hood_0afe5e4f-7e59-4161-a7f5-7bb19370ea7e.html",
+    "ora": "03/12 05:21",
+    "ts": 1796275271.0
    },
    {
-    "titolo": "L'ex marito di Nessy Guerra posta oscenità contro l'Italia, Roma lo denuncia",
-    "descrizione": "Sui social ha accusato il governo e il consolato di abusi ai danni della figlia di 4 anni",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/lex-marito-di-nessy-guerra-posta-insulti-osceni-a-consolato-e-governo-italiani_29a92507-3716-42b0-94d8-3a0fe4a7ef7d.html",
-    "ora": "01/12 19:13",
-    "ts": 1796152380.0
+    "titolo": "Francesca Albanese in Messico: 'Il genocidio a Gaza è il fallimento dell'Onu'",
+    "descrizione": "La relatrice Onu accusa gli Stati di inazione e attacca i vertici europei 'ipocriti e bugiardi'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/francesca-albanese-in-messico-il-genocidio-a-gaza-e-il-fallimento-dellonu_0993990c-255a-465d-ba18-1380bd2f6502.html",
+    "ora": "03/12 03:07",
+    "ts": 1796267246.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Imprenditrice rapita e uccisa, pm 'è stato un femminicidio di 'ndrangheta'",
-    "descrizione": "Fratello vittima: 'Avidità dietro il delitto, di potere sui terreni e di sui sentimenti'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/imprenditrice-rapita-e-uccisa-pm-e-stato-un-femminicidio-di-ndrangheta_3e0bad42-1112-4e49-98fc-bf32f90ed002.html",
-    "ora": "01/12 20:06",
-    "ts": 1796155567.0
+    "titolo": "Il giudice di pace annulla una sanzione Covid dopo cinque anni",
+    "descrizione": "Fermato senza mascherina sotto casa, si è difeso da solo",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/il-giudice-di-pace-annulla-una-sanzione-covid-dopo-cinque-anni_7492daba-f6f1-4a6f-8d66-39bd4f5c01c4.html",
+    "ora": "03/12 08:34",
+    "ts": 1796286856.0
    },
    {
-    "titolo": "Litiga in strada e aggredisce gli agenti, denunciato Guede",
-    "descrizione": "Era in libertà dopo il carcere per l'omicidio di Meredith. Foglio di via da Roma per 4 anni",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/litiga-in-strada-e-aggredisce-agenti-denunciato-rudy-guede_baaa2b72-72e9-4d8d-9677-68c9b9138d2a.html",
-    "ora": "01/12 19:52",
-    "ts": 1796154758.0
+    "titolo": "Uomo trovato carbonizzato in un ex stabilimento balneare a Genova",
+    "descrizione": "La notte scorsa a Boccadasse, il fuoco forse è stato usato per scaldarsi",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/uomo-trovato-carbonizzato-in-ex-stabilimento-balneare-a-genova_cc0465da-460e-4b0d-943e-da7264f626c4.html",
+    "ora": "03/12 07:55",
+    "ts": 1796284536.0
    },
    {
-    "titolo": "Ansia e stress per i bimbi del bosco, disposta visita neuropsichiatrica",
-    "descrizione": "Il tribunale accoglie la richiesta dei genitori preoccupati per le condizioni dei figli",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/ansia-e-stress-per-i-bimbi-del-bosco-disposta-visita-neuropsichiatrica_1ab3e273-877c-41af-8a8a-94ff4e16ac8c.html",
-    "ora": "01/12 19:50",
-    "ts": 1796154622.0
+    "titolo": "Locatelli, dal 2027 la riforma sulla disabilità sarà legge in tutta Italia",
+    "descrizione": "\"Tra i fatti norme per caregiver ed eliminazione della parola minorati dalla Costituzione\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/locatelli-dal-2027-la-riforma-sulla-disabilita-sara-legge-in-tutta-italia_95fa3fe9-c0c0-4e85-9db6-7ddc3d2eb703.html",
+    "ora": "03/12 07:01",
+    "ts": 1796281263.0
    },
    {
-    "titolo": "Istanza di revisione per Stasi, 'logico il racconto sul ritrovamento del corpo'",
-    "descrizione": "A marzo il giudizio di ammissibilità da parte della Corte d'appello di Brescia",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/a-marzo-udienza-a-brescia-per-le-istanze-di-revisione-della-condanna-di-stasi_d99506bc-849f-462d-9304-51b541f94460.html",
-    "ora": "01/12 19:43",
-    "ts": 1796154205.0
+    "titolo": "'Nelle analisi Ris del 2007 su Garlasco 15 ulteriori anomalie'",
+    "descrizione": "Lo scoop del Tg1. L'Arma avvia verifiche, nominata a ottobre una commissione interna",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/avviata-unazione-disciplinare-per-il-giudice-che-assolse-alberto-stasi_d99506bc-849f-462d-9304-51b541f94460.html",
+    "ora": "02/12 21:07",
+    "ts": 1796245633.0
    },
    {
-    "titolo": "'Prove nascoste su Garlasco', il fascicolo sulle indagini del Ris",
-    "descrizione": "Ipotesi depistaggio, nel mirino pm il capitano Marino. Teste: 'Mi disse di test negativo'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/prove-nascoste-su-garlasco-il-fascicolo-sulle-indagini-del-ris_61230da8-ed9c-4cca-ba6f-83eed83b0858.html",
-    "ora": "01/12 19:42",
-    "ts": 1796154176.0
+    "titolo": "Tg1, 'in analisi Ris del 2007 su Garlasco 15 ulteriori anomalie'",
+    "descrizione": "'Dna di piu' persone sui reperti classificati negativi",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/tg1-in-analisi-ris-del-2007-su-garlasco-15-ulteriori-anomalie_ea2fa9ac-06fe-489f-8570-922275cfb2d8.html",
+    "ora": "02/12 20:34",
+    "ts": 1796243660.0
    },
    {
-    "titolo": "Misure dopo gli scontri tra tifosi sull'A1, 'possibile stop trasferte'",
-    "descrizione": "Piantedosi: 'Decisioni prese con rammarico indispensabili per limitare questi incidenti'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/misure-dopo-gli-scontri-tra-tifosi-sulla1-possibile-stop-trasferte_4cf81b16-9535-44b3-930f-b0404c194737.html",
-    "ora": "01/12 19:33",
-    "ts": 1796153618.0
+    "titolo": "L'Accademia degli orrori, i prof: 'Accuse infondate'",
+    "descrizione": "Il difensore dei cinque ai domiciliari: 'Dimostreremo facilmente la verità'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/laccademia-degli-orrori-i-prof-accuse-infondate_7da252d3-5968-422e-9e6f-2ceb7d6badd8.html",
+    "ora": "02/12 20:23",
+    "ts": 1796243004.0
    },
    {
-    "titolo": "Valditara lancia la piattaforma per l'edilizia scolastica",
-    "descrizione": "Crolla controsoffitto in una scuola, il Pd: si occupi di quello invece di fare propaganda",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/valditara-lancia-la-piattaforma-per-ledilizia-scolastica_ef6bde04-d53e-40a2-a87c-a738ea0a8c0c.html",
-    "ora": "01/12 19:19",
-    "ts": 1796152780.0
+    "titolo": "De Gennaro, Firenze e Caltanissetta lavoreranno insieme",
+    "descrizione": "Lettere e hard disk alle due procure. Melillo: 'Impegno comune per completezza indagini",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/de-gennaro-firenze-e-caltanissetta-lavoreranno-insieme_cdea51a0-bcf6-4c13-991f-b33d0a69fcb0.html",
+    "ora": "02/12 19:54",
+    "ts": 1796241262.0
    },
    {
-    "titolo": "L'Accademia degli orrori, studenti violentati e segregati",
-    "descrizione": "Il manette il promotore dell'istituto di studi umanistici e quattro professori",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/laccademia-degli-orrori-studenti-violentati-e-segregati_4b13a34c-15aa-4888-aedd-3b034eb85721.html",
-    "ora": "01/12 19:12",
-    "ts": 1796152321.0
+    "titolo": "Jessica Moretti in aula interrotta dai feriti: 'Non ci hai avvisati del fuoco'",
+    "descrizione": "La donna incastrata da un video in cui posiziona uno sgabello che ostruisce una porta di servizio",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/crans-montana-jessica-moretti-in-aula-interrotta-dai-feriti-non-ci-hai_2c02b3df-3635-4921-833f-9edbe2494bb8.html",
+    "ora": "02/12 19:34",
+    "ts": 1796240078.0
    },
    {
-    "titolo": "Indagini sui depistaggi, alla Dna il chiarimento tra le tre Procure",
-    "descrizione": "Gli atti verso Caltanissetta. Antimafia attende vertice per chiedere carte De Gennaro",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/indagini-sui-depistaggi-alla-dna-il-chiarimento-tra-le-tre-procure_5d46234f-08af-4009-90f9-0c9d562e4e94.html",
-    "ora": "01/12 19:06",
-    "ts": 1796152009.0
+    "titolo": "Morte avvelenate, nessuna traccia della ricina negli alimenti e nei reperti in casa dei Di Vita",
+    "descrizione": "Dal Robert Koch Institute di Berlino esito negativo dopo cinque mesi di lavoro",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/nessuna-traccia-di-ricina-su-alimenti-e-reperti-della-casa-di-pietracatella_30c46149-c995-4cae-9b6a-29e5ae6ee0f6.html",
+    "ora": "02/12 19:32",
+    "ts": 1796239961.0
    },
    {
-    "titolo": "Incidente nel Torinese, morta una giovane, feriti tre bimbi e una donna",
-    "descrizione": "Scontro tra due auto, in codice rosso mamma e i tre figli di 2,4 e 10 anni",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/incidente-nel-torinese-morta-una-giovane-feriti-tre-bimbi-e-una_e884646d-0531-4196-afe3-e6b8bd77bf31.html",
-    "ora": "01/12 18:58",
-    "ts": 1796151507.0
+    "titolo": "'Ndrangheta in Lombardia, il gip: 'Un arrestato era in rapporti con un assessore regionale'",
+    "descrizione": "Nell'operazione sette arresti e il sequestro di 32 milioni di euro, immobili, auto e quote di società",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/ndrangheta-in-lombardia-il-gip-un-arrestato-era-in-rapporti-con-un-assessore-regionale_a74c81bc-5b9e-4226-8e2a-6ae9dd9178a6.html",
+    "ora": "02/12 18:32",
+    "ts": 1796236369.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Provincia di Teramo, ok a bilancio 2027-2029: oltre 142 milioni nel primo anno",
+    "descrizione": "Approvati anche due provvedimenti sulle scuole superiori, via al cantiere del Delfico",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/02/provincia-di-teramo-ok-a-bilancio-2027-2029-oltre-142-milioni-nel-primo_7e703bac-b26c-4c71-8284-0da317faafac.html",
+    "ora": "02/12 16:52",
+    "ts": 1796230363.0
+   },
    {
     "titolo": "Concessioni balneari, istituzioni e operatori chiedono certezze",
     "descrizione": "Oltre 300 persone partecipano al convegno a Giulianova",
@@ -175,46 +182,39 @@
     "ts": 1795921699.0
    },
    {
-    "titolo": "Alluvione a Senigallia, il gup delL'Aquila rinvia a giudizio i 22 imputati",
-    "descrizione": "Tra le accuse disastro e omicidio colposo plurimo. Il processo al via il 18 marzo 2027",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/01/alluvione-a-senigallia-il-gup-di-laquila-rinvia-a-giudizio-i-22-imputati_93551c21-6359-4fe6-b6cc-385c9612487a.html",
-    "ora": "01/12 22:01",
-    "ts": 1796162507.0
+    "titolo": "Tartufi, Imprudente 'fiera internazionale, edizione record'",
+    "descrizione": "Vicepresidente Regione Abruzzo: protagonisti in Italia e nel mondo",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/02/tartufi-imprudente-fiera-internazionale-edizione-record_7ee5b9d5-1188-429a-bb94-123cc3c203b8.html",
+    "ora": "02/12 20:27",
+    "ts": 1796243236.0
    },
    {
-    "titolo": "Biondi, strategia comune per città e aree interne dell'Appennino",
-    "descrizione": "L'Anci Abruzzo coinvolgerà le altre associazioni degli enti locali in un documento comune",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/01/biondi-strategia-comune-per-citta-e-aree-interne-dellappennino_9dbe7a60-ea09-4c60-8018-31306ed0ac7d.html",
-    "ora": "01/12 22:01",
-    "ts": 1796162461.0
+    "titolo": "Stati generali aree protette, Imprudente 'Abruzzo all'avanguardia'",
+    "descrizione": "Vicepresidente Regione, quasi il 40% del territorio tutelato, più rete con ente regionale",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/02/stati-generali-aree-protette-imprudente-abruzzo-allavanguardia_77629e40-4609-46f7-b0ff-49876cdc2bb4.html",
+    "ora": "02/12 20:16",
+    "ts": 1796242600.0
    },
    {
-    "titolo": "Gli studenti del 'Patini-Liberatore' preparano proposte per l'Alto Sangro",
-    "descrizione": "Con 'Ambasciatori di Comunità' giovani di Castel di Sangro portano in scena la transumanza",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/01/gli-studenti-del-patini-liberatore-preparano-proposte-per-lalto-sangro_c6328c6f-db7a-4ddf-b99f-1add8ddb7b5d.html",
-    "ora": "01/12 22:00",
-    "ts": 1796162438.0
+    "titolo": "UniTe nella rete adriatico-ionica, il rettore 'strutturiamo un modello Erasmus'",
+    "descrizione": "Inaugurata la seconda 'Western Balkans Promotion Fair' con oltre 70 delegati da 8 Paesi",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/02/unite-nella-rete-adriatico-ionica-il-rettore-strutturiamo-un-modello-erasmus_0935e8ff-24a7-40be-a107-885441aca527.html",
+    "ora": "02/12 20:16",
+    "ts": 1796242597.0
    },
    {
-    "titolo": "Eccidio di Tavenna, Tribunale di Larino 'fu crimine di guerra'",
-    "descrizione": "Accolte richieste di risarcimento agli eredi delle vittime, oltre 800mila euro",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/01/eccidio-di-tavenna-tribunale-di-larino-fu-crimine-di-guerra_a175cc7a-3f0a-4f71-9618-be40c87ed012.html",
-    "ora": "01/12 22:00",
-    "ts": 1796162421.0
+    "titolo": "'Abbecedari 1999-2006', le opere di Tiziana Fusari in mostra all'Aquila",
+    "descrizione": "Esposte alla Fondazione Giorgio de Marchis fino al 30 gennaio, inaugurazione il 4 dicembre",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/02/abbecedari-1999-2006-le-opere-di-tiziana-fusari-in-mostra-allaquila_19e8e535-6805-49f2-b2db-54e66cbe70bd.html",
+    "ora": "02/12 19:59",
+    "ts": 1796241565.0
    },
    {
-    "titolo": "Italia Nostra critica l'abbattimento del pioppo a Pescara, 'enorme spreco'",
-    "descrizione": "\"Danneggiato per anni con scavi, taglio delle radici, ignorando segnalazioni tempestive\"",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/01/italia-nostra-critica-labbattimento-del-pioppo-a-pescara-enorme-spreco_ec224343-7c64-49e7-862e-12bed6469265.html",
-    "ora": "01/12 21:59",
-    "ts": 1796162382.0
-   },
-   {
-    "titolo": "Nuoto paralimpico: a Lanciano il secondo forum Italia \"La voce del territorio\"",
-    "descrizione": "Riuniti i delegati regionali per un momento di dialogo e programmazione",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/01/nuoto-paralimpico-a-lanciano-il-secondo-forum-italia-la-voce-del-territorio_79431e00-60a8-4e84-b98e-22248d2d5ed7.html",
-    "ora": "01/12 21:58",
-    "ts": 1796162325.0
+    "titolo": "'Rock in Centro', sabato la superband suona per Natale a Scurcola Marsicana",
+    "descrizione": "Appuntamento in piazza del Mercato per un concerto collettivo che anticipa la festività",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/02/rock-in-centro-sabato-la-superband-suona-per-natale-a-scurcola-marsicana_884868c0-8ce7-45df-a3df-ed29f54ee4a6.html",
+    "ora": "02/12 19:58",
+    "ts": 1796241537.0
    }
   ]
  }
