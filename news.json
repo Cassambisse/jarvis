@@ -1,92 +1,120 @@
 {
- "aggiornato": "2026-12-04T18:49:48.838268+00:00",
+ "aggiornato": "2026-12-05T01:37:56.210636+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Trump: 'Huang? Nulla di penalmente rilevante, non voglio perderlo'",
-    "descrizione": "''Al ceo di Nvidia il nulla osta di sicurezza più alto, poteva accedere anche al nucleare'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/a-jenseng-huang-il-nulla-osta-di-sicurezza-piu-alto-poteva-accedere-anche_b393f035-b73f-4489-bfe9-d977bb620366.html",
-    "ora": "04/12 18:28",
-    "ts": 1796408902.0
-   },
-   {
-    "titolo": "Mosca cavalca la falsa telefonata Macron-Burnham, 'europei via dal tavolo'",
-    "descrizione": "Regno Unito e Francia smentiscono, per l'Ue è 'propaganda'. Il Cremlino: 'Putin non andrà al G20'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/la-falsa-telefonata-macron-burnham-parigi-convoca-lincaricato-daffari-russo-_088d888d-2e73-4adc-921d-d5279c852ff0.html",
-    "ora": "04/12 18:24",
-    "ts": 1796408686.0
-   },
-   {
-    "titolo": "Crans-Montana, sì al memoriale con le foto delle vittime davanti al Constellation",
-    "descrizione": "Oggi il via libera al progetto da parte dell'assemblea dei comproprietari del condominio. L'ex ambasciatore Cornado: 'Importante e positiva svolta'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/crans-montana-si-al-memoriale-con-le-foto-delle-vittime-davanti-al-constellation_58b8c450-6dc6-491c-8ae2-24d023b0571a.html",
-    "ora": "04/12 18:06",
-    "ts": 1796407587.0
-   },
-   {
-    "titolo": "Mondiali nuoto 25m: è nata una stella. Sara Curtis vince i 50 dorso",
-    "descrizione": "'Medaglia che mi ripaga di un duro lavoro. Non volevo l'argento, la rabbia di ieri mi ha insegnato tanto'",
-    "link": "https://www.ansa.it/sito/notizie/sport/nuoto/2026/12/04/mondiali-nuoto-25-m-50m-dorso-donne-sara-curtis-doro_c77dc191-2f28-4499-8ae1-105089213ad0.html",
-    "ora": "04/12 18:03",
-    "ts": 1796407428.0
-   },
-   {
-    "titolo": "Donna incinta e la figlia di un anno travolte da pirata della strada",
-    "descrizione": "L'investitore trovato in stato confusionale. A Ravenna investito e ucciso anziano in bici",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/donna-incinta-e-la-figlia-di-un-anno-travolte-da-pirata-della-strada_74686555-6da3-4f62-b2dc-96fa9b39ee18.html",
-    "ora": "04/12 18:02",
-    "ts": 1796407363.0
-   },
-   {
-    "titolo": "L'Ocse: 'L'Italia rallenta nel 2027, la bassa produttività pesa sui salari'",
-    "descrizione": "Nel 2026 Pil a +0,8%, ma poi decelera a +0,6%. Scarpetta: 'Mantenere i conti in ordine'",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/locse-il-pil-italiano-allo-08-nel-2026-rallenta-allo-06-nel-2027_a2a58b55-607c-465f-b1d6-6043835216c8.html",
-    "ora": "04/12 18:01",
-    "ts": 1796407286.0
-   },
-   {
-    "titolo": "Censis: 'I giovani una generazione perduta, soli, in ansia e sempre meno'",
-    "descrizione": "La presentazione a Roma: 'Verso una crisi molto grave, il 20% degli italiani taglia il cibo'",
-    "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/04/censis-i-giovani-una-generazione-perduta-soli-in-ansia-e-sempre-meno.-crescono_ffa05209-c0d7-4097-adec-3526c457d3e8.html",
-    "ora": "04/12 17:56",
-    "ts": 1796407012.0
+    "titolo": "Serie A: a Bologna il primo tonfo della Roma in campionato, decide Pobega",
+    "descrizione": "Malen si fa parare un rigore, stop giallorosso dopo 20 risultati utili consecutivi",
+    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/serie-a-a-bologna-il-primo-tonfo-della-roma-in-campionato-decide-pobega_a985800e-ce7e-421f-9afe-da432a06d09f.html",
+    "ora": "04/12 22:17",
+    "ts": 1796422626.0
    },
    {
     "titolo": "Esplosione nel cuore del nucleare di Putin, cinque morti",
     "descrizione": "La Russia rassicura: 'Non coinvolte armi atomiche, nessun pericolo'",
     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/incidente-al-centro-nucleare-di-sarov-almeno-5-morti-nello-staff.-lue-monitoriamo_82847e36-d60e-4565-af03-2e7f164ea46c.html",
-    "ora": "04/12 17:54",
-    "ts": 1796406886.0
+    "ora": "04/12 20:43",
+    "ts": 1796416987.0
    },
    {
-    "titolo": "Sciopero generale dei sindacati di base, disagi dalla scuola ai trasporti",
-    "descrizione": "Protesta anche nella sanità. Nel trasporto pubblico locale assicurate le fasce di garanzia",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/sciopero-di-24-ore-dei-sindacati-di-base-disagi-per-bus-e-metro_bb99e888-040b-42e5-9421-a132b6ec6bbc.html",
-    "ora": "04/12 17:51",
-    "ts": 1796406667.0
+    "titolo": "Lanciò la monetina con Sinner, Camilla morta di tumore a 14 anni",
+    "descrizione": "A maggio accompagnò in campo il campione alla finale degli Internazionali di Roma",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/lancio-la-monetina-con-sinner-camilla-morta-di-tumore-a-14-anni_865a6f9d-4bfb-4efe-beed-50be2ebdc43d.html",
+    "ora": "04/12 20:27",
+    "ts": 1796416048.0
    },
    {
-    "titolo": "Allarme crittografia, la corsa di banche e big tech per difendersi",
-    "descrizione": "Ft: Bce in pressing. Le istituzioni in allerta mentre il Bitcoin trema. Monito di Gates",
+    "titolo": "È bufera sullo stop all'incontro con lo scrittore israeliano Nevo",
+    "descrizione": "La comunità ebraica: \"Atto di antisemitismo\". Gli organizzatori: \"Siamo uno spazio aperto\". Giuli 'scelta incomprensibile'",
+    "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/04/e-bufera-sullo-stop-allincontro-con-nevo-giuli-scelta-incomprensibile_7fa4bb95-35f0-438a-a2ad-7a344919a8e6.html",
+    "ora": "04/12 20:27",
+    "ts": 1796416043.0
+   },
+   {
+    "titolo": "Manovra: maggioranza ancora al lavoro sul condono, emendamento in arrivo a metà settimana",
+    "descrizione": "Resta l'ipotesi della doppia scadenza per le pratiche. Si ragiona anche sul contributo",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/manovra-maggioranza-ancora-al-lavoro-sul-condono-emendamento-in-arrivo-a-meta-settimana_e8e2df79-6faf-47ba-a1dc-46dd737c8a00.html",
+    "ora": "04/12 20:15",
+    "ts": 1796415354.0
+   },
+   {
+    "titolo": "Airbag difettosi, Stellantis e Psa dovranno pagare indennizzi",
+    "descrizione": "Tribunale di Torino accoglie class action. Azienda, pretese risarcitorie ridimensionate",
+    "link": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/04/indennizzi-ai-proprietari-di-auto-stellantis-e-psa-per-airbag-difettosi_98f594bb-1c9c-4856-b273-d1439385ea82.html",
+    "ora": "04/12 20:04",
+    "ts": 1796414664.0
+   },
+   {
+    "titolo": "Garlasco, indagato il colonnello del Ris dei Carabinieri Marino",
+    "descrizione": "Perquisizioni disposte dai pm di Pavia a casa e nella sede del Reparto",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html",
+    "ora": "04/12 19:44",
+    "ts": 1796413475.0
+   },
+   {
+    "titolo": "Allarme crittografia, corsa di banche e big tech a difendersi",
+    "descrizione": "Ft: Bce in pressing. Istituzioni in allerta. Il monito di Gates. Tonfo del Bitcoin",
     "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/04/lindustria-cripto-sullallarme-crittografia-per-bitcoin-rischio-esistenziale_7b6bb9b1-0869-4f0b-8264-b7a35931cafe.html",
-    "ora": "04/12 17:15",
-    "ts": 1796404524.0
+    "ora": "04/12 19:08",
+    "ts": 1796411303.0
+   },
+   {
+    "titolo": "Huang aveva accesso ai principali segreti Usa, anche sul nucleare",
+    "descrizione": "Strappo dei repubblicani, col caso Nvidia torna lo spettro dell'impeachment per Trump",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/a-jenseng-huang-il-nulla-osta-di-sicurezza-piu-alto-poteva-accedere-anche_b393f035-b73f-4489-bfe9-d977bb620366.html",
+    "ora": "04/12 19:07",
+    "ts": 1796411227.0
+   },
+   {
+    "titolo": "Eisenkot attende gli ultraortodossi, ma pronto a un governo di minoranza",
+    "descrizione": "Il leader di Yashar vede Herzog e respinge un nuovo invito all'unità di Netanyahu",
+    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/04/eisenkot-attende-gli-ultraortodossi-ma-pronto-a-un-governo-di-minoranza_50041756-10eb-43ed-b66c-2f2e2e6813e6.html",
+    "ora": "04/12 18:49",
+    "ts": 1796410189.0
    }
   ],
   "cronaca": [
+   {
+    "titolo": "Lanciò la monetina con Sinner, Camilla morta di tumore a 14 anni",
+    "descrizione": "A maggio accompagnò in campo il campione alla finale degli Internazionali di Roma",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/lancio-la-monetina-con-sinner-camilla-morta-di-tumore-a-14-anni_72d1f4a7-8374-409b-8d22-72ededa11101.html",
+    "ora": "04/12 20:49",
+    "ts": 1796417360.0
+   },
+   {
+    "titolo": "Garlasco, indagato il colonnello del Ris dei Carabinieri Marino",
+    "descrizione": "Perquisizioni disposte dai pm di Pavia a casa e nella sede del Reparto",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html",
+    "ora": "04/12 19:44",
+    "ts": 1796413475.0
+   },
+   {
+    "titolo": "Il dna e i dati nascosti, le ombre sul reparto d'eccellenza",
+    "descrizione": "Le anomalie contestate ai carabinieri del Ris che hanno lavorato sul caso Garlasco",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/il-dna-e-i-dati-nascosti-le-ombre-sul-reparto-deccellenza_40b4c3d2-d776-45e1-af25-a333fc09b820.html",
+    "ora": "04/12 19:43",
+    "ts": 1796413404.0
+   },
+   {
+    "titolo": "Aggressioni ai sanitari al Policlinico di Modena, arrestato un 24enne",
+    "descrizione": "Polizia, il giovane era in stato di alterazione per l'assunzione di sostanze",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/aggressioni-ai-sanitari-al-policlinico-di-modena-arrestato-un-24enne_ccf4d829-4ae2-417c-93a8-dbc2f6dc5e53.html",
+    "ora": "04/12 19:42",
+    "ts": 1796413331.0
+   },
+   {
+    "titolo": "La Consulta: 'Non si può pagare meno il detenuto che lavora'",
+    "descrizione": "'Illegittimo il taglio di un terzo del compenso se la qualità della prestazione è uguale'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/la-consulta-non-si-puo-pagare-meno-il-detenuto-che-lavora_5ad17acf-cbf1-4e39-aa1c-5d57892b9bf7.html",
+    "ora": "04/12 19:36",
+    "ts": 1796413016.0
+   },
    {
     "titolo": "Oltre cento segnalazioni in città, catturata lupa confidente in Abruzzo",
     "descrizione": "Intervento nell'ambito di convenzione tra Parco nazionale della Maiella e Regione Abruzzo",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/oltre-cento-segnalazioni-in-citta-catturata-lupa-confidente-in-abruzzo_6f894889-25b2-4866-8168-14a98c6e4acf.html",
     "ora": "04/12 18:43",
     "ts": 1796409781.0
-   },
-   {
-    "titolo": "Garlasco, indagato il tenente colonnello del Ris dei Carabinieri Marino",
-    "descrizione": "Per le presunte irregolarità nelle indaginii. Gli accertamenti sono scattati su disposizione della procura di Pavia.",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-tenente-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html",
-    "ora": "04/12 18:40",
-    "ts": 1796409642.0
    },
    {
     "titolo": "Incendio in garage, morto l'86enne investito dal ritorno di fiamma",
@@ -115,34 +143,6 @@
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/due-minori-investiti-da-unauto-sulle-strisce-a-verona_ab762bd8-44d0-4664-b787-9f64e201dcb3.html",
     "ora": "04/12 18:01",
     "ts": 1796407313.0
-   },
-   {
-    "titolo": "Sfregiato a Napoli il trono di Diego Armando Maradona",
-    "descrizione": "Ignoti nella notte hanno vandalizzato la sedia del valore di 3.000 euro",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/sfregiato-a-napoli-il-trono-di-diego-armando-maradona_c5296e22-9a51-4b63-936c-5a8b52a91480.html",
-    "ora": "04/12 18:00",
-    "ts": 1796407249.0
-   },
-   {
-    "titolo": "Il crollo della gru a Torino, cinque condanne per la morte di tre operai",
-    "descrizione": "L'incidente nel 2021. I familiari delle vittime: 'Fatta giustizia'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/il-crollo-della-gru-a-torino-cinque-condanne-per-la-morte-di-tre-operai_748e31ed-c59c-4714-8a29-6575b3573b82.html",
-    "ora": "04/12 17:43",
-    "ts": 1796406215.0
-   },
-   {
-    "titolo": "Scontri per Askatasuna, 14 misure cautelari per gli antagonisti",
-    "descrizione": "Nel corteo del 20 dicembre 2025 dopo lo sgombero. 'Continueremo a lottare'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/scontri-per-askatasuna-14-misure-cautelari-per-gli-antagonisti_65e43b83-cea8-4f1e-a8de-237cc58e66ad.html",
-    "ora": "04/12 17:40",
-    "ts": 1796406027.0
-   },
-   {
-    "titolo": "#AccadeOggi",
-    "descrizione": "I principali avvenimenti previsti per la giornata",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
-    "ora": "04/12 17:34",
-    "ts": 1796405677.0
    }
   ],
   "abruzzo": [
@@ -175,46 +175,46 @@
     "ts": 1796161973.0
    },
    {
-    "titolo": "Oltre cento segnalazioni in città, catturata lupa confidente in Abruzzo",
-    "descrizione": "Intervento nell'ambito di convenzione tra Parco nazionale della Maiella e Regione Abruzzo",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/04/oltre-cento-segnalazioni-in-citta-catturata-lupa-confidente-in-abruzzo_56808194-c40d-4485-8856-8c6ff89205e1.html",
-    "ora": "04/12 18:43",
-    "ts": 1796409784.0
-   },
-   {
-    "titolo": "Famiglia nel bosco: Rizzo, modello dominante imposto a danno dei più piccoli",
-    "descrizione": "Il leader di Italia Domani commenta gli episodi di bullismo emersi nei giorni scorsi",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/04/famiglia-nel-bosco-rizzo-modello-dominante-imposto-a-danno-dei-piu_73981e5e-75f2-4401-a4fd-d10b60e9364d.html",
-    "ora": "04/12 18:21",
-    "ts": 1796408476.0
-   },
-   {
     "titolo": "Ponte crollato sul Trigno, sindaco di Vasto 'c'è un territorio abbandonato'",
     "descrizione": "Menna contro Marsilio e il Governo Meloni, 'Abruzzo, Molise e Puglia, aziende isolate'",
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/04/ponte-crollato-sul-trigno-sindaco-di-vasto-ce-un-territorio-abbandonato_ce25e3ee-d4ba-4bd6-92e3-1a16b652b36b.html",
-    "ora": "04/12 18:18",
-    "ts": 1796408300.0
+    "ora": "04/12 22:38",
+    "ts": 1796423887.0
    },
    {
-    "titolo": "La ministra Roccella ricorda il marito a Pescara, 'amava questa città'",
-    "descrizione": "'Fu lui a scoprire che l'ampliamento dell'Aurum era stato progettato da Michelucci'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/04/la-ministra-roccella-ricorda-il-marito-a-pescara-amava-questa-citta_70948874-bb44-4b47-9f30-0e9c3fa6ba1b.html",
-    "ora": "04/12 18:18",
-    "ts": 1796408298.0
+    "titolo": "Merc'Arte torna a Pescara tra artigianato, gusto e creatività",
+    "descrizione": "Al Museo delle Genti d'Abruzzo sabato 5 e domenica 6",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/04/mercarte-torna-a-pescara-tra-artigianato-gusto-e-creativita_9245e602-848c-4bdb-bab1-54c5b748aed6.html",
+    "ora": "04/12 22:37",
+    "ts": 1796423847.0
+   },
+   {
+    "titolo": "Oltre cento segnalazioni in città, catturata lupa confidente in Abruzzo",
+    "descrizione": "Intervento nell'ambito di convenzione tra Parco nazionale della Maiella e Regione Abruzzo",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/04/oltre-cento-segnalazioni-in-citta-catturata-lupa-confidente-in-abruzzo_56808194-c40d-4485-8856-8c6ff89205e1.html",
+    "ora": "04/12 22:36",
+    "ts": 1796423783.0
    },
    {
     "titolo": "Famiglia nel bosco: Roccella, l'importante è che ci sia il ricongiungimento",
     "descrizione": "'Ho sempre pensato che la separazione sia misura estrema, solo in casi di grande rischio'",
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/04/famiglia-nel-bosco-roccella-limportante-e-che-ci-sia-il-ricongiungimento_02ae2a7a-55f7-4665-8bdb-51ec1e3182fd.html",
-    "ora": "04/12 16:58",
-    "ts": 1796403532.0
+    "ora": "04/12 22:33",
+    "ts": 1796423606.0
    },
    {
-    "titolo": "Tribunali abruzzesi, anche i sindacati in piazza contro la chiusura",
-    "descrizione": "Uil aderisce alla manifestazione del 9 dicembre insieme con i sindaci",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/04/tribunali-abruzzesi-anche-i-sindacati-in-piazza-contro-la-chiusura_01ab1360-dc1e-4b87-ba67-791dc137bca7.html",
-    "ora": "04/12 16:56",
-    "ts": 1796403411.0
+    "titolo": "Lanciò la monetina con Sinner, Camilla morta di tumore a 14 anni",
+    "descrizione": "A maggio accompagnò in campo il campione alla finale degli Internazionali di Roma",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/04/lancio-la-monetina-con-sinner-camilla-morta-di-tumore-a-14-anni_f3db185d-9335-48ae-bba6-7142ee19a275.html",
+    "ora": "04/12 22:31",
+    "ts": 1796423461.0
+   },
+   {
+    "titolo": "Famiglia nel bosco: Rizzo, modello dominante imposto a danno dei più piccoli",
+    "descrizione": "Il leader di Italia Domani commenta gli episodi di bullismo emersi nei giorni scorsi",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/04/famiglia-nel-bosco-rizzo-modello-dominante-imposto-a-danno-dei-piu_73981e5e-75f2-4401-a4fd-d10b60e9364d.html",
+    "ora": "04/12 19:16",
+    "ts": 1796411788.0
    }
   ]
  }
