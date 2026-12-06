@@ -1,151 +1,158 @@
 {
- "aggiornato": "2026-12-06T13:00:15.907004+00:00",
+ "aggiornato": "2026-12-06T22:41:09.128295+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Salvini vede Le Pen: 'Asse su migranti, nucleare, pensioni e stop ai divieti Ue'",
-    "descrizione": "'Un piacere incontrare l'amica di sempre, proficuo scambio'. Poi la passeggiata a piazza Navona",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/salvini-vede-le-pen-asse-su-migranti-nucleare-pensioni-e-stop-ai-divieti-ue_736a4dc8-2e0a-40b8-be9d-f8331e466a11.html",
-    "ora": "06/12 12:54",
-    "ts": 1796561670.0
+    "titolo": "Le big frenano e la Lazio non cade, vittorie pesanti per Milan e Juve",
+    "descrizione": "Pari biancoceleste con l'Atalanta, Parma ko alla fine e Udinese travolta, Napoli in crisi",
+    "link": "https://www.ansa.it/sito/notizie/sport/2026/12/06/le-big-frenano-e-la-lazio-non-cade-vittorie-pesanti-per-milan-e-juve_b777a82e-7dac-4424-be92-1b6ec48342c5.html",
+    "ora": "06/12 21:56",
+    "ts": 1796594212.0
    },
    {
-    "titolo": "Serie A: in campo Genoa-Torino 2-1 DIRETTA",
-    "descrizione": "Granata in vantaggio a Genova al 13' con un gol di Casadei, pareggio di Traoré al 35'. Al 61' il gol di Messias",
-    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/serie-a-genoa-torino-in-campo-domenica-alle-12.30-diretta_3903e3ea-1845-4e86-a5e4-64283b789358.html",
-    "ora": "06/12 12:54",
-    "ts": 1796561645.0
-   },
-   {
-    "titolo": "Cremlino: 'In Europa arriveranno leader saggi e avremo migliori relazioni'",
-    "descrizione": "'Come ce ne sono già stati nella storia europea'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/cremlino-in-europa-arriveranno-leader-saggi-e-avremo-migliori-relazioni_8f4c9e00-600a-4976-ac5f-9e9a83a08f37.html",
-    "ora": "06/12 12:19",
-    "ts": 1796559597.0
-   },
-   {
-    "titolo": "Media: 'Eisenkot annuncerà il nuovo governo oggi pomeriggio. Affida incarichi di governo ai ribelli di Bennett'",
-    "descrizione": "'Ra'am voterà sì al governo Eisenkot, Lista Araba Unita si asterrà'. Per il partito Balad sarà la prima volta che non voterà contro la formazione di un governo",
+    "titolo": "Eisenkot annuncia a Herzog un governo di minoranza, Netanyahu resta fuori",
+    "descrizione": "'Nessuna chance per un esecutivo di unità'. Negoziato con religiosi prosegue, a breve il voto",
     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html",
-    "ora": "06/12 11:49",
-    "ts": 1796557782.0
+    "ora": "06/12 20:48",
+    "ts": 1796590138.0
    },
    {
-    "titolo": "Zelensky: 'I dati provenienti da un leak russo indicano 1,7 milioni di perdite del nemico'",
-    "descrizione": "Nuovi raid russi su Zaporizhzhia, almeno 23 feriti. Von der Leyen: 'L'imperialismo di Putin non si ferma a Kiev'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/nuovi-raid-russi-su-zaporizhzhia-almeno-23-feriti_88003b71-8221-48d7-ab3c-16fd228a0aad.html",
-    "ora": "06/12 11:46",
-    "ts": 1796557590.0
+    "titolo": "E' Floris l'erede di Mentana al Tg de La7, e resta anche a DiMartedì",
+    "descrizione": "L'annuncio da Fazio: \"Vorrei fare un un giornale leale, profondo, rigoroso e coraggioso\"",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/giovanni-floris-designato-direttore-del-tg-la7_d958b611-c48d-4911-ba58-03fbc9ae8d51.html",
+    "ora": "06/12 20:21",
+    "ts": 1796588473.0
    },
    {
-    "titolo": "Draghi: 'La debolezza dei governi europei è figlia dell'inazione'",
-    "descrizione": "'Populismi di segno opposto usano paura e speranza per giungere a conclusioni simili'",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html",
-    "ora": "06/12 11:40",
-    "ts": 1796557230.0
+    "titolo": "Vincoli paesaggistici e ruspe, il condono si allarga ancora",
+    "descrizione": "Ritocchi del Mit, gettito da 8,6 miliardi. Si lavora su energia, 600 milioni per la sanità",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_282e2161-5ae4-4273-ba35-b6e5e7660f19.html",
+    "ora": "06/12 20:10",
+    "ts": 1796587818.0
    },
    {
-    "titolo": "Il Papa: 'Nessuna ragione giustifica attacchi contro civili in Ucraina'",
-    "descrizione": "'Si rispetti il diritto internazionale e umanitario e si garantisca protezione'",
-    "link": "https://www.ansa.it/vaticano/notizie/2026/12/06/il-papa-nessuna-ragione-giustifica-attacchi-contro-civili-in-ucraina-_097a5133-ca23-4818-8cdb-ed1d15492ad5.html",
-    "ora": "06/12 11:36",
-    "ts": 1796557003.0
+    "titolo": "Ad Atreju è il giorno di Le Pen, 'con Giorgia contro le follie Ue'",
+    "descrizione": "La passeggiata con Salvini e il pranzo con la premier, 'io e Meloni guardiane della luce'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html",
+    "ora": "06/12 20:00",
+    "ts": 1796587201.0
    },
    {
-    "titolo": "Boom dei prezzi dei biglietti aerei per le feste, fino a 561 euro per andare a Catania",
-    "descrizione": "Non incide il calo del prezzo dei carburanti a novembre. Occhio ad extracosti sui voli low cost",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/assoutenti-prezzi-aerei-fuori-controllo-fino-a-560-euro-per-volare_30aded63-b3b9-4a0f-ab65-8a475d88d324.html",
-    "ora": "06/12 11:28",
-    "ts": 1796556487.0
+    "titolo": "Garlasco, i pm scavano sul silenzio di Marino. Chi lo ha spinto a tacere?",
+    "descrizione": "I 'non ricordo' di Garofano, 'ma mai dato per certo il sangue sui pedali della bici'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/garlasco-i-pm-scavano-sul-silenzio-di-marino.-chi-lo-ha-spinto-a-tacere_57ad0dbf-9c39-4f22-b516-6ba64cb7d637.html",
+    "ora": "06/12 19:54",
+    "ts": 1796586860.0
    },
    {
-    "titolo": "Il Governo lavora per aumentare la dote della sanità, si punta a 600 milioni",
-    "descrizione": "Si limano le coperture, 500 per indennità di medici e infermieri e 100 alla prevenzione",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/il-governo-lavora-per-aumentare-la-dote-della-sanita-si-punta-a-600-milioni_bdd660f9-976f-47b7-8b01-914821835d4f.html",
-    "ora": "06/12 11:24",
-    "ts": 1796556298.0
+    "titolo": "Megan Markle a sorpresa in una trattoria di Roma",
+    "descrizione": "Pommidoro pubblica lo scatto con la moglie di Harry sorridente",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/megan-markle-a-sorpresa-in-una-trattoria-di-roma_13e1ef6c-027b-4417-9dea-3b91aef739f2.html",
+    "ora": "06/12 19:15",
+    "ts": 1796584517.0
    },
    {
-    "titolo": "Israele: 'Ucciso il capo militare di Hamas a Gaza'",
-    "descrizione": "Operazione notturna nella Striscia dell'Idf. Nafaz Sabih, capo delle brigate Al-Qassam, è stato ucciso in un raid sul complesso residenziale Al-Quds",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-ucciso-il-capo-militare-di-hamas-a-gaza_9fac4e4f-ca9b-473c-837c-a72719d981b0.html",
-    "ora": "06/12 10:23",
-    "ts": 1796552591.0
+    "titolo": "Schumer non corre nel 2028 e apre la strada a Ocasio-Cortez",
+    "descrizione": "Dopo Pelosi esce di scena anche lo storico leader del Senato: 'È ora di passare la torcia'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/schumer-non-corre-nel-2028-e-apre-la-strada-a-ocasio-cortez_559bcc93-ef04-473e-8fc8-4343ef00e039.html",
+    "ora": "06/12 19:04",
+    "ts": 1796583857.0
+   },
+   {
+    "titolo": "La Premier League pubblica gli atti contro il Manchester City, Mancini citato 325 volte",
+    "descrizione": "Otto milioni del contratto del tecnico sarebbero transitati con una consulenza esterna",
+    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/06/la-premier-pubblica-gli-atti-contro-il-man-city-mancini-citato-325_27b69990-4421-4d38-835e-96da73e6f1c9.html",
+    "ora": "06/12 18:30",
+    "ts": 1796581805.0
+   },
+   {
+    "titolo": "'Accoltellata da mio figlio', chiama il 112 prima di morire",
+    "descrizione": "L'aggressione durante lite in casa. Confessa il 49enne fermato dai carabinieri",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/accoltellata-da-mio-figlio-chiama-il-112-prima-di-morire_721316df-564a-4e07-b563-7eea46995a95.html",
+    "ora": "06/12 17:53",
+    "ts": 1796579602.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Tampona e uccide 18enne a Savona, è positivo all'alcoltest",
-    "descrizione": "Ventenne indagato a piede libero per omicidio stradale",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/tampona-e-uccide-18enne-a-savona-e-positivo-allalcoltest_d59e6766-eae6-4695-9096-1b2403ec30c5.html",
-    "ora": "06/12 12:56",
-    "ts": 1796561770.0
+    "titolo": "Circolare Valditara alle scuole, 'celebrare Natale con presepe ed albero'",
+    "descrizione": "Intervista al Tg1, 'la conoscenza delle nostre tradizioni è opportunità di integrazione'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/circolare-valditara-alle-scuole-celebrare-natale-con-presepe-ed-albero_c3f8da45-b923-4958-968c-2bdc1f387b12.html",
+    "ora": "06/12 20:53",
+    "ts": 1796590404.0
    },
    {
-    "titolo": "Il Papa: 'Nessuna ragione giustifica gli attacchi contro civili in Ucraina'",
-    "descrizione": "Leone all'Angelus, \"rinnovo il mio accorato appello a porre fine a questo conflitto\"",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/il-papa-nessuna-ragione-giustifica-gli-attacchi-contro-civili-in-ucraina_360c829e-8808-4a50-a100-1abe566f201c.html",
-    "ora": "06/12 12:20",
-    "ts": 1796559649.0
+    "titolo": "Pinacoteca Bologna, 'restaureremo in tempi brevi dipinto di Reni danneggiato'",
+    "descrizione": "Direttore, 'così da poterlo nuovamente esporre al pubblico quanto prima'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/pinacoteca-bologna-restaureremo-in-tempi-brevi-dipinto-di-reni-danneggiato_7f3dba53-a241-45bb-b201-bd5d6fc2300d.html",
+    "ora": "06/12 20:46",
+    "ts": 1796590001.0
    },
    {
-    "titolo": "In arrivo freddo e vento da Nord-Est",
-    "descrizione": "Effetti soprattutto su basso Adriatico e regioni meridionali",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/in-arrivo-freddo-e-vento-da-nord-est_fbbef8ae-d59d-423b-8ec9-de05d8c31de0.html",
-    "ora": "06/12 12:20",
-    "ts": 1796559611.0
+    "titolo": "Garlasco, i pm scavano sul silenzio di Marino. Chi lo ha spinto a tacere?",
+    "descrizione": "I 'non ricordo' di Garofano, 'ma mai dato per certo il sangue sui pedali della bici'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/garlasco-i-pm-scavano-sul-silenzio-di-marino.-chi-lo-ha-spinto-a-tacere_57ad0dbf-9c39-4f22-b516-6ba64cb7d637.html",
+    "ora": "06/12 19:54",
+    "ts": 1796586860.0
    },
    {
-    "titolo": "Perde uno scarpone e non riesce a rientrare, recuperato a Cortina",
-    "descrizione": "Disavventura per un turista irlandese, in azione anche l'elicottero",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/perde-uno-scarpone-e-non-riesce-a-rientrare-recuperato-a-cortina_93f6506f-1818-442e-80bf-5db1f852112d.html",
-    "ora": "06/12 12:19",
-    "ts": 1796559598.0
+    "titolo": "Nella chat di classe la compagna svestita con l'IA, l'autore confessa",
+    "descrizione": "È' un ragazzino di 13-14 anni, coetaneo della vittima. I genitori avevano presentato una denuncia",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/nella-chat-di-classe-la-compagna-svestita-con-lia-lautore-confessa_4e99af2e-248d-43e4-96cd-5df72eb0fffa.html",
+    "ora": "06/12 19:24",
+    "ts": 1796585043.0
    },
    {
-    "titolo": "Cadavere di un uomo nel veronese, ipotesi vittima di un'aggressione",
-    "descrizione": "E' il titolare di un'officina, trovato con lesioni alla testa",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/cadavere-di-un-uomo-nel-veronese-ipotesi-vittima-di-unaggressione_76d7739e-b130-4029-8fda-54ef2b3954c5.html",
-    "ora": "06/12 12:17",
-    "ts": 1796559451.0
+    "titolo": "Megan Markle a sorpresa in una trattoria di Roma",
+    "descrizione": "Pommidoro pubblica lo scatto con la moglie di Harry sorridente",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/megan-markle-a-sorpresa-in-una-trattoria-di-roma_13e1ef6c-027b-4417-9dea-3b91aef739f2.html",
+    "ora": "06/12 19:15",
+    "ts": 1796584517.0
    },
    {
-    "titolo": "Ubriaco in auto col figlio di 5 anni scappa e fa incidente, denunciato",
-    "descrizione": "L'episodio ieri sera lungo la Tangenziale di Mestre",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/ubriaco-in-auto-col-figlio-di-5-anni-scappa-e-fa-incidente-denunciato_613e08c6-2689-40bd-b32d-38d5589543e0.html",
-    "ora": "06/12 11:24",
-    "ts": 1796556254.0
+    "titolo": "L'avvocato Taormina e il 'nemico' Garofano, 'Tanti scontri'",
+    "descrizione": "'Contenziosi molto ruvidi dal delitto di Cogne. Un ufficiale non dovrebbe fare consulente'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/lavvocato-taormina-e-il-nemico-garofano-tanti-scontri_4b46d75f-9a58-40f5-a8f0-5ed67394b005.html",
+    "ora": "06/12 18:37",
+    "ts": 1796582271.0
    },
    {
-    "titolo": "Giovane investito e ucciso nella Marsica, conducente senza patente",
-    "descrizione": "L'impatto a Luco dei Marsi, investitore aggredito dagli amici della vittima",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/giovane-investito-e-ucciso-nella-marsica-conducente-senza-patente_e62c79f6-f571-43ac-be10-88ed5fc97f16.html",
-    "ora": "06/12 10:32",
-    "ts": 1796553128.0
+    "titolo": "Trovato cadavere nella sua officina, ferite da taglio al corpo",
+    "descrizione": "Forse un'aggressione dopo un tentativo di furto, ma potrebbe essere un suicidio",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/trovato-cadavere-nella-sua-officina-ferite-da-taglio-al-corpo-_76d7739e-b130-4029-8fda-54ef2b3954c5.html",
+    "ora": "06/12 18:31",
+    "ts": 1796581875.0
    },
    {
-    "titolo": "Ladispoli, donna uccisa a coltellate in casa: fermato il figlio",
-    "descrizione": "L'uomo bloccato mentre tentava la fuga, è un 49enne con precedenti. Ha confessato",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/ladispoli-donna-uccisa-a-coltellate-in-casa-fermato-il-figlio_721316df-564a-4e07-b563-7eea46995a95.html",
-    "ora": "06/12 10:20",
-    "ts": 1796552447.0
+    "titolo": "Al via 'Roma Città Aperta', Andrea Delogu inaugura il festival degli scacchi",
+    "descrizione": "Al Pigneto 300 giocatori da 5 continenti. Carconi: 'Formidabile strumento integrazione'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/al-via-roma-citta-aperta-andrea-delogu-inaugura-il-festival-degli-scacchi_01c9de12-8c2b-41c2-9b38-3cb1f2dfc69e.html",
+    "ora": "06/12 18:05",
+    "ts": 1796580327.0
    },
    {
-    "titolo": "Lavoro sommerso all'ippodromo di Agnano, 5 le aziende sospese",
-    "descrizione": "Blitz dei carabinieri, diciassette i lavoratori irregolari. Trovata anche dose di cocaina",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/lavoro-sommerso-allippodromo-di-agnano-5-le-aziende-sospese_2c935cd9-3543-4abb-9373-e74a03ee694d.html",
-    "ora": "06/12 10:08",
-    "ts": 1796551689.0
+    "titolo": "Polemica a Foggia sul 'presepe palestinese', parroco 'non è scelta politica'",
+    "descrizione": "Don D'Ecclesia: \"Il presepe non è di destra o sinistra, indica l'ambientazione storica\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/polemica-a-foggia-sul-presepe-palestinese-parroco-non-e-scelta-politica_92c49e3a-b1be-4673-937a-2d132e9d2240.html",
+    "ora": "06/12 18:04",
+    "ts": 1796580241.0
    },
    {
-    "titolo": "Donna uccisa a coltellate in casa, fermato il figlio",
-    "descrizione": "Nella notte vicino a Roma, indagano i carabinieri",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/donna-uccisa-a-coltellate-in-casa-fermato-il-figlio_95acae11-c693-4116-a5f4-be0f119c1636.html",
-    "ora": "06/12 09:00",
-    "ts": 1796547620.0
+    "titolo": "'Accoltellata da mio figlio', chiama il 112 prima di morire",
+    "descrizione": "L'aggressione durante lite in casa. Confessa il 49enne fermato dai carabinieri",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/accoltellata-da-mio-figlio-chiama-il-112-prima-di-morire_721316df-564a-4e07-b563-7eea46995a95.html",
+    "ora": "06/12 17:53",
+    "ts": 1796579602.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Esplosione in un appartamento nel Teramano, due donne ferite, illesa bimba",
+    "descrizione": "Ipotesi cedimento del serbatoio dell'acqua di un vecchio termocamino",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/06/esplosione-in-un-appartamento-nel-teramano-due-donne-ferite-illesa-bimba_8458d945-502f-461f-a397-681aa90ff410.html",
+    "ora": "06/12 15:13",
+    "ts": 1796570012.0
+   },
    {
     "titolo": "Smontata tra le polemiche la slitta-scivolo in piazza a Teramo",
     "descrizione": "La struttura non aveva il nulla-osta della Soprintendenza",
@@ -168,25 +175,39 @@
     "ts": 1796230363.0
    },
    {
-    "titolo": "Concessioni balneari, istituzioni e operatori chiedono certezze",
-    "descrizione": "Oltre 300 persone partecipano al convegno a Giulianova",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/01/concessioni-balneari-istituzioni-e-operatori-chiedono-certezze_671c35ea-1113-44cc-a50b-f83e8f911130.html",
-    "ora": "01/12 21:54",
-    "ts": 1796162065.0
+    "titolo": "Avezzano firma ad Agnone il protocollo per candidare i focaracci all'Unesco",
+    "descrizione": "Iniziativa con 37 Comuni di quattro regioni per valorizzare il rito dei fuochi",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/06/avezzano-firma-ad-agnone-il-protocollo-per-candidare-i-focaracci-allunesco_cd05327e-e4f1-407c-aef4-17da793be064.html",
+    "ora": "06/12 18:53",
+    "ts": 1796583209.0
    },
    {
-    "titolo": "Famiglia nel bosco, il Tribunale dispone la visita della Neuropsichiatria",
-    "descrizione": "Tutrice e Servizio sociale non hanno accompagnato i bimbi ad appuntamento fissato al 16/11",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/01/famiglia-nel-bosco-il-tribunale-dispone-la-visita-della-neuropsichiatria_b272af90-5715-4db2-b7e6-db128ad4a704.html",
-    "ora": "01/12 21:52",
-    "ts": 1796161973.0
+    "titolo": "A Caramanico gli Stati Generali dei Borghi d'Abruzzo e Molise",
+    "descrizione": "Nasce il premio dedicato a Kihlgren, tributo a Mario Mazzocca",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/06/a-caramanico-gli-stati-generali-dei-borghi-dabruzzo-e-molise_4c82a4fe-c4e8-47cd-a75e-7efe515bd48c.html",
+    "ora": "06/12 18:53",
+    "ts": 1796583191.0
+   },
+   {
+    "titolo": "Coldiretti, 'bene Regione su caro gasolio, ora risorse rapide a imprese'",
+    "descrizione": "Stanziamento di 4,15 milioni di euro per compensare la maggiorazione dei costi",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/06/coldiretti-bene-regione-su-caro-gasolio-ora-risorse-rapide-a-imprese_c1177e83-7801-4654-8172-39618f51e185.html",
+    "ora": "06/12 18:06",
+    "ts": 1796580391.0
+   },
+   {
+    "titolo": "Operaio abruzzese morto in Egitto, Cgil 'chiarire dinamica incidente'",
+    "descrizione": "Gianni Ermili, 44 anni, investito da un treno mentre stava lavorando",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/06/operaio-abruzzese-morto-in-egitto-cgil-chiarire-dinamica-incidente_d3d6af4f-9eb0-4ca6-a8a5-0a7c7b892b29.html",
+    "ora": "06/12 14:52",
+    "ts": 1796568744.0
    },
    {
     "titolo": "Pescara, cento anni fa il via libera alla nuova città e Provincia",
     "descrizione": "Di Biase ricostruisce la svolta attraverso le missive dell'epoca",
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/06/pescara-cento-anni-fa-il-via-libera-alla-nuova-citta-e-provincia_5a315eda-6583-424e-82b0-96c0270d5b4c.html",
-    "ora": "06/12 11:38",
-    "ts": 1796557113.0
+    "ora": "06/12 13:38",
+    "ts": 1796564314.0
    },
    {
     "titolo": "Giovane investito e ucciso nella Marsica, conducente senza patente",
@@ -194,27 +215,6 @@
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/05/giovane-investito-e-ucciso-nella-marsica-conducente-senza-patente_53e71cb5-ed4f-402a-8a8d-a3e600787003.html",
     "ora": "06/12 08:55",
     "ts": 1796547335.0
-   },
-   {
-    "titolo": "Sinappe difende polizia penitenziaria di Pescara, 'basta accuse sui social'",
-    "descrizione": "Sindacato valuta azioni a tutela degli agenti dopo sequestro droga e cellulari",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/05/sinappe-difende-polizia-penitenziaria-di-pescara-basta-accuse-sui-social_fbdbb986-06e4-4294-b9e4-a69d22d19077.html",
-    "ora": "05/12 18:31",
-    "ts": 1796495485.0
-   },
-   {
-    "titolo": "Taekwondo, Francesco Scamolla conquista il bronzo agli Assoluti",
-    "descrizione": "Prestigioso podio nazionale per il Centro Taekwondo Celano guidato dai maestri Cotturone",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/05/taekwondo-francesco-scamolla-conquista-il-bronzo-agli-assoluti_356e261b-0a43-488c-b0da-7c2c89a96197.html",
-    "ora": "05/12 18:22",
-    "ts": 1796494967.0
-   },
-   {
-    "titolo": "Sindaci d'Italia, in Abruzzo ultima tappa delle assemblee organizzative",
-    "descrizione": "De Luca, 'basta potere calato dall'alto, restituiamo forza e voce ai sindaci'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/05/sindaci-ditalia-in-abruzzo-ultima-tappa-delle-assemblee-organizzative_d3727f6a-bc12-4a4f-8cba-8e83c26ef4a8.html",
-    "ora": "05/12 17:52",
-    "ts": 1796493127.0
    }
   ]
  }
