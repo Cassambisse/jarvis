@@ -1,151 +1,179 @@
 {
- "aggiornato": "2026-12-14T08:31:50.273430+00:00",
+ "aggiornato": "2026-12-15T07:26:54.042696+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Terremoto di magnitudo 4.1 nel Cosentino, non sono stati segnalati danni",
-    "descrizione": "L'epicentro ad Acri ad una profondità di 12 chilometri. Altre due scosse di 2.1 e 2.4",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/terremoto-di-magnitudo-4.1-nel-cosentino-non-segnalati-danni_7b299621-86cd-4b18-b859-adf65b14d031.html",
-    "ora": "14/12 08:25",
-    "ts": 1797236750.0
+    "titolo": "Putin al G20: 'In Ucraina non è un'invasione'. Gli europei fanno muro",
+    "descrizione": "Lo zar in video: 'Pronti a tavolo con Usa e Ue'. Lavrov fuori dalla foto di gruppo",
+    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/putin-al-g20-in-ucraina-non-e-uninvasione.-gli-europei-fanno-muro_de6e9805-39d7-4118-b7fb-084532b77b37.html",
+    "ora": "15/12 06:47",
+    "ts": 1797317263.0
    },
    {
-    "titolo": "Al via il vertice, Trump è 'sicuro che i leader saranno rispettosi nei confronti di Putin'",
-    "descrizione": "Il presidente russo interverrà via Zoom, Lavrov in presenza. Il Cremlino: 'Si parlerà solo di economia'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/al-via-il-vertice-trump-e-sicuro-che-i-leader-saranno-rispettosi-nei-confronti_e4734df5-4415-4ecc-a654-9fee093a1e32.html",
-    "ora": "14/12 08:25",
-    "ts": 1797236736.0
+    "titolo": "Conte e Schlein non rompono, ma ancora manca l'intesa",
+    "descrizione": "C'è volontà di andare avanti insieme .\"Difesa, protezione\", le parole scartate su Kiev",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/14/conte-e-schlein-non-rompono-ma-ancora-manca-lintesa_dd46973d-0644-4d0d-947a-0818fad54596.html",
+    "ora": "15/12 06:03",
+    "ts": 1797314602.0
    },
    {
-    "titolo": "Terremoto in Cina di magnitudo 5,8. Almeno 61 i morti",
-    "descrizione": "I feriti sono 116. Il terremoto avvenuto alle 05:13 ora locale",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/terremoto-in-cina-di-magnitudo-58.-almeno-61-i-morti_6f0a98f0-dabd-4824-ba99-75f6c002abf6.html",
-    "ora": "14/12 08:22",
-    "ts": 1797236570.0
+    "titolo": "Forte esplosione udita a Riad dopo un allarme aereo",
+    "descrizione": "Intercettato un missile balistico houthi diretto verso la città",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/15/forte-esplosione-udita-a-riad-dopo-un-allarme-aereo_4432b895-854c-4328-a04c-5e167be462c1.html",
+    "ora": "15/12 00:57",
+    "ts": 1797296240.0
    },
    {
-    "titolo": "Londra: 'Cyberattacco russo al nostro settore energetico a giugno'",
-    "descrizione": "Downing Street annuncia sanzioni contro un'unità dei servizi di sicurezza russi",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/-londra-cyberattacco-russo-al-nostro-settore-energetico-a-giugno-_4e651dca-fce0-421d-9b6e-8d4968eb0c42.html",
-    "ora": "14/12 08:12",
-    "ts": 1797235927.0
+    "titolo": "È morto lo storico leader indigeno Raoni, simbolo della difesa dell'Amazzonia",
+    "descrizione": "Si è spento all'età di 94 anni. Fu ascoltato da numerosi capi di Stato",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/morto-lo-storico-leader-indigeno-raoni-simbolo-della-difesa-dellamazzonia_96cc5528-bf16-45fb-b511-bf0fa2e08992.html",
+    "ora": "14/12 19:50",
+    "ts": 1797277816.0
    },
    {
-    "titolo": "++ Cremlino, 'al G20 si parla solo di economia' ++",
-    "descrizione": "Il portavoce conferma l'intervento di Putin online",
-    "link": "https://www.ansa.it/sito/notizie/flash/2026/12/14/-cremlino-al-g20-si-parla-solo-di-economia-_dee604de-1440-4aec-963f-06b14b8be2b1.html",
-    "ora": "14/12 08:03",
-    "ts": 1797235438.0
+    "titolo": "Fuga dalla Casa Bianca, Miller alle prese con un esodo",
+    "descrizione": "Almeno otto funzionari verso l'addio, mentre il Congresso a guida dem affila le armi",
+    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/fuga-dalla-casa-bianca-miller-alle-prese-con-un-esodo_3035b78c-f60a-4a27-b8c3-708898571a6c.html",
+    "ora": "14/12 19:22",
+    "ts": 1797276128.0
    },
    {
-    "titolo": "Calcio: il futuro azzurro è già qui, l'Under 17 campione del mondo per la prima volta",
-    "descrizione": "Battuta la Spagna in finale. Mattarella: \"vi aspetto al Quirinale\"",
-    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/mondiale-under-17-litalia-batte-la-spagna-3-1-per-la-prima-volta-e-campione-del_47c3a679-ecc2-4d0f-8726-88c511d952e9.html",
-    "ora": "14/12 07:33",
-    "ts": 1797233615.0
+    "titolo": "I futuri euro col design 'fiumi e uccelli', la Bce ha deciso",
+    "descrizione": "Il verdetto dai sondaggi fra gli europei. Italia e Grecia erano per Leonardo e la Callas",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/14/bce-design-fiumi-e-uccelli-per-le-nuove-banconote-delleuro_84a09043-7f15-40e1-b13a-7f5eacf5d849.html",
+    "ora": "14/12 19:14",
+    "ts": 1797275695.0
    },
    {
-    "titolo": "Kallas: 'Oggi nuove sanzioni alla Russia e le estenderemo per tre anni'",
-    "descrizione": "L'Alto rappresentante Ue': 'Zelensky dovrebbe essere al G20, la guerra colpisce il mondo'",
-    "link": "https://www.ansa.it/europa/notizie/rubriche/voceeurodeputati/2026/12/14/kallas-oggi-nuove-sanzioni-alla-russia-e-le-estenderemo-per-tre-anni_29a290d7-6166-44af-91ec-b452380895ee.html",
-    "ora": "14/12 07:32",
-    "ts": 1797233557.0
+    "titolo": "Mattarella: \"L'equilibrio tra i poteri è antidoto alla tirannia della maggioranza\"",
+    "descrizione": "Colloquio con 'il Mulino', 'la sfrontata disparità tra i ricchi e poveri è inaccettabile'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/14/mattarella-lequilibrio-tra-i-poteri-e-antidoto-alla-tirannia-della-maggioranza_b96b884c-8b86-45db-8567-e0715a397ff4.html",
+    "ora": "14/12 19:13",
+    "ts": 1797275601.0
    },
    {
-    "titolo": "PRIME PAGINE | Conte-Schlein, un vertice per chiarirsi su programma e prospettive",
+    "titolo": "Tanto tuonò che piovve",
     "descrizione": "",
-    "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/14/prime-pagine-conte-schlein-un-vertice-per-chiarirsi-su-programma-e-prospettive_4e3d3df7-2fbd-45e4-b842-5078c67f9047.html",
-    "ora": "14/12 07:01",
-    "ts": 1797231705.0
+    "link": "https://www.ansa.it/sito/podcast/la_fabbrica_della_realta/2026/12/14/tanto-tuono-che-piovve_672f5857-f7bf-4399-827e-00f3dd559250.html",
+    "ora": "14/12 18:47",
+    "ts": 1797274046.0
    },
    {
-    "titolo": "Amodei mette in guardia: 'Anthropic non sa bene cosa accade nei suoi modelli, IA imprevedibile'",
-    "descrizione": "'Immessa una grande quantità di dati, l'apprendimento avviene in modalità auto-organizzante'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/amodei-mette-in-guardia-anthropic-non-sa-bene-cosa-accade-nei-suoi_a2f92ae7-86cd-4a4a-aeca-0cb0b4995bcf.html",
-    "ora": "14/12 06:27",
-    "ts": 1797229673.0
+    "titolo": "Atene vacilla per il 'Watergate greco', spunta l'ipotesi voto anticipato",
+    "descrizione": "Pressing sul premier Mitsotakis dopo le ultime rivelazioni sul caso intercettazioni",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/atene-vacilla-per-il-watergate-greco-spunta-lipotesi-voto-anticipato_774ea0d8-0932-480b-b0dd-5da398162e60.html",
+    "ora": "14/12 18:11",
+    "ts": 1797271912.0
    },
    {
-    "titolo": "Conte-Schlein,un vertice per chiarirsi su programma e prospettive",
-    "descrizione": "La segretaria dem: 'Vediamoci e troviamo una soluzione'. Il leader del M5s: 'Primarie senza esplicitare alcuni dettagli'",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html",
-    "ora": "13/12 20:52",
-    "ts": 1797195140.0
+    "titolo": "Nature, la Via Lattea fra i fiori e specie minacciate nelle foto del 2026",
+    "descrizione": "Anche il selfie degli astronauti e alghe come nessuno le ha mai viste",
+    "link": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/14/nature-la-via-lattea-fra-i-fiori-e-specie-minacciate-nelle-foto-del_bac9e2a8-e96f-43fc-bc6a-f5c551d95c2f.html",
+    "ora": "14/12 18:01",
+    "ts": 1797271311.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Terremoto di magnitudo 4.1 nel Cosentino, non sono stati segnalati danni",
-    "descrizione": "L'epicentro ad Acri ad una profondità di 12 chilometri. Altre due scosse di 2.1 e 2.4",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/terremoto-di-magnitudo-4.1-nel-cosentino-non-segnalati-danni_7b299621-86cd-4b18-b859-adf65b14d031.html",
-    "ora": "14/12 08:25",
-    "ts": 1797236750.0
+    "titolo": "Libera, sette commercianti su 10 non conoscono le tutele contro il pizzo",
+    "descrizione": "In cima alla fiducia degli operatori famiglia, forze dell'ordine e volontariato",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/libera-sette-commercianti-su-10-non-conoscono-le-tutele-contro-il-pizzo_478f60e4-0d18-44ee-af81-4a397f68a984.html",
+    "ora": "14/12 19:03",
+    "ts": 1797274980.0
    },
    {
-    "titolo": "Spaccio nei boschi, giovane sequestrato e torturato, due arresti",
-    "descrizione": "L'operazione della Squadra Mobile di Lecco diretta dalla Dda di Milano",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/spaccio-nei-boschi-giovane-sequestrato-e-torturato-due-arresti_8f5acc09-a7d8-4d93-a777-2ef9a67b81bb.html",
-    "ora": "14/12 08:18",
-    "ts": 1797236329.0
+    "titolo": "Famiglia nel bosco: Pillon, confido niente ostacoli per rientro bimbi a Natale",
+    "descrizione": "Entro il 18 dicembre dovranno essere presentate controdeduzioni a istanza",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/famiglia-nel-bosco-pillon-confido-niente-ostacoli-per-rientro-bimbi_14dc1f04-7c11-470e-8a36-69d196eaba2b.html",
+    "ora": "14/12 18:34",
+    "ts": 1797273248.0
    },
    {
-    "titolo": "#AccadeOggi",
-    "descrizione": "I principali avvenimenti previsti per la giornata",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/accadeoggi_2183f2a5-adfd-4643-b3a9-5da356b1b3f2.html",
-    "ora": "14/12 08:01",
-    "ts": 1797235290.0
+    "titolo": "Martoccia nuovo direttore generale Alleanza Contro il Cancro",
+    "descrizione": "Ha ricoperto medesimo incarico all'Istituto Superiore di Sanità",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/martoccia-nuovo-direttore-generale-alleanza-contro-il-cancro_9c08720b-6462-403f-b665-fb9ae77f3f9d.html",
+    "ora": "14/12 18:13",
+    "ts": 1797272008.0
    },
    {
-    "titolo": "Droga pagata anche con armi e legami con 'ndrangheta, 13 arresti a Napoli",
-    "descrizione": "Indagine scattata dopo dichiarazioni di uomo di fiducia del narcos Imperiale",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/droga-pagata-anche-con-armi-e-legami-con-ndrangheta-13-arresti-a-napoli_1f1782f5-133e-4b79-9f8b-1cb7ba8a9439.html",
-    "ora": "14/12 07:38",
-    "ts": 1797233922.0
+    "titolo": "Accoltellato a scuola, convalidato arresto e carcere minorile per 15enne",
+    "descrizione": "Risposte confuse al gip. Difesa, \"vicinanza a parti offese. Ragazzo va aiutato e curato\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/accoltellato-a-scuola-convalidato-arresto-e-carcere-minorile-per-15enne_1f22d67c-278b-4dac-b50e-864402a211a1.html",
+    "ora": "14/12 18:04",
+    "ts": 1797271468.0
    },
    {
-    "titolo": "I fratelli Elkann indagati per i quadri dell'eredità",
-    "descrizione": "I legali: 'Violato il segreto istruttorio. Staff di Margherita: 'Finalmente si farà luce'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/i-fratelli-elkann-indagati-per-i-quadri-delleredita_53a42b8c-8673-4d1c-bd25-c410cba5a5c0.html",
-    "ora": "14/12 07:36",
-    "ts": 1797233778.0
+    "titolo": "'Il caso dei 30 secondi', un'altra hostess accusa in aula il sindacalista",
+    "descrizione": "Teste nel processo per diffamazione: 'Molestata anche io'. Lui: 'È un complotto'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/il-caso-dei-30-secondi-unaltra-hostess-accusa-in-aula-il-sindacalista_a5beea03-4b8a-4d1c-be2c-f47125f1944d.html",
+    "ora": "14/12 17:55",
+    "ts": 1797270955.0
    },
    {
-    "titolo": "Drone con droga e cellulari per il carcere di Frosinone, un arresto",
-    "descrizione": "Sequestrati quasi due chili tra hashish e cacaina",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/drone-con-droga-e-cellulari-per-il-carcere-di-frosinone-un-arresto_9e6e6de8-4f0e-4d1f-9586-d1ed0e6c587b.html",
-    "ora": "13/12 20:41",
-    "ts": 1797194461.0
+    "titolo": "16enne ucciso, Gennaro Tufano 'sono distrutto, non volevamo ucciderlo'",
+    "descrizione": "Difesa dopo interrogatorio, 'ha ammesso presenza, non sapevano che la ferita fosse grave'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/16enne-ucciso-gennaro-tufano-sono-distrutto-non-volevamo-ucciderlo_9e13b5a9-654b-4871-b98e-e5d17fc3a7ac.html",
+    "ora": "14/12 16:55",
+    "ts": 1797267339.0
    },
    {
-    "titolo": "Anziani coniugi morti in casa a Ferrara, ipotesi omicidio-suicidio",
-    "descrizione": "Uno dei due sarebbe stato gravemente malato, accertamenti della Polizia",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/anziani-coniugi-morti-in-casa-a-ferrara-ipotesi-omicidio-suicidio_7f65a5b3-ac13-4aa9-9020-5e2d54a38b27.html",
-    "ora": "13/12 20:08",
-    "ts": 1797192487.0
+    "titolo": "Sentenze scritte con l'IA, il Csm censura una giudice di Torino",
+    "descrizione": "Decisione della sezione disciplinare per una magistrata della Corte d'Appello",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/sentenze-scritte-con-lia-il-csm-censura-una-giudice-di-torino_c567d37b-9cd2-4164-ad4f-c0084d0537e1.html",
+    "ora": "14/12 16:30",
+    "ts": 1797265853.0
    },
    {
-    "titolo": "Klaus Davi: 'Accerchiato e aggredito dagli ultrà fuori dallo stadio Olimpico'",
-    "descrizione": "'Mi hanno sferrato due pugni quando gli ho risposto di essere un giornalista'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/klaus-davi-accerchiato-e-aggredito-dagli-ultra-fuori-dallo-stadio-olimpico_072a083b-0ba3-425f-a20b-b8094992de1a.html",
-    "ora": "13/12 19:47",
-    "ts": 1797191272.0
+    "titolo": "Ventenne ucciso a Bra, i due arrestati rientravano in Italia",
+    "descrizione": "Sono un 19enne albanese e un 22enne kosovaro, domani l'udienza a Trieste",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/ventenne-ucciso-a-bra-i-due-arrestati-rientravano-in-italia_cb78330a-b824-444b-99b3-817ad090793b.html",
+    "ora": "14/12 16:20",
+    "ts": 1797265218.0
    },
    {
-    "titolo": "Precipitò dalla finestra e morì, l'ombra del femminicidio",
-    "descrizione": "Il compagno indagato per l'omicidio. Difesa: 'L'indagine dirà che è estraneo",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/donna-precipita-dal-balcone-e-muore-lipotesi-del-femminicidio_51d86495-c41e-4ad9-94b1-9d2096cccf6d.html",
-    "ora": "13/12 19:36",
-    "ts": 1797190582.0
+    "titolo": "Lite in casa, una donna accoltellata in provincia di Imperia",
+    "descrizione": "L'aggressione a Perinaldo, carabinieri hanno avviato le indagini",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/-lite-in-casa-una-donna-accoltellata-in-provincia-di-imperia-_fb1947e2-ff9d-4bf2-a895-cb7a443abaec.html",
+    "ora": "14/12 16:02",
+    "ts": 1797264135.0
    },
    {
-    "titolo": "Segregata in casa dalla sorella, sequestrati manuali contro il 'malocchio'",
-    "descrizione": "Non si esclude la pista dei riti satanici. La 23enne è in gravi condizioni",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/ragazza-23enne-sequestrata-e-picchiata-a-campobasso-arrestati-la-sorella-e-un-uomo_3750830b-08d7-4b80-8c6f-c41ace9a8240.html",
-    "ora": "13/12 19:13",
-    "ts": 1797189238.0
+    "titolo": "Accoltellata sotto casa nell'imperiese, è mistero sull'aggressore",
+    "descrizione": "Marito della donna era al lavoro. Carabinieri stanno visionando immagini telecamere",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/accoltellata-sotto-casa-nellimperiese-e-mistero-sullaggressore_4b3a338a-16bd-44f2-98bf-43a817a108b0.html",
+    "ora": "14/12 15:46",
+    "ts": 1797263162.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Consiglio provinciale Teramo approva vendita cabinovia Prati di Tivo",
+    "descrizione": "Via libera con astensione della minoranza, stima a 5,87 milioni di euro",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/consiglio-provinciale-teramo-approva-vendita-cabinovia-prati-di-tivo_a01975c0-98f5-4996-a71d-bf7c6f237bd6.html",
+    "ora": "14/12 19:37",
+    "ts": 1797277043.0
+   },
+   {
+    "titolo": "Art Bonus, all'Aquila confronto per la seconda tappa del tour nazionale",
+    "descrizione": "Marsilio, coinvolgere cittadini e imprese nella tutela del patrimonio abruzzese",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/art-bonus-allaquila-confronto-per-la-seconda-tappa-del-tour-nazionale_4436dcff-b1f6-4042-898a-0e7b5f4cd916.html",
+    "ora": "14/12 19:37",
+    "ts": 1797277024.0
+   },
+   {
+    "titolo": "Wanda Marasco e Francesca Scotti vincono il Premio Teramo 2026",
+    "descrizione": "Per un racconto inedito e nella nuova sezione raccolta edita",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/wanda-marasco-e-francesca-scotti-vincono-il-premio-teramo-2026_cfab4d0c-b8fd-476b-9867-21e243fbc022.html",
+    "ora": "14/12 19:36",
+    "ts": 1797277007.0
+   },
+   {
+    "titolo": "Qualità della vita 2026, Pescara la migliore tra le abruzzesi",
+    "descrizione": "Seguono L'Aquila, Teramo e Chieti. Tutte le province in calo rispetto al 2025",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/qualita-della-vita-2026-pescara-la-migliore-tra-le-abruzzesi_1036a3d6-ae10-4b53-b473-ab97e31c0f4c.html",
+    "ora": "14/12 11:34",
+    "ts": 1797248083.0
+   },
    {
     "titolo": "Giornata della Montagna, centinaia di studenti a Teramo con il Cai",
     "descrizione": "Proiezione docufilm sui tratturi, relazione progetti Ermes ed Fsl e tavolo 2027",
@@ -168,53 +196,25 @@
     "ts": 1797006515.0
    },
    {
-    "titolo": "Esaltavano la violenza contro i docenti, perquisizioni per due minorenni",
-    "descrizione": "Operazione dei carabinieri nel Chietino, legati ad un circuito estremista",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/13/esaltavano-la-violenza-contro-i-docenti-perquisizioni-per-due-minorenni_7af475bf-9951-4e95-8b95-c9238381a210.html",
-    "ora": "13/12 18:14",
-    "ts": 1797185646.0
+    "titolo": "Export, in Abruzzo +4,3% nei primi nove mesi del 2026",
+    "descrizione": "Nona regione italiana. Frenano le vendite verso l'Ue, crescono quelle extra Ue",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/export-in-abruzzo-43-nei-primi-nove-mesi-del-2026_a17a7abc-fdc2-4cd5-a90d-33e5a3f68085.html",
+    "ora": "14/12 19:49",
+    "ts": 1797277780.0
    },
    {
-    "titolo": "Incidente sul lavoro, operaio colpito da lastra di alluminio nell'Aquilano",
-    "descrizione": "Ricoverato ad Avezzano, non è in pericolo di vita",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/13/incidente-sul-lavoro-operaio-colpito-da-lastra-di-alluminio-nellaquilano_27fbe4a1-4052-4a6d-8f2e-50b3615fadd9.html",
-    "ora": "13/12 18:13",
-    "ts": 1797185590.0
+    "titolo": "Lampada ferisce studente a Pescara, visita del presidente della Provincia",
+    "descrizione": "De Luca al Liceo Classico per incontrare il giovane tornato a scuola",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/lampada-ferisce-studente-a-pescara-visita-del-presidente-della-provincia_065daf3c-d220-4c17-aff6-32ba4cc0aa7b.html",
+    "ora": "14/12 19:49",
+    "ts": 1797277767.0
    },
    {
-    "titolo": "Firmato all'Aquila il 'Manifesto delle imprese culturali e creative'",
-    "descrizione": "Nasce un'associazione per condividere bandi, spazi e competenze",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/12/firmato-allaquila-il-manifesto-delle-imprese-culturali-e-creative_8c30c78f-1b54-4a64-a776-fd4114b03fd6.html",
-    "ora": "12/12 19:03",
-    "ts": 1797102223.0
-   },
-   {
-    "titolo": "Castel di Sangro accoglie la reliquia di Celestino V",
-    "descrizione": "A 732 anni dal 'Gran Rifiuto' arriva la Lucerna del Perdono",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/12/castel-di-sangro-accoglie-la-reliquia-di-celestino-v_12ec4874-d9ad-493c-8e5a-da9aa53433e3.html",
-    "ora": "12/12 17:19",
-    "ts": 1797095956.0
-   },
-   {
-    "titolo": "Inps Servizi, nuovo appello operatori dall'Aquila dopo sentenza di Crotone",
-    "descrizione": "I lavoratori del contact center chiedono il quarto livello e gli arretrati",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/12/inps-servizi-nuovo-appello-operatori-dallaquila-dopo-sentenza-di-crotone_80eda26e-fec0-47eb-bd0f-868a608ede92.html",
-    "ora": "12/12 17:00",
-    "ts": 1797094846.0
-   },
-   {
-    "titolo": "Il 'Paolo Tosti' di Ortona conquista un nuovo premio al Senato",
-    "descrizione": "Riconoscimento al progetto della 3^D, il 15 dicembre la cerimonia a Roma",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/12/il-paolo-tosti-di-ortona-conquista-un-nuovo-premio-al-senato_f3fcecf0-3162-4965-821d-7fd7d9e8f407.html",
-    "ora": "12/12 16:28",
-    "ts": 1797092905.0
-   },
-   {
-    "titolo": "Accordo sulla vertenza Aura, 'tutela per i 46 lavoratori'",
-    "descrizione": "Biondi, 'risultato importante per le famiglie e per il futuro del nostro territorio'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/12/accordo-sulla-vertenza-aura-tutela-per-i-46-lavoratori_87728190-4a1a-4f2a-8bea-557b1d9eabd9.html",
-    "ora": "12/12 16:27",
-    "ts": 1797092862.0
+    "titolo": "Intesa sulla proroga delle 'zone rosse' all'Aquila fino al 15 giugno 2027",
+    "descrizione": "Vigilanza rafforzata al terminal di Collemaggio, a Santa Maria Paganica e piazzale Paoli",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/intesa-sulla-proroga-delle-zone-rosse-allaquila-fino-al-15-giugno-2027_4f6f63a3-a594-4a17-8191-fc553c99cadf.html",
+    "ora": "14/12 19:49",
+    "ts": 1797277752.0
    }
   ]
  }
