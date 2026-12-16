@@ -1,151 +1,158 @@
 {
- "aggiornato": "2026-12-15T07:26:54.042696+00:00",
+ "aggiornato": "2026-12-16T04:40:56.615026+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Putin al G20: 'In Ucraina non è un'invasione'. Gli europei fanno muro",
-    "descrizione": "Lo zar in video: 'Pronti a tavolo con Usa e Ue'. Lavrov fuori dalla foto di gruppo",
-    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/putin-al-g20-in-ucraina-non-e-uninvasione.-gli-europei-fanno-muro_de6e9805-39d7-4118-b7fb-084532b77b37.html",
-    "ora": "15/12 06:47",
-    "ts": 1797317263.0
+    "titolo": "Trump scarica Zelensky: 'Non vuole l'accordo, deve dimettersi'",
+    "descrizione": "'Resta perché l'Europa gli dà i soldi'. Pioggia di missili su Kiev durante il G20",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
+    "ora": "16/12 01:02",
+    "ts": 1797382968.0
    },
    {
-    "titolo": "Conte e Schlein non rompono, ma ancora manca l'intesa",
-    "descrizione": "C'è volontà di andare avanti insieme .\"Difesa, protezione\", le parole scartate su Kiev",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/14/conte-e-schlein-non-rompono-ma-ancora-manca-lintesa_dd46973d-0644-4d0d-947a-0818fad54596.html",
-    "ora": "15/12 06:03",
-    "ts": 1797314602.0
+    "titolo": "L'Estranea è fuori dalla shortlist degli Oscar",
+    "descrizione": "In corsa la musica di Artificial, gli effetti di Mineo per Nolan e Marianelli con Wildwood",
+    "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/lestranea-e-fuori-dalla-shortlist-degli-oscar_89b6eb99-a6f7-4e12-9965-443e46bf76e6.html",
+    "ora": "15/12 23:29",
+    "ts": 1797377365.0
    },
    {
-    "titolo": "Forte esplosione udita a Riad dopo un allarme aereo",
-    "descrizione": "Intercettato un missile balistico houthi diretto verso la città",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/15/forte-esplosione-udita-a-riad-dopo-un-allarme-aereo_4432b895-854c-4328-a04c-5e167be462c1.html",
-    "ora": "15/12 00:57",
-    "ts": 1797296240.0
+    "titolo": "Nvidia dimezza la capitalizzazione dai massimi storici e brucia 2.900 miliardi",
+    "descrizione": "La società di Jensen Huang ancora in difficoltà, cede più del 3% a Wall Street",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html",
+    "ora": "15/12 22:14",
+    "ts": 1797372879.0
    },
    {
-    "titolo": "È morto lo storico leader indigeno Raoni, simbolo della difesa dell'Amazzonia",
-    "descrizione": "Si è spento all'età di 94 anni. Fu ascoltato da numerosi capi di Stato",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/morto-lo-storico-leader-indigeno-raoni-simbolo-della-difesa-dellamazzonia_96cc5528-bf16-45fb-b511-bf0fa2e08992.html",
-    "ora": "14/12 19:50",
-    "ts": 1797277816.0
+    "titolo": "Coppa Italia: il Bologna batte il Palermo ai rigori e vai ai quarti",
+    "descrizione": "Decisivo Skorupski. 1-1 nei tempi regolamentari. I rossoblu affronteranno l'Inter",
+    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/coppa-italia-il-bologna-batte-il-palermo-ai-rigori-e-vai-ai-quarti_872c1161-9503-4c48-aa60-12558a4aba19.html",
+    "ora": "15/12 22:09",
+    "ts": 1797372591.0
    },
    {
-    "titolo": "Fuga dalla Casa Bianca, Miller alle prese con un esodo",
-    "descrizione": "Almeno otto funzionari verso l'addio, mentre il Congresso a guida dem affila le armi",
-    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/fuga-dalla-casa-bianca-miller-alle-prese-con-un-esodo_3035b78c-f60a-4a27-b8c3-708898571a6c.html",
-    "ora": "14/12 19:22",
-    "ts": 1797276128.0
+    "titolo": "Arriva al Senato il ddl per l'inno di Mameli in Costituzione",
+    "descrizione": "Il provvedimento arriva in aula forte dell'unanimità ottenuta in Commissione Affari costituzionali",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/15/domani-arriva-al-senato-il-ddl-per-linno-di-mameli-in-costituzione_28911767-5aee-4050-adb7-73001917e9ad.html",
+    "ora": "15/12 21:43",
+    "ts": 1797371031.0
    },
    {
-    "titolo": "I futuri euro col design 'fiumi e uccelli', la Bce ha deciso",
-    "descrizione": "Il verdetto dai sondaggi fra gli europei. Italia e Grecia erano per Leonardo e la Callas",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/14/bce-design-fiumi-e-uccelli-per-le-nuove-banconote-delleuro_84a09043-7f15-40e1-b13a-7f5eacf5d849.html",
-    "ora": "14/12 19:14",
-    "ts": 1797275695.0
+    "titolo": "Neonata di 4 mesi uccisa da un procione domestico in un asilo abusivo in Florida",
+    "descrizione": "L'animale era libero di girare nell'abitazione dove venivano accuditi oltre dodici bambini",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/15/neonata-di-4-mesi-uccisa-da-un-procione-domestico-in-un-asilo-abusivo-in-florida_359e166b-5de3-48d5-9f7f-a6cbd7d63661.html",
+    "ora": "15/12 21:28",
+    "ts": 1797370111.0
    },
    {
-    "titolo": "Mattarella: \"L'equilibrio tra i poteri è antidoto alla tirannia della maggioranza\"",
-    "descrizione": "Colloquio con 'il Mulino', 'la sfrontata disparità tra i ricchi e poveri è inaccettabile'",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/14/mattarella-lequilibrio-tra-i-poteri-e-antidoto-alla-tirannia-della-maggioranza_b96b884c-8b86-45db-8567-e0715a397ff4.html",
-    "ora": "14/12 19:13",
-    "ts": 1797275601.0
+    "titolo": "Accoltellato in diretta social, il 21enne fermato: \"Non sono stato io\"",
+    "descrizione": "Convalidato il fermo e la stessa misura per Tufano: \"Non ho visto il mio amico colpire Argint\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/accoltellato-in-diretta-social-il-21enne-fermato-non-sono-stato-io_172803aa-87cb-48a9-885c-661c5559876e.html",
+    "ora": "15/12 21:28",
+    "ts": 1797370085.0
    },
    {
-    "titolo": "Tanto tuonò che piovve",
-    "descrizione": "",
-    "link": "https://www.ansa.it/sito/podcast/la_fabbrica_della_realta/2026/12/14/tanto-tuono-che-piovve_672f5857-f7bf-4399-827e-00f3dd559250.html",
-    "ora": "14/12 18:47",
-    "ts": 1797274046.0
+    "titolo": "Manovra: la Lega incassa Quota 64, salta l'incremento Ires per le banche",
+    "descrizione": "La maggioranza sblocca due maxi-emendamenti. Si punta ad andare in Aula domenica",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/15/manovra-pacchetto-di-7-emendamenti-del-governo-da-norme-sulle-banche-al-tfr_080a3cc2-3e13-4e87-807b-033aac532b16.html",
+    "ora": "15/12 20:44",
+    "ts": 1797367481.0
    },
    {
-    "titolo": "Atene vacilla per il 'Watergate greco', spunta l'ipotesi voto anticipato",
-    "descrizione": "Pressing sul premier Mitsotakis dopo le ultime rivelazioni sul caso intercettazioni",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/atene-vacilla-per-il-watergate-greco-spunta-lipotesi-voto-anticipato_774ea0d8-0932-480b-b0dd-5da398162e60.html",
-    "ora": "14/12 18:11",
-    "ts": 1797271912.0
+    "titolo": "Dai Giochi alla speranza di Kean Talingdan dopo Crans-Montana, il PHOTOANSA 2026 a Milano",
+    "descrizione": "Il ragazzo sopravvissuto al rogo di Capodanno: 'Mi prenderò tutto dalla vita'",
+    "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/14/photoansa-2026-dodici-mesi-negli-scatti-dei-fotoreporter-dellagenzia-la-presentazione_b76c4c7f-1729-416d-93c8-09d4c8234c5e.html",
+    "ora": "15/12 20:12",
+    "ts": 1797365561.0
    },
    {
-    "titolo": "Nature, la Via Lattea fra i fiori e specie minacciate nelle foto del 2026",
-    "descrizione": "Anche il selfie degli astronauti e alghe come nessuno le ha mai viste",
-    "link": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/14/nature-la-via-lattea-fra-i-fiori-e-specie-minacciate-nelle-foto-del_bac9e2a8-e96f-43fc-bc6a-f5c551d95c2f.html",
-    "ora": "14/12 18:01",
-    "ts": 1797271311.0
+    "titolo": "Pg chiede più di venti condanne nel Ruby ter, '4 anni a Karima'",
+    "descrizione": "L'ex showgirl Faggioli in aula, 'dipendevo da Berlusconi, mi dava 10mila euro al mese'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/ruby-ter-pg-chiede-la-condanna-di-karima-a-4-anni_f04ad233-48da-4904-ae52-2c9ba2d71ddc.html",
+    "ora": "15/12 20:01",
+    "ts": 1797364890.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Libera, sette commercianti su 10 non conoscono le tutele contro il pizzo",
-    "descrizione": "In cima alla fiducia degli operatori famiglia, forze dell'ordine e volontariato",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/libera-sette-commercianti-su-10-non-conoscono-le-tutele-contro-il-pizzo_478f60e4-0d18-44ee-af81-4a397f68a984.html",
-    "ora": "14/12 19:03",
-    "ts": 1797274980.0
+    "titolo": "Mandato a processo a Milano l'omicida di Aurora Livoli",
+    "descrizione": "Valdez aveva confessato. Gup rigetta istanza della difesa,a gennaio al via il dibattimento",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/mandato-a-processo-a-milano-lomicida-di-aurora-livoli_1fea34a2-01b9-481f-b9d0-276fedc4780a.html",
+    "ora": "15/12 22:30",
+    "ts": 1797373813.0
    },
    {
-    "titolo": "Famiglia nel bosco: Pillon, confido niente ostacoli per rientro bimbi a Natale",
-    "descrizione": "Entro il 18 dicembre dovranno essere presentate controdeduzioni a istanza",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/famiglia-nel-bosco-pillon-confido-niente-ostacoli-per-rientro-bimbi_14dc1f04-7c11-470e-8a36-69d196eaba2b.html",
-    "ora": "14/12 18:34",
-    "ts": 1797273248.0
+    "titolo": "Altre ombre sul caso Garlasco, indagato il perito dell'appello bis",
+    "descrizione": "De Stefano denunciato da difesa Stasi, analizzò Dna su unghie. Domani Garofano davanti pm",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/domani-a-pavia-linterrogatorio-dellex-comandante-dei-ris-garofano_6cdf3509-641d-48ec-b56c-64fb6bc60e33.html",
+    "ora": "15/12 22:29",
+    "ts": 1797373746.0
    },
    {
-    "titolo": "Martoccia nuovo direttore generale Alleanza Contro il Cancro",
-    "descrizione": "Ha ricoperto medesimo incarico all'Istituto Superiore di Sanità",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/martoccia-nuovo-direttore-generale-alleanza-contro-il-cancro_9c08720b-6462-403f-b665-fb9ae77f3f9d.html",
-    "ora": "14/12 18:13",
-    "ts": 1797272008.0
+    "titolo": "Femminicidio nel Ragusano, fermato un 24enne",
+    "descrizione": "I due avevano avuto una relazione, la donna colpita con arma da taglio",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/donna-trovata-morta-nel-ragusano-fermato-un-24enne_5ba5762f-79ff-4dee-a58d-f6384999442e.html",
+    "ora": "15/12 21:40",
+    "ts": 1797370844.0
    },
    {
-    "titolo": "Accoltellato a scuola, convalidato arresto e carcere minorile per 15enne",
-    "descrizione": "Risposte confuse al gip. Difesa, \"vicinanza a parti offese. Ragazzo va aiutato e curato\"",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/accoltellato-a-scuola-convalidato-arresto-e-carcere-minorile-per-15enne_1f22d67c-278b-4dac-b50e-864402a211a1.html",
-    "ora": "14/12 18:04",
-    "ts": 1797271468.0
+    "titolo": "Accoltellato in diretta social, il 21enne fermato: \"Non sono stato io\"",
+    "descrizione": "Convalidato il fermo e la stessa misura per Tufano: \"Non ho visto il mio amico colpire Argint\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/accoltellato-in-diretta-social-il-21enne-fermato-non-sono-stato-io_172803aa-87cb-48a9-885c-661c5559876e.html",
+    "ora": "15/12 21:28",
+    "ts": 1797370085.0
    },
    {
-    "titolo": "'Il caso dei 30 secondi', un'altra hostess accusa in aula il sindacalista",
-    "descrizione": "Teste nel processo per diffamazione: 'Molestata anche io'. Lui: 'È un complotto'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/il-caso-dei-30-secondi-unaltra-hostess-accusa-in-aula-il-sindacalista_a5beea03-4b8a-4d1c-be2c-f47125f1944d.html",
-    "ora": "14/12 17:55",
-    "ts": 1797270955.0
+    "titolo": "Pg chiede più di venti condanne nel Ruby ter, '4 anni a Karima'",
+    "descrizione": "L'ex showgirl Faggioli in aula, 'dipendevo da Berlusconi, mi dava 10mila euro al mese'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/ruby-ter-pg-chiede-la-condanna-di-karima-a-4-anni_f04ad233-48da-4904-ae52-2c9ba2d71ddc.html",
+    "ora": "15/12 20:01",
+    "ts": 1797364890.0
    },
    {
-    "titolo": "16enne ucciso, Gennaro Tufano 'sono distrutto, non volevamo ucciderlo'",
-    "descrizione": "Difesa dopo interrogatorio, 'ha ammesso presenza, non sapevano che la ferita fosse grave'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/16enne-ucciso-gennaro-tufano-sono-distrutto-non-volevamo-ucciderlo_9e13b5a9-654b-4871-b98e-e5d17fc3a7ac.html",
-    "ora": "14/12 16:55",
-    "ts": 1797267339.0
+    "titolo": "Valditara, soppresso il taglio di docenti e personale Ata della scuola, come promesso",
+    "descrizione": "Depositato emendamento governativo, le coperture arrivano da banche e assicurazioni",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/valditara-soppresso-il-taglio-di-docenti-e-personale-ata-della-scuola-come-promesso_595bb35f-ca29-44c0-87fb-e80c1e9ca4f0.html",
+    "ora": "15/12 19:36",
+    "ts": 1797363371.0
    },
    {
-    "titolo": "Sentenze scritte con l'IA, il Csm censura una giudice di Torino",
-    "descrizione": "Decisione della sezione disciplinare per una magistrata della Corte d'Appello",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/sentenze-scritte-con-lia-il-csm-censura-una-giudice-di-torino_c567d37b-9cd2-4164-ad4f-c0084d0537e1.html",
-    "ora": "14/12 16:30",
-    "ts": 1797265853.0
+    "titolo": "Disastro ferroviario di Pioltello, confermata l'assoluzione per ex vertici Rfi",
+    "descrizione": "Pg chiedeva di ribaltare verdetto in appello per l'ex ad e altri. I legali: \"Caduto teorema\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/disastro-ferroviario-di-pioltello-confermata-lassoluzione-per-ex-vertici-rfi_be0402bf-ca18-4814-a2d2-292098c2b283.html",
+    "ora": "15/12 19:27",
+    "ts": 1797362859.0
    },
    {
-    "titolo": "Ventenne ucciso a Bra, i due arrestati rientravano in Italia",
-    "descrizione": "Sono un 19enne albanese e un 22enne kosovaro, domani l'udienza a Trieste",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/ventenne-ucciso-a-bra-i-due-arrestati-rientravano-in-italia_cb78330a-b824-444b-99b3-817ad090793b.html",
-    "ora": "14/12 16:20",
-    "ts": 1797265218.0
+    "titolo": "#AccadeOggi",
+    "descrizione": "I principali avvenimenti previsti per la giornata",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
+    "ora": "15/12 19:25",
+    "ts": 1797362759.0
    },
    {
-    "titolo": "Lite in casa, una donna accoltellata in provincia di Imperia",
-    "descrizione": "L'aggressione a Perinaldo, carabinieri hanno avviato le indagini",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/-lite-in-casa-una-donna-accoltellata-in-provincia-di-imperia-_fb1947e2-ff9d-4bf2-a895-cb7a443abaec.html",
-    "ora": "14/12 16:02",
-    "ts": 1797264135.0
+    "titolo": "Bambino di 11 anni muore mentre scia con il padre in Alto Adige",
+    "descrizione": "Pm di Bolzano ha aperto un fascicolo. Nello stesso comprensorio morì Matilde Lorenzi",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/bambino-di-11-anni-muore-mentre-scia-con-il-padre-in-alto-adige_e3e14503-f6e7-4905-b72c-eb94e27d5d27.html",
+    "ora": "15/12 19:19",
+    "ts": 1797362357.0
    },
    {
-    "titolo": "Accoltellata sotto casa nell'imperiese, è mistero sull'aggressore",
-    "descrizione": "Marito della donna era al lavoro. Carabinieri stanno visionando immagini telecamere",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/accoltellata-sotto-casa-nellimperiese-e-mistero-sullaggressore_4b3a338a-16bd-44f2-98bf-43a817a108b0.html",
-    "ora": "14/12 15:46",
-    "ts": 1797263162.0
+    "titolo": "Coppia di imprenditori sequestrata e rapinata in casa a Milano",
+    "descrizione": "Rubati 100mila euro e gioielli, la babysitter dà l'allarme. I ladri in fuga",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/coppia-di-imprenditori-sequestrata-e-rapinata-in-casa-a-milano_06a3a83a-797e-47d2-819a-0cbeb8dfc5c8.html",
+    "ora": "15/12 19:17",
+    "ts": 1797362230.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Scuola e odio online, Ugs Abruzzo 'la repressione non basta, servono psicologi'",
+    "descrizione": "Dopo i casi di Teramo e del Vastese, chiesto alla Regione un tavolo sul disagio giovanile",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/15/scuola-e-odio-online-ugs-abruzzo-la-repressione-non-basta-servono-psicologi_fed3cb46-141c-4cec-a673-46a8883eb2ba.html",
+    "ora": "15/12 14:39",
+    "ts": 1797345542.0
+   },
    {
     "titolo": "Consiglio provinciale Teramo approva vendita cabinovia Prati di Tivo",
     "descrizione": "Via libera con astensione della minoranza, stima a 5,87 milioni di euro",
@@ -196,25 +203,18 @@
     "ts": 1797006515.0
    },
    {
-    "titolo": "Export, in Abruzzo +4,3% nei primi nove mesi del 2026",
-    "descrizione": "Nona regione italiana. Frenano le vendite verso l'Ue, crescono quelle extra Ue",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/export-in-abruzzo-43-nei-primi-nove-mesi-del-2026_a17a7abc-fdc2-4cd5-a90d-33e5a3f68085.html",
-    "ora": "14/12 19:49",
-    "ts": 1797277780.0
+    "titolo": "Sanità Abruzzo, conti sotto controllo, stima positiva per il 2026",
+    "descrizione": "Tavolo di monitoraggio al Mef: Lea in soglia di adempienza, cresce spesa personale",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/15/sanita-abruzzo-conti-sotto-controllo-stima-positiva-per-il-2026_f85fde75-3a2f-4d8a-b6fc-72170a10516c.html",
+    "ora": "15/12 20:03",
+    "ts": 1797365005.0
    },
    {
-    "titolo": "Lampada ferisce studente a Pescara, visita del presidente della Provincia",
-    "descrizione": "De Luca al Liceo Classico per incontrare il giovane tornato a scuola",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/lampada-ferisce-studente-a-pescara-visita-del-presidente-della-provincia_065daf3c-d220-4c17-aff6-32ba4cc0aa7b.html",
-    "ora": "14/12 19:49",
-    "ts": 1797277767.0
-   },
-   {
-    "titolo": "Intesa sulla proroga delle 'zone rosse' all'Aquila fino al 15 giugno 2027",
-    "descrizione": "Vigilanza rafforzata al terminal di Collemaggio, a Santa Maria Paganica e piazzale Paoli",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/intesa-sulla-proroga-delle-zone-rosse-allaquila-fino-al-15-giugno-2027_4f6f63a3-a594-4a17-8191-fc553c99cadf.html",
-    "ora": "14/12 19:49",
-    "ts": 1797277752.0
+    "titolo": "Maltrattava convivente e figlia piccola, condannato a 4 anni e sei mesi",
+    "descrizione": "Il caso a Chieti, l'uomo picchiava la piccola anche solo se piangeva",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/15/maltrattava-convivente-e-figlia-piccola-condannato-a-4-anni-e-sei-mesi_623f8b30-a02b-4803-b97c-d3391774a7e5.html",
+    "ora": "15/12 17:59",
+    "ts": 1797357552.0
    }
   ]
  }
