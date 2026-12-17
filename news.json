@@ -1,85 +1,141 @@
 {
- "aggiornato": "2026-12-17T00:47:42.336447+00:00",
+ "aggiornato": "2026-12-17T10:51:03.674067+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Coppa Italia, la Fiorentina batte il Napoli ai rigori e va ai quarti",
-    "descrizione": "Dopo l'1-1 al 90' decisivi gli errori dal dischetto di Politano e Alisson",
-    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_d437b511-02cd-4f26-aaa1-c42c14db94a5.html",
-    "ora": "16/12 22:18",
-    "ts": 1797459495.0
+    "titolo": "La spesa mondiale per la difesa al record di 2.887 miliardi, l'industria italiana accelera",
+    "descrizione": "Report di Mediobanca, crescono a doppia cifra i ricavi delle multinazionali del settore",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-spesa-mondiale-per-la-difesa-record-2.887-miliardi-lindustria-italiana-accelera_d9012735-bb7c-49c1-a7e7-759428fc81ca.html",
+    "ora": "17/12 10:23",
+    "ts": 1797502992.0
    },
    {
-    "titolo": "Aliscafo contro gli scogli a Ponza, quattro feriti",
-    "descrizione": "Un componente dell'equipaggio è grave. Gli abitanti: 'Un forte boato'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/aliscafo-contro-gli-scogli-a-ponza-quattro-feriti_8e0c5419-fea4-49a2-bcf8-4044595c43b1.html",
-    "ora": "16/12 22:08",
-    "ts": 1797458883.0
+    "titolo": "Il Pd apre alla proposta di Avs sull'Ucraina: 'Doveroso proteggere i civili'",
+    "descrizione": "Boccia: 'Questo passa attraverso la possibilità di difendere'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/il-pd-apre-alla-proposta-di-avs-sullucraina-doveroso-proteggere-i-civili_ce7841ce-bf14-49a6-8311-34c10346b08e.html",
+    "ora": "17/12 10:17",
+    "ts": 1797502631.0
    },
    {
-    "titolo": "L'Ue replica a Trump: 'Noi con Kiev'. E Parigi spinge sullo scudo anti-missili",
-    "descrizione": "Zelensky al vertice dei leader Ue: 'Pronto a ballare il tango, ma non cedo il Donbass'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
-    "ora": "16/12 22:05",
-    "ts": 1797458701.0
+    "titolo": "Donne più prudenti alla guida, il 19,8% delle vittime contro l'80,2% di uomini",
+    "descrizione": "Italia quart'ultima in Europa su sicurezza stradale, davanti a Croazia, Romania, Bulgaria",
+    "link": "https://www.ansa.it/canale_motori/notizie/sicurezza/2026/12/17/donne-piu-prudenti-alla-guida-il-198-delle-vittime-contro-l802_6d0c18f5-7a02-4700-b7ac-aa50cf88f26f.html",
+    "ora": "17/12 10:08",
+    "ts": 1797502087.0
    },
    {
-    "titolo": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
-    "descrizione": "Le vittime tutte nepalesi. Eisenkot avvia pianificazione per creare 3.000 nuove case in Cisgiordania",
-    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
-    "ora": "16/12 21:30",
-    "ts": 1797456606.0
+    "titolo": "Ucraina: Cremlino, 'i cessate il fuoco non si applicheranno al Mar Nero'",
+    "descrizione": "Peskov: 'Potrebbero continuare i raid'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/ucraina-cremlino-i-cessate-il-fuoco-non-si-applicheranno-al-mar-nero_c8aca34e-6750-400a-9e51-bae461728db2.html",
+    "ora": "17/12 10:04",
+    "ts": 1797501841.0
    },
    {
-    "titolo": "Garlasco, Garofano in procura: \"Abbiamo sempre lavorato onestamente\"",
-    "descrizione": "L'ex comandante dei Ris ha rilasciato dichiarazioni spontanee",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/garlasco-garofano-in-procura-io-e-miei-collaboratori-abbiamo-sempre-lavorato-onestamente_36ee7255-4d01-489d-a8fc-778506923b8a.html",
-    "ora": "16/12 19:49",
-    "ts": 1797450584.0
+    "titolo": "Aliscafo contro gli scogli a Ponza. Rocca: \"In arrivo sommozzatori e un elicottero\"",
+    "descrizione": "Il presidente della Regione Lazio ringrazia gli operatori impegnati nell'emergenza",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aliscafo-contro-gli-scogli-a-ponza.-rocca-in-arrivo-sommozzatori-e-un-elicottero_5ff413e7-ec0e-4331-a25d-befdbfd02568.html",
+    "ora": "17/12 09:59",
+    "ts": 1797501579.0
    },
    {
-    "titolo": "La manovra in Aula alla Camera da domenica, il voto finale a Montecitorio il 22 dicembre",
-    "descrizione": "Capigruppo stabilisce il timing, concordato la chiusura in commissione sabato mattina",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/la-manovra-in-aula-alla-camera-da-domenica-il-voto-finale-a-montecitorio-il-22-dicembre_7aacee87-2724-4fd1-bd03-a1765654d7ed.html",
-    "ora": "16/12 19:34",
-    "ts": 1797449690.0
+    "titolo": "Il Senato filippino vota l'impeachment per Sara Duterte, sarà destituita",
+    "descrizione": "Media, il verdetto comporta l'impossibilità di candidarsi alle presidenziali del 2028",
+    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/il-senato-filippino-vota-limpeachment-per-sara-duterte-sara-destituita_1b4a6010-301d-4a75-84ef-59f35a2fa124.html",
+    "ora": "17/12 09:57",
+    "ts": 1797501441.0
    },
    {
-    "titolo": "Schlein: 'Bene Conte sul sostegno a Kiev'. Ma lui ribadisce il 'no alle armi'",
-    "descrizione": "Avs annuncia una proposta per superare lo stallo. La segretaria dem: 'L'unità è una pratica faticosa'",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/schlein-bene-che-conte-confermi-il-sostegno-a-kiev-nel-programma_21545cb7-ddcb-43fb-b112-ecea223771d8.html",
-    "ora": "16/12 19:29",
-    "ts": 1797449353.0
+    "titolo": "Idf sospende i lanci di mortaio in Siria e Libano dopo l'attacco alla base Onu",
+    "descrizione": "Fino al completamento dell'indagine sull'errore che ha causato la morte di 4 caschi blu",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html",
+    "ora": "17/12 09:56",
+    "ts": 1797501374.0
    },
    {
-    "titolo": "Huang ammette: 'Non solo Alice, anche altre amanti straniere'",
-    "descrizione": "Timori per la sicurezza nazionale. Cinque stati Usa fanno causa alle big dell'Ia di America e Cina",
-    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/16/nyt-jensen-huang-ha-avuto-relazioni-con-piu-donne-straniere_84b44a0d-4880-4106-bf78-715e1eee7464.html",
-    "ora": "16/12 19:11",
-    "ts": 1797448302.0
+    "titolo": "Brasile: Bolsonaro chiede una riduzione della pena a 22 anni",
+    "descrizione": "L'ex presidente attualmente sta scontando una condanna a 27 anni",
+    "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/brasile-bolsonaro-chiede-una-riduzione-della-pena-a-22-anni_b0801aba-7456-485b-91d1-87c0cab84e5f.html",
+    "ora": "17/12 09:48",
+    "ts": 1797500880.0
    },
    {
-    "titolo": "La scelta per l'ex Ilva è Arvedi, al via trattativa in esclusiva",
-    "descrizione": "Urso: 'Progetto più solido'. Tavolo di confronto con i sindacati",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/urso-per-ex-ilva-trattativa-in-esclusiva-con-arvedi-progetto-solido_e533c933-3ad5-4a13-8f91-a8bcf799045b.html",
-    "ora": "16/12 19:10",
-    "ts": 1797448206.0
+    "titolo": "Save The Children, 100mila bambini soli arrivati in Italia via mare in 10 anni",
+    "descrizione": "Alla vigilia della Giornata dei migranti, al via la campagna 'Prima di tutto, minori'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/save-the-children-100mila-bambini-soli-arrivati-in-italia-via-mare_aa7b44b0-0415-49c6-931d-d655fe4dfa2e.html",
+    "ora": "17/12 09:18",
+    "ts": 1797499125.0
    },
    {
-    "titolo": "Fine vita, Cappato a 20 anni dalla morte di Welby: 'Oggi la Chiesa chieda scusa'",
-    "descrizione": "Dall'Associazione Coscioni nuovo ricorso alla Consulta, 'violati gli obblighi'. La Russa: 'Serve una legge'",
-    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/16/fine-vita-cappato-a-20-anni-dalla-morte-di-welby-oggi-la-chiesa-chieda_4d1d42ec-543c-4ddb-835b-259e2942897a.html",
-    "ora": "16/12 19:06",
-    "ts": 1797448005.0
+    "titolo": "Scontro tra auto nella notte a Roma, morti due ragazzi",
+    "descrizione": "Tre feriti trasportati in ospedale, accertamenti sulla dinamica",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/scontro-tra-auto-nella-notte-a-roma-morti-due-ragazzi_db21e107-eba8-44cd-ab49-cb34ac370c9c.html",
+    "ora": "17/12 09:01",
+    "ts": 1797498111.0
    }
   ],
   "cronaca": [
    {
+    "titolo": "A Padova 400 interventi chirurgici per il mesotelioma pleurico",
+    "descrizione": "La neoplasia colpisce soprattutto chi è stato esposto all'amianto",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/a-padova-400-interventi-chirurgici-per-il-mesotelioma-pleurico_710beac5-3ebd-449d-ad1c-a41bf4ae1d31.html",
+    "ora": "17/12 10:31",
+    "ts": 1797503508.0
+   },
+   {
+    "titolo": "Aliscafo contro gli scogli a Ponza. Rocca: \"In arrivo sommozzatori e un elicottero\"",
+    "descrizione": "Il presidente della Regione Lazio ringrazia gli operatori impegnati nell'emergenza",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aliscafo-contro-gli-scogli-a-ponza.-rocca-in-arrivo-sommozzatori-e-un-elicottero_5ff413e7-ec0e-4331-a25d-befdbfd02568.html",
+    "ora": "17/12 09:59",
+    "ts": 1797501579.0
+   },
+   {
+    "titolo": "Molotov contro la casa della ex, fermato l'ex editore de L'Unità Stefanelli",
+    "descrizione": "Avrebbe anche minacciato con una pistola il figlio della donna, oggi l'interrogatorio",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/molotov-contro-la-casa-della-ex-fermato-lex-editore-de-lunita-stefanelli_33c36cb4-870e-400c-844c-a4bd4a0ab018.html",
+    "ora": "17/12 09:55",
+    "ts": 1797501305.0
+   },
+   {
+    "titolo": "Save The Children, 100mila bambini soli arrivati in Italia via mare in 10 anni",
+    "descrizione": "Alla vigilia della Giornata dei migranti, al via la campagna 'Prima di tutto, minori'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/save-the-children-100mila-bambini-soli-arrivati-in-italia-via-mare_aa7b44b0-0415-49c6-931d-d655fe4dfa2e.html",
+    "ora": "17/12 09:18",
+    "ts": 1797499125.0
+   },
+   {
+    "titolo": "Scontro tra auto nella notte a Roma, morti due ragazzi",
+    "descrizione": "Tre feriti trasportati in ospedale, accertamenti sulla dinamica",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/scontro-tra-auto-nella-notte-a-roma-morti-due-ragazzi_db21e107-eba8-44cd-ab49-cb34ac370c9c.html",
+    "ora": "17/12 09:01",
+    "ts": 1797498111.0
+   },
+   {
+    "titolo": "Sfugge all'alt dei carabinieri e muore dopo un inseguimento",
+    "descrizione": "Si è schiantato contro un albero. E' accaduto in provincia di Udine",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/sfugge-allalt-dei-carabinieri-e-muore-dopo-un-inseguimento_3e77d16d-aa5d-4b7f-a853-a9fcd714e155.html",
+    "ora": "17/12 08:59",
+    "ts": 1797497944.0
+   },
+   {
     "titolo": "Aliscafo contro gli scogli a Ponza, quattro feriti",
     "descrizione": "I più gravi sono il comandante e 2 marinai",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/aliscafo-contro-gli-scogli-a-ponza-quattro-feriti_8e0c5419-fea4-49a2-bcf8-4044595c43b1.html",
-    "ora": "16/12 23:58",
-    "ts": 1797465516.0
+    "ora": "17/12 07:52",
+    "ts": 1797493970.0
+   },
+   {
+    "titolo": "Undicenne morto sugli sci, la pista resta sotto sequestro",
+    "descrizione": "Pm Bolzano hanno compiuto un sopralluogo, nei prossimi giorni la decisione sull'autopsia",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/undicenne-morto-sugli-sci-la-pista-resta-sotto-sequestro_43e5f00c-0853-430f-86fc-6c6ca1fc06b1.html",
+    "ora": "17/12 07:30",
+    "ts": 1797492632.0
+   },
+   {
+    "titolo": "++ Sfugge ad alt dei carabinieri e muore dopo inseguimento ++",
+    "descrizione": "Si è schiantato contro un albero. E' accaduto in provincia di Udine",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/-sfugge-ad-alt-dei-carabinieri-e-muore-dopo-inseguimento-_39910a5d-fdd1-401d-90ec-f63137f45ddb.html",
+    "ora": "17/12 07:20",
+    "ts": 1797492031.0
    },
    {
     "titolo": "Anziana trovata morta nella sua abitazione, casa a soqquadro",
@@ -87,62 +143,6 @@
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/anziana-trovata-morta-nella-sua-abitazione-casa-a-soqquadro_769282af-a572-4fe1-9c75-f11c1e5b0e2c.html",
     "ora": "16/12 21:14",
     "ts": 1797455667.0
-   },
-   {
-    "titolo": "Mafia e maxi riciclaggio, sequestri per 60 milioni di euro",
-    "descrizione": "L'inchiesta della Dia da una segnalazione dell'Aise. Sequestrato anche un resort di lusso",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/mafia-e-maxi-riciclaggio-sequestri-per-60-milioni-di-euro_ce4792f3-ff06-4254-b053-b637c24ed927.html",
-    "ora": "16/12 19:59",
-    "ts": 1797451160.0
-   },
-   {
-    "titolo": "Garlasco, Garofano in procura: \"Abbiamo sempre lavorato onestamente\"",
-    "descrizione": "L'ex comandante dei Ris ha rilasciato dichiarazioni spontanee",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/garlasco-garofano-in-procura-io-e-miei-collaboratori-abbiamo-sempre-lavorato-onestamente_36ee7255-4d01-489d-a8fc-778506923b8a.html",
-    "ora": "16/12 19:49",
-    "ts": 1797450584.0
-   },
-   {
-    "titolo": "Usb, 'a Borgo Mezzanone operazione massiva della polizia, case marchiate'",
-    "descrizione": "'Somiglia più a un rastrellamento fascista che a un censimento'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/usb-a-borgo-mezzanone-operazione-massiva-della-polizia-case-marchiate_80d15de8-e6e3-4015-af81-f8ac6c33981d.html",
-    "ora": "16/12 19:05",
-    "ts": 1797447910.0
-   },
-   {
-    "titolo": "La rapina a Milano, 'dicevano dacci i soldi o ti ammazziamo'",
-    "descrizione": "Sui social nuovo video col bandito che carica la pistola: 'Mi hanno trovato'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/rapina-in-villa-a-milano-lipotesi-dei-professionisti-arrivati-dallest-europa_85cb6c5b-ffd9-483b-9349-37998663fd1a.html",
-    "ora": "16/12 18:56",
-    "ts": 1797447381.0
-   },
-   {
-    "titolo": "L'invito a cena e poi lo stupro in casa a piazza di Spagna a Roma, arrestato",
-    "descrizione": "La 34enne trovata in strada sotto choc, si è rifugiata in bagno ed è riuscita a fuggire",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/linvito-a-cena-e-poi-lo-stupro-in-casa-a-piazza-di-spagna-a-roma-arrestato_ef69fd89-f80d-4b94-91db-e4294f3f6585.html",
-    "ora": "16/12 18:53",
-    "ts": 1797447212.0
-   },
-   {
-    "titolo": "Assistente sociale aggredita, flash mob dei colleghi sui social",
-    "descrizione": "L'iniziativa a Modugno, nel Barese. La solidarietà del sindaco: 'Conosco il loro lavoro'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/assistente-sociale-aggredita-flash-mob-dei-colleghi-sui-social_745e785f-815c-44fe-a3e8-6c728b049c00.html",
-    "ora": "16/12 18:10",
-    "ts": 1797444652.0
-   },
-   {
-    "titolo": "Garofano, 'io e miei collaboratori abbiamo sempre lavorato onestamente'",
-    "descrizione": "L'ex comandante dei Ris ha rilasciato dichiarazioni spontanee alla Procura di Pavia",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/garofano-io-e-miei-collaboratori-abbiamo-sempre-lavorato-onestamente_74cbcd46-73b5-4e54-9a07-70f91f5827c9.html",
-    "ora": "16/12 18:00",
-    "ts": 1797444029.0
-   },
-   {
-    "titolo": "'Diffamarono Silvio Berlusconi', condannata la Rai e Sigfrido Ranucci",
-    "descrizione": "La decisione della Corte d'Appello di Milano per l'accostamento dell'ex premier alle stragi del '93",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/diffamarono-silvio-berlusconi-condannata-la-rai-e-sigfrido-ranucci_e96d3920-78e2-42f9-8f9a-6329c66de20b.html",
-    "ora": "16/12 17:59",
-    "ts": 1797443954.0
    }
   ],
   "abruzzo": [
