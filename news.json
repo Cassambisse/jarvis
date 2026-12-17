@@ -1,85 +1,106 @@
 {
- "aggiornato": "2026-12-17T18:14:55.177740+00:00",
+ "aggiornato": "2026-12-17T22:41:23.955445+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Caso Epstein: la Camera Usa supera il veto di Trump, ora tocca al Senato esprimersi",
-    "descrizione": "A maggioranza aggirato il veto del presidente sulla legge sulla trasparenza su Epstein. Per ora il provvedimento ha ricevuto 415 voti a favore e cinque contrari",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-    "ora": "17/12 18:08",
-    "ts": 1797530897.0
+    "titolo": "Conference League, un'Atalanta da poker si qualifica agli ottavi di finale",
+    "descrizione": "Apre e chiude Scamacca, Samardzic e su rigore Ederson eliminano il Mjällby",
+    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-unatalanta-da-poker-si-qualifica-agli-ottavi-di-finale_7e527700-5e44-40a6-85db-b52972cc3b31.html",
+    "ora": "17/12 22:16",
+    "ts": 1797545799.0
    },
    {
-    "titolo": "Altra rapina milionaria a Milano, svaligiata gioielleria del centro",
-    "descrizione": "Con sedi a Zurigo e via della Spiga. Prosegue la caccia ai rapinatori degli imprenditori",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/rapina-in-gioielleria-in-centro-a-milano-bottino-un-milione-di-euro_0f1299d8-5387-4fb5-b1e4-d20f9dbd5e47.html",
-    "ora": "17/12 18:05",
-    "ts": 1797530712.0
+    "titolo": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
+    "descrizione": "'Scacco matto' bipartisan, prima alla Camera e poi al Senato. Il presidente Usa annuncia battaglia",
+    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
+    "ora": "17/12 21:03",
+    "ts": 1797541384.0
    },
    {
-    "titolo": "Idf sospende i lanci di mortaio in Siria e Libano dopo l'attacco alla base Onu",
-    "descrizione": "Fino al completamento dell'indagine sull'errore che ha causato la morte di 4 caschi blu",
+    "titolo": "Ex Ilva ad Arvedi entro luglio, si parte dal piano per Taranto",
+    "descrizione": "A fine gennaio i miglioramenti sull'offerta. Sindacati, soluzioni lontane per i lavoratori",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-per-urso-contratto-con-arvedi-da-definire-entro-il-29-gennaio_8240baee-edda-4ff9-bfcb-6ff39757302f.html",
+    "ora": "17/12 20:48",
+    "ts": 1797540533.0
+   },
+   {
+    "titolo": "La barricata di Lutnick su Nvidia: 'Alice sarà incriminata'",
+    "descrizione": "Si difende: 'Non è colpa mia', e scarica su Bessent. Blanche lo smentisce",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/nvidia-lutnick-a-breve-lincriminazione-di-alice-huang_16b46fd3-fd15-4c05-ac2a-90da1fcd2fed.html",
+    "ora": "17/12 20:35",
+    "ts": 1797539747.0
+   },
+   {
+    "titolo": "Allarme rientrato su volo Wizz Roma-Tel Aviv, trovata una torcia",
+    "descrizione": "L'oggetto sospetto in cabina di pilotaggio ha fatto scattare il protocollo",
+    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/oggetto-sospetto-in-cabina-di-pilotaggio-volo-per-tel-aviv-rientra-a-fiumicino_330dacd0-d9f6-49e2-9c4b-e577351668a1.html",
+    "ora": "17/12 20:33",
+    "ts": 1797539590.0
+   },
+   {
+    "titolo": "Eisenkot ferma le bombe in Libano e Siria, martedì da Trump",
+    "descrizione": "Sente diversi leader, anche Meloni che incalza: 'Servono gesti concreti'",
     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html",
-    "ora": "17/12 18:04",
-    "ts": 1797530696.0
+    "ora": "17/12 20:25",
+    "ts": 1797539120.0
    },
    {
-    "titolo": "Stellantis smentisce l'aumento di capitale, Urso convoca il tavolo automotive",
-    "descrizione": "In Borsa sulle montagne russe ma chiude con +1,98%. Timori di sindacati e politica",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-chiude-brillante-in-piazza-affari-198.-urso-convoca-il-tavolo-auto_ad0d6811-8e5e-4b36-85fa-0a6b62429606.html",
-    "ora": "17/12 18:04",
-    "ts": 1797530679.0
+    "titolo": "Il governo riscrive la manovra. Le opposizioni attaccano: 'Parlamento svilito'",
+    "descrizione": "Intesa sull'idroelettrico, alle Regioni non basta. Per le pensioni la Difesa 18 miliardi dal 2030",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html",
+    "ora": "17/12 20:21",
+    "ts": 1797538904.0
+   },
+   {
+    "titolo": "No di M5s alla proposta Bonelli-Fratoianni, 'anche loro sono per le armi'",
+    "descrizione": "Avs: 'Noi per l'unità'. Boccia: 'Era un buon contributo, doveroso proteggere i civili'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/no-di-m5s-alla-proposta-bonelli-fratoianni-anche-loro-sono-per-le-armi_ce7841ce-bf14-49a6-8311-34c10346b08e.html",
+    "ora": "17/12 20:13",
+    "ts": 1797538413.0
+   },
+   {
+    "titolo": "Zelensky vede i vertici Ue, altri 3 miliardi in attesa del prestito",
+    "descrizione": "Il 21 gennaio il vertice dei nodi sui finanziamenti. Mosca apre alla tregua nel Mar Nero",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/zelensky-che-cosa-desidero-per-il-2027-la-pace_26f76222-858f-4fcd-990c-40285157ec1d.html",
+    "ora": "17/12 19:42",
+    "ts": 1797536555.0
    },
    {
     "titolo": "La Bce alza ancora i tassi e non si impegna sul futuro",
     "descrizione": "L'Ia spinge la crescita. Lagarde: 'Inflazione più alta e più a lungo'",
     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-i-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html",
-    "ora": "17/12 18:03",
-    "ts": 1797530586.0
-   },
-   {
-    "titolo": "Scontro tra un'auto e un furgone a Roma, morti due ragazzi",
-    "descrizione": "Le vittime avevano 21 e 23 anni, tre feriti in ospedale. Ipotesi mezzo passato col rosso",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/scontro-tra-auto-nella-notte-a-roma-morti-due-ragazzi_db21e107-eba8-44cd-ab49-cb34ac370c9c.html",
-    "ora": "17/12 17:58",
-    "ts": 1797530288.0
-   },
-   {
-    "titolo": "Rivoluzione digitale, droni e IA contro le frodi in agricoltura all'ANSA Incontra",
-    "descrizione": "Agea venerdì 18 dicembre alle 12.00",
-    "link": "https://www.ansa.it/sito/notizie/ansa_incontra/2026/12/17/rivoluzione-digitale-droni-e-ia-contro-le-frodi-in-agricoltura-allansa-incontra_c4a75c9a-5876-4ae4-9780-efd250b34b99.html",
-    "ora": "17/12 17:53",
-    "ts": 1797529989.0
-   },
-   {
-    "titolo": "Manovra: depositato l'emendamento idroelettrico, contratti più brevi e più fondi alle Regioni",
-    "descrizione": "Restano 800 milioni. Concessioni scendono da 20 a 7 anni e quota Gse a 15-25%",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html",
-    "ora": "17/12 17:47",
-    "ts": 1797529638.0
-   },
-   {
-    "titolo": "Meloni agli ambasciatori: 'L'Italia è tornata protagonista'",
-    "descrizione": "A Milano Conferenza dell'Export con 2.500 imprese. Tajani: 'Obiettivo 700 miliardi è possibile'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/news_dalle_ambasciate/2026/12/17/tajani-ambasciatori-sostenitori-delleconomia-italiana-fuori-dai-confini_373e4c1b-d24e-45e7-a2c1-5caab1a35d3a.html",
-    "ora": "17/12 17:46",
-    "ts": 1797529560.0
-   },
-   {
-    "titolo": "Scroll infinito e design compulsivo, maxi multa Ue a TikTok",
-    "descrizione": "Sanzione da 1,9 miliardi. L'azienda fa ricorso: \"È una decisione politica\"",
-    "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
-    "ora": "17/12 17:44",
-    "ts": 1797529479.0
+    "ora": "17/12 18:35",
+    "ts": 1797532538.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Cgil Puglia: 'Domani portiamo a Roma le nostre vertenze da Ilva a Natuzzi'",
-    "descrizione": "Fiom: 'A Montecitorio contro la manovra e la crisi industriale saranno presenti lavoratrici e lavoratori di Stellantis e interinali di Mirafiori'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/cgil-puglia-domani-portiamo-a-roma-le-nostre-vertenze-da-ilva-a-natuzzi_b3381a78-5aad-4ad6-90a8-3aa63763d295.html",
-    "ora": "17/12 18:09",
-    "ts": 1797530994.0
+    "titolo": "Volo Wizz Air rientrato a mezz'ora dal decollo, per una torcia",
+    "descrizione": "All'aeroporto di Fiumicino. Diretto a Tel Aviv, ripartirà in serata",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/volo-wizz-air-rientrato-a-mezzora-dal-decollo-per-una-torcia_27010426-29ab-4f24-b6bd-ad22261ee86d.html",
+    "ora": "17/12 20:35",
+    "ts": 1797539720.0
+   },
+   {
+    "titolo": "Violenza sessuale su una 15enne, il trapper Medy Cartier condannato a 7 anni",
+    "descrizione": "L'abuso nell'estate 2021, evase da domiciliari per andare in locale a Casalecchio di Reno",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/violento-una-15enne-il-trapper-medy-cartier-condannato-a-7-anni_757d6575-ea39-470b-b12c-f4fa44327ebd.html",
+    "ora": "17/12 19:16",
+    "ts": 1797535000.0
+   },
+   {
+    "titolo": "'Irricevibile la bozza di Colosimo', l'opposizione lavora alla relazione",
+    "descrizione": "Pd: 'La condivideremo con altre forze minoranza'. M5s: 'Da tempo lavoriamo al nostro testo'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/irricevibile-la-bozza-di-colosimo-lopposizione-lavora-alla-relazione_88f4770a-8a64-4e8b-82e4-93186465dddb.html",
+    "ora": "17/12 19:10",
+    "ts": 1797534617.0
+   },
+   {
+    "titolo": "L'incidente dell'aliscafo, aperta un'inchiesta per disastro colposo",
+    "descrizione": "Sequestrata la scatola nera. La moglie del comandante: 'Un grande spavento'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aliscafo-contro-gli-scogli-a-ponza.-rocca-in-arrivo-sommozzatori-e-un-elicottero_5ff413e7-ec0e-4331-a25d-befdbfd02568.html",
+    "ora": "17/12 18:35",
+    "ts": 1797532532.0
    },
    {
     "titolo": "Altra rapina milionaria a Milano, svaligiata gioielleria del centro",
@@ -122,27 +143,6 @@
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/corso-di-arabo-in-una-scuola-in-abruzzo-scoppia-la-polemica_d30c7336-e303-4291-8066-ea5c5a1cb288.html",
     "ora": "17/12 17:32",
     "ts": 1797528740.0
-   },
-   {
-    "titolo": "Influencer rapinata: 'Cattiveria dire che per la rapina era tutto finto'",
-    "descrizione": "Maria Sole Barbieri: 'Mi scrivono insulti tipo ti sta bene'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/influencer-rapinata-cattiveria-dire-che-per-la-rapina-era-tutto-finto_98423f00-712c-4742-af94-c7246b6c64ad.html",
-    "ora": "17/12 17:21",
-    "ts": 1797528089.0
-   },
-   {
-    "titolo": "Sedicenne accoltellato a Milano, l'autopsia fissata per il 23 dicembre",
-    "descrizione": "All'Istituto di medicina legale, da chiarire se c'è stata una colluttazione",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/sedicenne-accoltellato-a-milano-lautopsia-fissata-per-il-23-dicembre_f3fe9dec-ad5c-4123-84a9-3588d96fa3f5.html",
-    "ora": "17/12 17:21",
-    "ts": 1797528074.0
-   },
-   {
-    "titolo": "Aura è la parola giovanile del 2026",
-    "descrizione": "Votata da doppia giuria, iniziativa del linguista Arcangeli con l'Accademia della Crusca",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aura-e-la-parola-giovanile-del-2026_6aa8f39a-676c-44fe-a036-24f5fc32d8c6.html",
-    "ora": "17/12 17:07",
-    "ts": 1797527257.0
    }
   ],
   "abruzzo": [
