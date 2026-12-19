@@ -1,151 +1,158 @@
 {
- "aggiornato": "2026-12-19T09:55:17.794002+00:00",
+ "aggiornato": "2026-12-19T15:24:17.512279+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Piergiorgio Welby, storia di una battaglia vinta a metà",
-    "descrizione": "Venti anni fa, dopo l'appello al presidente della Repubblica Napolitano per ottenere l'eutanasia, moriva l'uomo diventato simbolo della libertà di scelta sul fine vita",
-    "link": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/12/18/piergiorgio-welby-storia-di-una-battaglia-vinta-a-meta_4bbaf4e8-b95d-48b7-8fa6-08bcc1d93832.html",
-    "ora": "19/12 09:39",
-    "ts": 1797673146.0
+    "titolo": "Il popolo di Kimi Antonelli a Imola, festa per il campione del mondo",
+    "descrizione": "Standing ovation di migliaia di tifosi. Il pilota: 'Siamo campioni, grazie a tutti'. Nuovi giri del circuito, a bordo con lui mamma Veronica",
+    "link": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/il-popolo-di-kimi-antonelli-a-imola-festa-per-il-campione-del-mondo_2f626818-3ccb-4464-a587-6e04913cd6b0.html",
+    "ora": "19/12 15:17",
+    "ts": 1797693443.0
    },
    {
-    "titolo": "Notte di sbarchi a Lampedusa, arrivati sull'isola 133 migranti",
-    "descrizione": "All'hotspot ci sono al momento 448 ospiti. I pompieri recuperano 2 cadaveri, un uomo e un bambino",
+    "titolo": "Serie A: Sassuolo-Parma in campo 0-1 DIRETTA",
+    "descrizione": "Gol di Valeri",
+    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/serie-a-sassuolo-parma-in-campo-sabato-alle-15-diretta_12f79cfa-32aa-4c3b-b687-0d3418cef721.html",
+    "ora": "19/12 15:15",
+    "ts": 1797693341.0
+   },
+   {
+    "titolo": "Naufragio a Lampedusa: oggi recuperati altri quattro corpi. Piantedosi sull'isola: 'Non stiamo sbagliando nulla, lavoriamo per annullare partenze'",
+    "descrizione": "Notte di sbarchi, arrivati altri 133 migranti. All'hotspot ci sono al momento 448 ospiti",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-    "ora": "19/12 09:38",
-    "ts": 1797673119.0
+    "ora": "19/12 15:07",
+    "ts": 1797692868.0
    },
    {
-    "titolo": "Luigi Mangione condannato a 35 anni di carcere",
-    "descrizione": "Per l'uccisione del Ceo di UnitedHealthCare",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
-    "ora": "19/12 09:35",
-    "ts": 1797672904.0
+    "titolo": "Romania: 'Ad attaccare le navi mercantili sono stati droni russi'. Il presidente Dan: 'E' un'aggressione di Mosca'",
+    "descrizione": "Costa: 'Azioni sconsiderate, garantire libertà di navigazione nel Mar Nero'. Macron denuncia l'escalation di Mosca, la condanna del presidente francese su X",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi.-il-presidente-dan_3097370b-40df-4bce-926d-71a848eea9aa.html",
+    "ora": "19/12 14:50",
+    "ts": 1797691801.0
    },
    {
-    "titolo": "Tre ragazzi tra i 16 e i 19 anni morti in un incidente stradale nel Torinese",
-    "descrizione": "Lo scontro a Carignano, in auto c'erano altri due diciottenni rimasti feriti",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
-    "ora": "19/12 09:24",
-    "ts": 1797672263.0
+    "titolo": "Meloni rinnova il Comitato di bioetica, Vescovi confermato presidente, entra Susanna Tamaro",
+    "descrizione": "\"Tenuti in particolare considerazione disagi e problemi etici degli adolescenti e IA\"",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-confermato-presidente-entra-susanna-tamaro_d0764ad0-a1a8-40cf-9cbc-472ced255276.html",
+    "ora": "19/12 14:47",
+    "ts": 1797691652.0
    },
    {
-    "titolo": "Trent'anni senza Marcello Mastroianni, fascino senza tempo di un'icona del cinema",
-    "descrizione": "È morto a Parigi il 19 dicembre 1996, lasciando un'eredità artistica ancora inimitabile",
-    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/trentanni-senza-marcello-mastroianni-fascino-senza-tempo-di-unicona-del-cinema_aa5ef7ce-6ab1-48f4-b50f-4e7ea6f0743b.html",
-    "ora": "19/12 09:18",
-    "ts": 1797671894.0
+    "titolo": "Ok della commissione Bilancio alla manovra, domani in Aula. Da Quota 64 al taglio Irpef per gli under 30: le novità",
+    "descrizione": "Il testo a Montecitorio domenica alle 16. Bonelli: '635 milioni in più al Ponte nel 2033-35'. Arriva una nuova tregua fiscale per le liti pendenti",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+    "ora": "19/12 14:44",
+    "ts": 1797691496.0
    },
    {
-    "titolo": "Incendio in un'abitazione a Livorno, morti marito e moglie",
-    "descrizione": "Secondo una prima ricostruzione a innescare fiamme forse un corto circuito",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
-    "ora": "19/12 09:13",
-    "ts": 1797671591.0
+    "titolo": "Il nuovo slogan di Hegseth, 'bibbie, bambini, confini e proiettili'",
+    "descrizione": "Il capo del Pentagono a TurningPoint: 'Fate più figli di quanti ve ne potete permettere'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/il-nuovo-slogan-di-hegseth-bibbie-bambini-confini-e-proiettili_c3eb9d03-111c-41fe-a182-3fc2c05d1869.html",
+    "ora": "19/12 14:28",
+    "ts": 1797690508.0
    },
    {
-    "titolo": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono",
-    "descrizione": "Scintille dopo una nottata di votazioni, poi dato il mandato ai relatori. Il testo a Montecitorio domenica alle 16",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-    "ora": "19/12 09:05",
-    "ts": 1797671130.0
+    "titolo": "Spara al vicino durante una lite, ferito grave in ospedale",
+    "descrizione": "È successo a Meldola in provincia di Forlì-Cesena, indagano i carabinieri",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/spara-al-vicino-durante-una-lite-ferito-grave-in-ospedale_affbfb65-cec6-42aa-b754-76a36ac6c5ee.html",
+    "ora": "19/12 14:00",
+    "ts": 1797688835.0
    },
    {
-    "titolo": "Il Nyt: 'L'amministrazione Trump spinge l'iter per 7 miliardi in armi a Israele'",
-    "descrizione": "Il documento del Dipartimento di Stato: 'Notificato al Congresso durante la pausa, il malgrado no di esponenti Dem'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/il-nyt-lamministrazione-trump-spinge-liter-per-7-miliardi-in-armi-a-israele_40abe017-7d84-486d-abcd-7966b8072a86.html",
-    "ora": "19/12 07:52",
-    "ts": 1797666723.0
+    "titolo": "Il re delle cripto Devasini al top della classifica Forbes dei Paperoni italiani",
+    "descrizione": "La classifica sul Corriere, ha doppiato Giovanni Ferrero, il re della Nutella",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/il-re-delle-cripto-devasini-al-top-della-classifica-forbes-dei-paperoni-italiani_b1784747-551b-4123-87f5-1d71408501ff.html",
+    "ora": "19/12 12:49",
+    "ts": 1797684571.0
    },
    {
-    "titolo": "Fs, 200 miliardi di investimenti in dieci anni e ritorno al core business",
-    "descrizione": "Obiettivo utile a 600 milioni nel 2031 e un piano per ridurre il debito dal 2028",
-    "link": "https://www.ansa.it/ansacom/notizie/economia/ferrovie-dello-stato/2026/12/15/fs-200-miliardi-di-investimenti-in-dieci-anni-e-ritorno-al-core-business_91dbf8b1-a4e2-45c4-b64a-89c722923761.html",
-    "ora": "19/12 07:33",
-    "ts": 1797665612.0
-   },
-   {
-    "titolo": "ANSA Newsroom | PHOTOANSA 2026: un anno in immagini",
-    "descrizione": "La nuova puntata è sul libro fotografico che racconta i 12 mesi attraverso gli scatti dei fotoreporter dell'agenzia. Il video",
-    "link": "https://www.ansa.it/sito/notizie/speciali/ansa-newsroom/2026/12/17/ansa-newsroom-photoansa-2026-un-anno-in-immagini_8e7e45bc-c420-49a5-acf3-09cdeada48b3.html",
-    "ora": "18/12 20:35",
-    "ts": 1797626137.0
+    "titolo": "Nel braccio della morte per 30 anni, scarcerato un uomo dell'Oklahoma",
+    "descrizione": "Ha consumato per nove volte 'l'ultimo pasto', era sostenuto da Kim Kardashian",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/nel-braccio-della-morte-per-30-anni-scarcerato-un-uomo-delloklahoma_a4db5f93-dc38-425a-8373-e072c78af40c.html",
+    "ora": "19/12 12:22",
+    "ts": 1797682940.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "A Reggio Calabria il processo Monastero contro la cosca Labate, 4 condanne",
-    "descrizione": "La pena più alta, 20 anni di carcere, è stata inflitta al boss Michele Labate",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/a-reggio-calabria-il-processo-monastero-contro-la-cosca-labate-4-condanne_0f03ac23-ea73-4068-945b-e897e1a0cbe0.html",
-    "ora": "19/12 09:38",
-    "ts": 1797673126.0
+    "titolo": "Processo Cutro, consulente Ong: 'Il peggioramento del mare non era imprevedibile'",
+    "descrizione": "In udienza per la prima volta è stata data la parola alle parti civili",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/processo-cutro-consulente-ong-il-peggioramento-del-mare-non-era-imprevedibile_5ffddb99-f937-4e14-8f34-cf89cfb3305c.html",
+    "ora": "19/12 15:14",
+    "ts": 1797693295.0
    },
    {
-    "titolo": "Notte di sbarchi a Lampedusa, arrivati sull'isola 133 migranti",
-    "descrizione": "All'hotspot ci sono al momento 448 ospiti. I pompieri recuperano 2 cadaveri, un uomo e un bambino",
+    "titolo": "Naufragio a Lampedusa: oggi recuperati altri quattro corpi. Piantedosi sull'isola: 'Non stiamo sbagliando nulla, lavoriamo per annullare partenze'",
+    "descrizione": "Notte di sbarchi, arrivati altri 133 migranti. All'hotspot ci sono al momento 448 ospiti",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-    "ora": "19/12 09:38",
-    "ts": 1797673119.0
+    "ora": "19/12 15:07",
+    "ts": 1797692868.0
    },
    {
-    "titolo": "Tre ragazzi tra i 16 e i 19 anni morti in un incidente stradale nel Torinese",
-    "descrizione": "Lo scontro a Carignano, in auto c'erano altri due diciottenni rimasti feriti",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
-    "ora": "19/12 09:24",
-    "ts": 1797672263.0
+    "titolo": "All'hotspot di Lampedusa una bimba diventa simbolo di vita e speranza",
+    "descrizione": "Arrivata poche ore dopo il naufragio, saluta tutti tra i sorrisi delle forze dell'ordine",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/allhotspot-di-lampedusa-una-bimba-diventa-simbolo-di-vita-e-speranza_94bea774-1290-40b0-90d9-681dbacf8cc7.html",
+    "ora": "19/12 15:07",
+    "ts": 1797692842.0
    },
    {
-    "titolo": "Incendio in abitazione a Livorno, morti marito e moglie",
-    "descrizione": "Secondo una prima ricostruzione a innescare fiamme forse un corto circuito",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/incendio-in-abitazione-a-livorno-morti-marito-e-moglie_c93c4053-c962-4590-bdd5-333649639485.html",
-    "ora": "19/12 09:19",
-    "ts": 1797671978.0
+    "titolo": "Raid nel Napoletano, esplosi oltre 50 colpi di pistola",
+    "descrizione": "Il prefetto Michele di Bari: 'Forte preoccupazione per la sicurezza pubblica'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/raid-nel-napoletano-esplosi-oltre-50-colpi-di-pistola-_6565027b-8474-41a8-820d-b5006e49ae3b.html",
+    "ora": "19/12 14:14",
+    "ts": 1797689657.0
    },
    {
-    "titolo": "Sorpreso a incendiare rifiuti, manda sette carabinieri in ospedale",
-    "descrizione": "Bloccato nel Napoletano dopo una violenta collutazione coi militari, usato spray urticante",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/sorpreso-a-incendiare-rifiuti-manda-sette-carabinieri-in-ospedale_31bd67ff-7f19-4ed7-acbb-9a9657044b70.html",
-    "ora": "19/12 09:13",
-    "ts": 1797671628.0
+    "titolo": "Spara al vicino durante una lite, ferito grave in ospedale",
+    "descrizione": "È successo a Meldola in provincia di Forlì-Cesena, indagano i carabinieri",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/spara-al-vicino-durante-una-lite-ferito-grave-in-ospedale_affbfb65-cec6-42aa-b754-76a36ac6c5ee.html",
+    "ora": "19/12 14:00",
+    "ts": 1797688835.0
    },
    {
-    "titolo": "Incendio in un'abitazione a Livorno, morti marito e moglie",
-    "descrizione": "Secondo una prima ricostruzione a innescare fiamme forse un corto circuito",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
-    "ora": "19/12 09:13",
-    "ts": 1797671591.0
+    "titolo": "Aggredisce l'ex compagna e minaccia una coppia con coltello, arrestato",
+    "descrizione": "Nel Bresciano, irruzione in un appartamento per avere informazioni sulla donna",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/aggredisce-lex-compagna-e-minaccia-una-coppia-con-coltello-arrestato_f1df93f1-0007-4244-b5aa-48e88e228b7d.html",
+    "ora": "19/12 13:46",
+    "ts": 1797687961.0
    },
    {
-    "titolo": "Lampedusa, Radoccia (Unicef Italia) 'ogni bimbo che muore in mare ci riguarda'",
-    "descrizione": "Appello: 'il 22 dicembre fermiamoci un minuto'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/lampedusa-radoccia-unicef-italia-ogni-bimbo-che-muore-in-mare-ci-riguarda_83e012cc-484c-4b8f-ad97-9befe489a090.html",
-    "ora": "19/12 08:59",
-    "ts": 1797670793.0
+    "titolo": "Metronotte ucciso nel Salernitano, arrestato un giornalista accusato di complicità",
+    "descrizione": "Per la Procura avrebbe seguito in auto il presunto killer prima e dopo il delitto",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/metronotte-ucciso-nel-salernitano-arrestato-un-giornalista-accusato-di-complicita_5ae0608f-f750-4882-bd94-e3ea4505144e.html",
+    "ora": "19/12 13:07",
+    "ts": 1797685627.0
    },
    {
-    "titolo": "Naufragio Lampedusa, oggi lutto cittadino alle Pelagie",
-    "descrizione": "Sindaco: \"Osservare una giornata di sobrietà e raccoglimento\"",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-oggi-lutto-cittadino-alle-pelagie_3034083c-7896-43c2-924d-25c3c6efa93f.html",
-    "ora": "19/12 08:15",
-    "ts": 1797668122.0
+    "titolo": "Naufragio Lampedusa, foto choc con cadaveri identificati da lettere alfabeto",
+    "descrizione": "\"The garden of life\" si legge nella maglietta bianca strappata di una bambina morta",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-foto-choc-con-cadaveri-identificati-da-lettere-alfabeto_1e7162fe-5a81-4b0b-aa34-5cf5723dbc64.html",
+    "ora": "19/12 12:58",
+    "ts": 1797685124.0
    },
    {
-    "titolo": "Oltre 25 tonnellate di fuochi d'artificio illegali sequestrate a Gioia Tauro",
-    "descrizione": "Erano in un container, proveniente da Singapore, che doveva contenere bicchieri di vetro",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/oltre-25-tonnellate-di-fuochi-dartificio-illegali-sequestrate-a-gioia-tauro_7f70c6fe-f0a0-4513-b5ab-e7c7f0cd7fc5.html",
-    "ora": "19/12 06:48",
-    "ts": 1797662936.0
+    "titolo": "Aggredisce ragazza all'università, 'piena dimostrazione atti persecutori'",
+    "descrizione": "Per il gip 'dimostrata la pluralità reiterata di condotte moleste e violente'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/aggredisce-ragazza-alluniversita-piena-dimostrazione-atti-persecutori_19adc309-9585-4815-b27f-cc678bce5d2b.html",
+    "ora": "19/12 12:58",
+    "ts": 1797685091.0
    },
    {
-    "titolo": "Aggredita dal pitbull di famiglia, 52enne muore a Latina",
-    "descrizione": "La donna deceduta in ospedale, l'animale aveva già attaccato il marito due anni fa",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/aggredita-dal-pitbull-di-famiglia-52enne-muore-a-latina_06d5701d-4888-42a7-9158-d552d5966733.html",
-    "ora": "18/12 21:39",
-    "ts": 1797629977.0
+    "titolo": "Arrivato a Palermo aereo di Controcorrente per riportare siciliani a casa a Natale",
+    "descrizione": "La Vardera: \"Quando si vuole si può fare molto meglio che noleggiare un treno\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/arrivato-a-palermo-aereo-di-controcorrente-per-riportare-siciliani-a-casa-a-natale_03289ad2-0adc-4f8e-96c1-e34709bce32f.html",
+    "ora": "19/12 12:56",
+    "ts": 1797685015.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Nel carcere di Teramo un fumetto dei detenuti diventa progetto editoriale",
+    "descrizione": "Presentata alla Biblioteca la seconda edizione di 'IVANG il fumetto di evasione 2.0'",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/nel-carcere-di-teramo-un-fumetto-dei-detenuti-diventa-progetto-editoriale_6f0081d1-0b7a-4d51-94f7-d8bd469ad6fa.html",
+    "ora": "19/12 12:32",
+    "ts": 1797683574.0
+   },
    {
     "titolo": "Riqualificazione del Pontile di Roseto, consegnati lavori per 1,6 milioni",
     "descrizione": "L'intervento, con fondi Fsc e comunali, prevede nuova pavimentazione, luci e arredi",
@@ -196,25 +203,18 @@
     "ts": 1797277007.0
    },
    {
-    "titolo": "Qualità della vita 2026, Pescara la migliore tra le abruzzesi",
-    "descrizione": "Seguono L'Aquila, Teramo e Chieti. Tutte le province in calo rispetto al 2025",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/14/qualita-della-vita-2026-pescara-la-migliore-tra-le-abruzzesi_1036a3d6-ae10-4b53-b473-ab97e31c0f4c.html",
-    "ora": "14/12 11:34",
-    "ts": 1797248083.0
+    "titolo": "Truffe informatiche, polizia smantella sistema di simbox in Piemonte",
+    "descrizione": "Indagine partita da Sulmona, sequestrate 7 mila sim intestate a stranieri",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/truffe-informatiche-polizia-smantella-sistema-di-simbox-in-piemonte_e8d5d220-62ff-4bca-8406-51f5476dfb1a.html",
+    "ora": "19/12 12:35",
+    "ts": 1797683730.0
    },
    {
     "titolo": "Legambiente, Appennini sempre più fragili ma ricchi di biodiversità e accoglienza",
     "descrizione": "VIII Forum, rilanciare Progetto Ape, Convenzione e Piano per la neutralità climatica",
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/legambiente-appennini-sempre-piu-fragili-ma-ricchi-di-biodiversita-e-accoglienza_bbec9a36-33a9-4545-8aae-bbc1bfdf6518.html",
-    "ora": "19/12 09:04",
-    "ts": 1797671091.0
-   },
-   {
-    "titolo": "Ambasciatore belga a Manoppello, 'minatori Marcinelle pionieri d'Europa'",
-    "descrizione": "De Luca propone evento internazionale per l'8 agosto 2027",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/18/ambasciatore-belga-a-manoppello-minatori-marcinelle-pionieri-deuropa_157b4e9f-9dbe-41e6-b7c9-b23f7951606c.html",
-    "ora": "18/12 20:05",
-    "ts": 1797624354.0
+    "ora": "19/12 12:33",
+    "ts": 1797683588.0
    }
   ]
  }
