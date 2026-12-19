@@ -1,34 +1,69 @@
 {
- "aggiornato": "2026-12-18T22:40:15.920006+00:00",
+ "aggiornato": "2026-12-19T09:55:17.794002+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "L'Inter risponde alla Lazio con un'altra goleada, i nerazzurri si impongono a Lecce 5-1",
-    "descrizione": "Match valido per il secondo anticipo della 16esima giornata di campionato",
-    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/linter-risponde-alla-lazio-con-unaltra-goleada-i-nerazzurri-si-impongono-a-lecce_a8a6d264-51f3-4d9c-970f-aa702f477687.html",
-    "ora": "18/12 21:41",
-    "ts": 1797630086.0
+    "titolo": "Piergiorgio Welby, storia di una battaglia vinta a metà",
+    "descrizione": "Venti anni fa, dopo l'appello al presidente della Repubblica Napolitano per ottenere l'eutanasia, moriva l'uomo diventato simbolo della libertà di scelta sul fine vita",
+    "link": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/12/18/piergiorgio-welby-storia-di-una-battaglia-vinta-a-meta_4bbaf4e8-b95d-48b7-8fa6-08bcc1d93832.html",
+    "ora": "19/12 09:39",
+    "ts": 1797673146.0
    },
    {
-    "titolo": "Aggredita dal pitbull di famiglia, 52enne muore a Latina",
-    "descrizione": "La donna deceduta in ospedale, l'animale aveva già attaccato il marito due anni fa",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/aggredita-dal-pitbull-di-famiglia-52enne-muore-a-latina_06d5701d-4888-42a7-9158-d552d5966733.html",
-    "ora": "18/12 21:39",
-    "ts": 1797629977.0
+    "titolo": "Notte di sbarchi a Lampedusa, arrivati sull'isola 133 migranti",
+    "descrizione": "All'hotspot ci sono al momento 448 ospiti. I pompieri recuperano 2 cadaveri, un uomo e un bambino",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+    "ora": "19/12 09:38",
+    "ts": 1797673119.0
    },
    {
-    "titolo": "++ Luigi Mangione condannato a 35 anni di carcere ++",
-    "descrizione": "Giudice: 'Due famiglie distrutte'",
-    "link": "https://www.ansa.it/sito/notizie/flash/2026/12/18/-luigi-mangione-condannato-a-35-anni-di-carcere-_42fc62c8-4db3-4070-aae3-dee180c39318.html",
-    "ora": "18/12 21:30",
-    "ts": 1797629453.0
+    "titolo": "Luigi Mangione condannato a 35 anni di carcere",
+    "descrizione": "Per l'uccisione del Ceo di UnitedHealthCare",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
+    "ora": "19/12 09:35",
+    "ts": 1797672904.0
    },
    {
-    "titolo": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini",
-    "descrizione": "I più piccoli avevano tra i 5 e i 10 anni. Indaga Agrigento. Zuppi: 'Non possiamo abituarci'. Piantedosi atteso sull'isola",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
-    "ora": "18/12 21:23",
-    "ts": 1797629018.0
+    "titolo": "Tre ragazzi tra i 16 e i 19 anni morti in un incidente stradale nel Torinese",
+    "descrizione": "Lo scontro a Carignano, in auto c'erano altri due diciottenni rimasti feriti",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
+    "ora": "19/12 09:24",
+    "ts": 1797672263.0
+   },
+   {
+    "titolo": "Trent'anni senza Marcello Mastroianni, fascino senza tempo di un'icona del cinema",
+    "descrizione": "È morto a Parigi il 19 dicembre 1996, lasciando un'eredità artistica ancora inimitabile",
+    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/trentanni-senza-marcello-mastroianni-fascino-senza-tempo-di-unicona-del-cinema_aa5ef7ce-6ab1-48f4-b50f-4e7ea6f0743b.html",
+    "ora": "19/12 09:18",
+    "ts": 1797671894.0
+   },
+   {
+    "titolo": "Incendio in un'abitazione a Livorno, morti marito e moglie",
+    "descrizione": "Secondo una prima ricostruzione a innescare fiamme forse un corto circuito",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
+    "ora": "19/12 09:13",
+    "ts": 1797671591.0
+   },
+   {
+    "titolo": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono",
+    "descrizione": "Scintille dopo una nottata di votazioni, poi dato il mandato ai relatori. Il testo a Montecitorio domenica alle 16",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+    "ora": "19/12 09:05",
+    "ts": 1797671130.0
+   },
+   {
+    "titolo": "Il Nyt: 'L'amministrazione Trump spinge l'iter per 7 miliardi in armi a Israele'",
+    "descrizione": "Il documento del Dipartimento di Stato: 'Notificato al Congresso durante la pausa, il malgrado no di esponenti Dem'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/il-nyt-lamministrazione-trump-spinge-liter-per-7-miliardi-in-armi-a-israele_40abe017-7d84-486d-abcd-7966b8072a86.html",
+    "ora": "19/12 07:52",
+    "ts": 1797666723.0
+   },
+   {
+    "titolo": "Fs, 200 miliardi di investimenti in dieci anni e ritorno al core business",
+    "descrizione": "Obiettivo utile a 600 milioni nel 2031 e un piano per ridurre il debito dal 2028",
+    "link": "https://www.ansa.it/ansacom/notizie/economia/ferrovie-dello-stato/2026/12/15/fs-200-miliardi-di-investimenti-in-dieci-anni-e-ritorno-al-core-business_91dbf8b1-a4e2-45c4-b64a-89c722923761.html",
+    "ora": "19/12 07:33",
+    "ts": 1797665612.0
    },
    {
     "titolo": "ANSA Newsroom | PHOTOANSA 2026: un anno in immagini",
@@ -36,113 +71,78 @@
     "link": "https://www.ansa.it/sito/notizie/speciali/ansa-newsroom/2026/12/17/ansa-newsroom-photoansa-2026-un-anno-in-immagini_8e7e45bc-c420-49a5-acf3-09cdeada48b3.html",
     "ora": "18/12 20:35",
     "ts": 1797626137.0
-   },
-   {
-    "titolo": "Addio Geneviève Bujold, l'Anna Bolena da Oscar, a 70 anni una scena di nudo",
-    "descrizione": "Da Brian De Palma a David Cronenberg, aveva 84 anni",
-    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/18/addio-genevieve-bujold-lanna-bolena-da-oscar-a-70-anni-una-scena-di-nudo_490d8038-a27f-4814-97bd-fc260e5947d9.html",
-    "ora": "18/12 19:59",
-    "ts": 1797623964.0
-   },
-   {
-    "titolo": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
-    "descrizione": "Caos legge d bilancio, faro del Quirinale. Le Regioni del Nord in rivolta sull'idroelettrico",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-    "ora": "18/12 19:55",
-    "ts": 1797623705.0
-   },
-   {
-    "titolo": "\"One Right Here\" nella shortlist degli Oscar, l'emozione di Andrea Bocelli",
-    "descrizione": "La canzone è il brano dei titoli di coda di Maserati: The Brothers, nelle sale italiane dal 21 gennaio",
-    "link": "https://www.ansa.it/sito/videogallery/spettacolo/2026/12/18/one-right-here-nella-shortlist-degli-oscar-lemozione-di-andrea-bocelli_c11e60fb-af6a-4987-976e-64fca155d75d.html",
-    "ora": "18/12 19:48",
-    "ts": 1797623332.0
-   },
-   {
-    "titolo": "Pd e M5s trattano a oltranza su Kiev, Schlein richiama ad uno \"sforzo unitario\"",
-    "descrizione": "Scambio di proposte tra i due leader. Avs: \"Senza programma unitario niente primarie\"",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/pd-e-m5s-trattano-a-oltranza-su-kiev-schlein-richiama-ad-uno-sforzo-unitario_92a962ca-301d-4f67-b88c-e3ceaf730023.html",
-    "ora": "18/12 19:46",
-    "ts": 1797623177.0
-   },
-   {
-    "titolo": "Stati Uniti: il giorno del giudizio per Luigi Mangione, rischia l'ergastolo",
-    "descrizione": "La famiglia del ceo ucciso rompe il silenzio: 'Un codardo e un killer. In carcere a vita'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/attesa-la-sentenza-per-luigi-mangione-i-fan-gia-in-fila-davanti-al-tribunale_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
-    "ora": "18/12 19:20",
-    "ts": 1797621638.0
    }
   ],
   "cronaca": [
+   {
+    "titolo": "A Reggio Calabria il processo Monastero contro la cosca Labate, 4 condanne",
+    "descrizione": "La pena più alta, 20 anni di carcere, è stata inflitta al boss Michele Labate",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/a-reggio-calabria-il-processo-monastero-contro-la-cosca-labate-4-condanne_0f03ac23-ea73-4068-945b-e897e1a0cbe0.html",
+    "ora": "19/12 09:38",
+    "ts": 1797673126.0
+   },
+   {
+    "titolo": "Notte di sbarchi a Lampedusa, arrivati sull'isola 133 migranti",
+    "descrizione": "All'hotspot ci sono al momento 448 ospiti. I pompieri recuperano 2 cadaveri, un uomo e un bambino",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+    "ora": "19/12 09:38",
+    "ts": 1797673119.0
+   },
+   {
+    "titolo": "Tre ragazzi tra i 16 e i 19 anni morti in un incidente stradale nel Torinese",
+    "descrizione": "Lo scontro a Carignano, in auto c'erano altri due diciottenni rimasti feriti",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
+    "ora": "19/12 09:24",
+    "ts": 1797672263.0
+   },
+   {
+    "titolo": "Incendio in abitazione a Livorno, morti marito e moglie",
+    "descrizione": "Secondo una prima ricostruzione a innescare fiamme forse un corto circuito",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/incendio-in-abitazione-a-livorno-morti-marito-e-moglie_c93c4053-c962-4590-bdd5-333649639485.html",
+    "ora": "19/12 09:19",
+    "ts": 1797671978.0
+   },
+   {
+    "titolo": "Sorpreso a incendiare rifiuti, manda sette carabinieri in ospedale",
+    "descrizione": "Bloccato nel Napoletano dopo una violenta collutazione coi militari, usato spray urticante",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/sorpreso-a-incendiare-rifiuti-manda-sette-carabinieri-in-ospedale_31bd67ff-7f19-4ed7-acbb-9a9657044b70.html",
+    "ora": "19/12 09:13",
+    "ts": 1797671628.0
+   },
+   {
+    "titolo": "Incendio in un'abitazione a Livorno, morti marito e moglie",
+    "descrizione": "Secondo una prima ricostruzione a innescare fiamme forse un corto circuito",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
+    "ora": "19/12 09:13",
+    "ts": 1797671591.0
+   },
+   {
+    "titolo": "Lampedusa, Radoccia (Unicef Italia) 'ogni bimbo che muore in mare ci riguarda'",
+    "descrizione": "Appello: 'il 22 dicembre fermiamoci un minuto'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/lampedusa-radoccia-unicef-italia-ogni-bimbo-che-muore-in-mare-ci-riguarda_83e012cc-484c-4b8f-ad97-9befe489a090.html",
+    "ora": "19/12 08:59",
+    "ts": 1797670793.0
+   },
+   {
+    "titolo": "Naufragio Lampedusa, oggi lutto cittadino alle Pelagie",
+    "descrizione": "Sindaco: \"Osservare una giornata di sobrietà e raccoglimento\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-oggi-lutto-cittadino-alle-pelagie_3034083c-7896-43c2-924d-25c3c6efa93f.html",
+    "ora": "19/12 08:15",
+    "ts": 1797668122.0
+   },
+   {
+    "titolo": "Oltre 25 tonnellate di fuochi d'artificio illegali sequestrate a Gioia Tauro",
+    "descrizione": "Erano in un container, proveniente da Singapore, che doveva contenere bicchieri di vetro",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/oltre-25-tonnellate-di-fuochi-dartificio-illegali-sequestrate-a-gioia-tauro_7f70c6fe-f0a0-4513-b5ab-e7c7f0cd7fc5.html",
+    "ora": "19/12 06:48",
+    "ts": 1797662936.0
+   },
    {
     "titolo": "Aggredita dal pitbull di famiglia, 52enne muore a Latina",
     "descrizione": "La donna deceduta in ospedale, l'animale aveva già attaccato il marito due anni fa",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/aggredita-dal-pitbull-di-famiglia-52enne-muore-a-latina_06d5701d-4888-42a7-9158-d552d5966733.html",
     "ora": "18/12 21:39",
     "ts": 1797629977.0
-   },
-   {
-    "titolo": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini",
-    "descrizione": "I più piccoli avevano tra i 5 e i 10 anni. Indaga Agrigento. Zuppi: 'Non possiamo abituarci'. Piantedosi atteso sull'isola",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
-    "ora": "18/12 21:23",
-    "ts": 1797629018.0
-   },
-   {
-    "titolo": "Tensioni a Torino, lanciati lacrimogeni e razzi al corteo per Askatasuna",
-    "descrizione": "I disordini sono scoppiati dopo che il corteo aveva attraversato le vie del quartiere Vanchiglia, all'altezza di via Buniva.",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/tensioni-a-torino-lanciati-lacrimogeni-e-razzi-al-corteo-per-askatasuna_1b3d7cca-095b-4544-b748-dc52f9fbc421.html",
-    "ora": "18/12 20:06",
-    "ts": 1797624412.0
-   },
-   {
-    "titolo": "Zuppi, 'a Lampedusa una strage che si ripete, non possiamo abituarci'",
-    "descrizione": "'Chi fugge da guerre e violenze non è una minaccia, ma una persona che cerca futuro'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/zuppi-a-lampedusa-una-strage-che-si-ripete-non-possiamo-abituarci_be78576a-5993-4a00-b5b7-c6d6860e33fe.html",
-    "ora": "18/12 18:58",
-    "ts": 1797620289.0
-   },
-   {
-    "titolo": "Quei corpicini sulla spiaggia nel giorno dedicato ai migranti",
-    "descrizione": "Sulla felpa del bimbo la scritta 'Hope', il precedente di Alan sulla spiaggia in Turchia",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/quei-corpicini-sulla-spiaggia-nel-giorno-dedicato-ai-migranti_8199be0f-d955-4a5e-840b-3364226d332b.html",
-    "ora": "18/12 18:47",
-    "ts": 1797619635.0
-   },
-   {
-    "titolo": "Ragazza aggredita in università a Milano, 'volevo ucciderla'",
-    "descrizione": "Sequestrato uno zaino con coltello e fascette. Bernini, ferma condanna",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/ragazza-aggredita-in-universita-a-milano-volevo-ucciderla_7560a28f-9fd5-456c-8814-5f4842e1550c.html",
-    "ora": "18/12 18:42",
-    "ts": 1797619345.0
-   },
-   {
-    "titolo": "Askatasuna, partito il corteo a un anno dallo sgombero",
-    "descrizione": "Alcune centinaia di manifestanti a Torino, percorso non preavvisato",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/askatasuna-partito-il-corteo-a-un-anno-dallo-sgombero_ddb8239d-1a3e-4d60-8c7d-061ab0beba4e.html",
-    "ora": "18/12 18:33",
-    "ts": 1797618791.0
-   },
-   {
-    "titolo": "Arresti illegali, 20 vigili urbani di Milano rischiano il processo",
-    "descrizione": "Chiesto il giudizio immediato anche per tre informatori. Sono 84 i capi di imputazione",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/arresti-illegali-20-vigili-urbani-di-milano-rischiano-il-processo_af549e6c-c43a-4c70-bf75-abb8637651b1.html",
-    "ora": "18/12 18:31",
-    "ts": 1797618710.0
-   },
-   {
-    "titolo": "Gli assistenti sociali: 'I bimbi della famiglia nel bosco regrediscono dopo le visite ai genitori'",
-    "descrizione": "Nel fascicolo che sarà al vaglio dei giudici c'è anche la relazione della scuola",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gli-assistenti-sociali-i-bimbi-della-famiglia-nel-bosco-regrediscono-dopo_dffa2c28-7a66-4532-9b6b-4d0e16d477fb.html",
-    "ora": "18/12 18:27",
-    "ts": 1797618479.0
-   },
-   {
-    "titolo": "Incidente aliscafo, un membro dell'equipaggio indagato",
-    "descrizione": "Procura di Cassino, 'disattivata apparecchiatura che avrebbe potuto evitare lo scontro'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/incidente-aliscafo-un-membro-dellequipaggio-indagato_f9357862-f194-4da4-83ea-e43b3cfb1dd6.html",
-    "ora": "18/12 18:18",
-    "ts": 1797617897.0
    }
   ],
   "abruzzo": [
@@ -203,18 +203,18 @@
     "ts": 1797248083.0
    },
    {
+    "titolo": "Legambiente, Appennini sempre più fragili ma ricchi di biodiversità e accoglienza",
+    "descrizione": "VIII Forum, rilanciare Progetto Ape, Convenzione e Piano per la neutralità climatica",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/legambiente-appennini-sempre-piu-fragili-ma-ricchi-di-biodiversita-e-accoglienza_bbec9a36-33a9-4545-8aae-bbc1bfdf6518.html",
+    "ora": "19/12 09:04",
+    "ts": 1797671091.0
+   },
+   {
     "titolo": "Ambasciatore belga a Manoppello, 'minatori Marcinelle pionieri d'Europa'",
     "descrizione": "De Luca propone evento internazionale per l'8 agosto 2027",
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/18/ambasciatore-belga-a-manoppello-minatori-marcinelle-pionieri-deuropa_157b4e9f-9dbe-41e6-b7c9-b23f7951606c.html",
     "ora": "18/12 20:05",
     "ts": 1797624354.0
-   },
-   {
-    "titolo": "All'ospedale di Sant'Omero inaugurata la Culla per la vita",
-    "descrizione": "La struttura, già attiva, realizzata con una donazione: è dotata di un lettino termico",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/18/allospedale-di-santomero-inaugurata-la-culla-per-la-vita_a646a478-6011-4d06-b1d1-35b33ba02270.html",
-    "ora": "18/12 20:04",
-    "ts": 1797624243.0
    }
   ]
  }
