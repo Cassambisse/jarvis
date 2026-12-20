@@ -1,151 +1,158 @@
 {
- "aggiornato": "2026-12-19T19:37:52.442643+00:00",
+ "aggiornato": "2026-12-20T09:58:24.736813+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Donna morta a Benevento, gli investigatori stanno ascoltando il marito",
-    "descrizione": "La vittima aveva 41 anni, forse colpita alla testa da un corpo contundente",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/donna-morta-a-benevento-gli-investigatori-stanno-ascoltando-il-marito_25d00123-651b-426c-9b3b-29a3970ff1a6.html",
-    "ora": "19/12 19:34",
-    "ts": 1797708862.0
+    "titolo": "Schianto nel Ravennate, 19enne morto e quattro giovani feriti",
+    "descrizione": "A Marina di Ravenna, un coetaneo è grave al Bufalini di Cesena",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/schianto-nel-ravennate-19enne-morto-e-quattro-giovani-feriti_b1e209be-6f49-41ee-9248-0dc4c2f829fa.html",
+    "ora": "20/12 09:44",
+    "ts": 1797759843.0
    },
    {
-    "titolo": "Naufragio a Lampedusa, i morti salgono a 19. Piantedosi: 'Nessuna sottovalutazione'",
+    "titolo": "Le sponde dell'atlantico sempre più lontane",
+    "descrizione": "Il G20 di Miami è la pietra tombale nelle relazioni tra Europa e Usa",
+    "link": "https://www.ansa.it/sito/podcast/la_scelta_del_direttore/2026/12/18/le-sponde-dellatlantico-sempre-piu-lontane_1666109c-6c19-4f7d-9c7a-39be7775a296.html",
+    "ora": "20/12 09:40",
+    "ts": 1797759644.0
+   },
+   {
+    "titolo": "Disordini a Tel Aviv, 45 arresti e 43 agenti feriti. Golan: 'Non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'",
+    "descrizione": "Eisenkot: 'Non cederemo alle violenze'. Le proteste dei sostenitori di Netanyahu. L'autostrada Ayalon riaperta al traffico sei ore dopo la chiusura",
+    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-arresti-e-43-agenti-feriti.-eisenkot-non-cederemo-alle_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+    "ora": "20/12 09:40",
+    "ts": 1797759621.0
+   },
+   {
+    "titolo": "Crolla un muro di contenimento, morte due amiche nell'auto parcheggiata",
+    "descrizione": "È accaduto a Valletotonda. Il cadavere della seconda vittima trovato solo dopo ore",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/crolla-un-muro-di-contenimento-morte-due-amiche-nellauto-parcheggiata_d896a822-d0e4-4895-8664-648ea11c99b7.html",
+    "ora": "20/12 09:38",
+    "ts": 1797759493.0
+   },
+   {
+    "titolo": "Si ingrossa un fiume a Ventimiglia, 15 migranti salvati dai vigili del fuoco",
+    "descrizione": "Maltempo in Liguria, operazione di salvataggio ancora in corso",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/si-ingrossa-un-fiume-a-ventimiglia-15-migranti-salvati-dai-vigili-del-fuoco_40f5c352-e914-4afa-8ade-da1ebc5c2b57.html",
+    "ora": "20/12 09:30",
+    "ts": 1797759027.0
+   },
+   {
+    "titolo": "Mosca: 'Nuovo attacco ucraino al ponte di Kerch in Crimea'. Tre morti a Zaporizhzhia nei raid russi",
+    "descrizione": "'Sospeso nuovamente il traffico ferroviario. Lanciati oltre 200 fra droni e missili'. Tass: 'L'inviato speciale di Putin in Vaticano'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html",
+    "ora": "20/12 08:44",
+    "ts": 1797756272.0
+   },
+   {
+    "titolo": "Giordania, nove persone giustiziate per 'terrorismo'",
+    "descrizione": "Tra gli impiccati tre uomini condannati a morte per l'attacco a una chiesa",
+    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/giordania-nove-persone-giustiziate-per-terrorismo_1587d6f0-2626-49cb-966d-6fa6117eac2a.html",
+    "ora": "20/12 06:20",
+    "ts": 1797747656.0
+   },
+   {
+    "titolo": "La Juve batte 3-0 la Roma all'Olimpico CRONACA e FOTO Milan-Como termina 1-1 Al Sassuolo il derby salvezza con il Parma",
+    "descrizione": "I gol per i bianconeri di Kolo Muani, Woltemade su rigore e Conceição. Tra i rossoneri grave infortunio per Gila",
+    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/la-juve-batte-3-0-la-roma-allolimpico-cronaca-e-foto-milan-como-termina-1-1-al-sassuolo_3c30e99d-b3d1-42db-bc30-31fca60a0402.html",
+    "ora": "19/12 22:40",
+    "ts": 1797720059.0
+   },
+   {
+    "titolo": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
     "descrizione": "'Una tragedia ma non abbiamo sbagliato nulla'. Opposizioni all'attacco: 'Vergogna'. Altri 3 dispersi, ancora sbarchi",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-    "ora": "19/12 19:20",
-    "ts": 1797708051.0
+    "ora": "19/12 22:39",
+    "ts": 1797719948.0
    },
    {
-    "titolo": "Serie A: Roma-Juventus 0-0 DIRETTA e FOTO",
-    "descrizione": "All'Olimpico il match valido per la 16esima giornata di campionato",
-    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/serie-a-roma-juventus-0-0-diretta-e-foto_3c30e99d-b3d1-42db-bc30-31fca60a0402.html",
-    "ora": "19/12 19:11",
-    "ts": 1797707467.0
-   },
-   {
-    "titolo": "Nuova strage a Gaza, uccisa una famiglia in un campo rifugiati",
-    "descrizione": "L'Idf: 'Colpito un terrorista'. Hamas contro Eisenkot: 'Viola la tregua'. Media, 'un'altra neonata morta di freddo', è la seconda vittima in due giorni nella Striscia",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/nuova-strage-a-gaza-uccisa-una-famiglia-in-un-campo-rifugiati_77b1e0f9-53ec-4394-bd3f-5e40d458d970.html",
-    "ora": "19/12 19:02",
-    "ts": 1797706928.0
-   },
-   {
-    "titolo": "Dal fondo per Crans all'indipendenza economica delle donne, le novità della manovra",
-    "descrizione": "Risorse per i precari della ricerca, 1 milione per le \"Culle della vita\"",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html",
-    "ora": "19/12 18:52",
-    "ts": 1797706367.0
-   },
-   {
-    "titolo": "Resta in carcere l'aggressore della studentessa a Milano",
-    "descrizione": "Le frasi sul pc: 'La voce ti vuole morta'. Il gip: 'Prove granitiche della persecuzione'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/aggredisce-una-ragazza-alluniversita-a-milano-disposto-il-carcere_57df6f3c-290f-4b6f-8dc3-4e622b3c4c5e.html",
-    "ora": "19/12 17:53",
-    "ts": 1797702823.0
-   },
-   {
-    "titolo": "'È violento', trasferito in carcere il 16enne dei blitz in minicar",
-    "descrizione": "In comunità da un mese, avrebbe avuto comportamenti aggressivi verso operatori e ospiti",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/banda-della-minicar-16enne-trasferito-dalla-comunita-in-carcere.-e-violento_d886e66b-4fca-4a3d-8a59-7aa1c2b4efa7.html",
-    "ora": "19/12 17:50",
-    "ts": 1797702605.0
-   },
-   {
-    "titolo": "Libero dopo 30 anni e 3 'ultimi pasti' nel braccio della morte",
-    "descrizione": "Annullata la condanna per omicidio in Oklahoma, il suo caso sostenuto da Kim Kardashian",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/libero-dopo-30-anni-e-3-ultimi-pasti-nel-braccio-della-morte_a4db5f93-dc38-425a-8373-e072c78af40c.html",
-    "ora": "19/12 17:47",
-    "ts": 1797702422.0
-   },
-   {
-    "titolo": "Media Brasile: 'Ancelotti valuta l'addio alla Selecao'",
-    "descrizione": "Il ct ha un contratto fino al 2030, ma i risultati gli hanno attirato critiche",
-    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/media-brasile-ancelotti-valuta-laddio-alla-selecao_a9234c88-d0da-44fb-8e18-67f2be09747a.html",
-    "ora": "19/12 17:36",
-    "ts": 1797701779.0
-   },
-   {
-    "titolo": "Sa Pipia 'e Tzùcuru, il dolce di Allai citato da Gramsci",
-    "descrizione": "Al via progetto di valorizzazione dell'impasto identitario",
-    "link": "https://www.ansa.it/sardegna/notizie/2026/12/19/sa-pipia-e-tzucuru-il-dolce-di-allai-citato-da-gramsci_0f6defdd-de7d-44a8-9d13-f87577ca0fd2.html",
-    "ora": "19/12 17:33",
-    "ts": 1797701588.0
+    "titolo": "Donna uccisa a Benevento con colpi alla testa, ascoltato il marito",
+    "descrizione": "Forse la coppia si stava separando. La vittima aveva 41 anni, lascia tre figli",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/donna-morta-a-benevento-gli-investigatori-stanno-ascoltando-il-marito_25d00123-651b-426c-9b3b-29a3970ff1a6.html",
+    "ora": "19/12 21:21",
+    "ts": 1797715302.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Donna morta a Benevento, gli investigatori stanno ascoltando il marito",
-    "descrizione": "La vittima aveva 41 anni, forse colpita alla testa da un corpo contundente",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/donna-morta-a-benevento-gli-investigatori-stanno-ascoltando-il-marito_25d00123-651b-426c-9b3b-29a3970ff1a6.html",
-    "ora": "19/12 19:26",
-    "ts": 1797708387.0
+    "titolo": "Schianto nel Ravennate, 19enne morto e quattro giovani feriti",
+    "descrizione": "A Marina di Ravenna, un coetaneo è grave al Bufalini di Cesena",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/schianto-nel-ravennate-19enne-morto-e-quattro-giovani-feriti_b1e209be-6f49-41ee-9248-0dc4c2f829fa.html",
+    "ora": "20/12 09:44",
+    "ts": 1797759843.0
    },
    {
-    "titolo": "Naufragio a Lampedusa, i morti salgono a 19. Piantedosi: 'Nessuna sottovalutazione'",
+    "titolo": "Crolla un muro di contenimento, morte due amiche nell'auto parcheggiata",
+    "descrizione": "È accaduto a Valletotonda. Il cadavere della seconda vittima trovato solo dopo ore",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/crolla-un-muro-di-contenimento-morte-due-amiche-nellauto-parcheggiata_d896a822-d0e4-4895-8664-648ea11c99b7.html",
+    "ora": "20/12 09:38",
+    "ts": 1797759493.0
+   },
+   {
+    "titolo": "Soccorso gommone con 48 migranti, nuovo sbarco a Lampedusa",
+    "descrizione": "",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/soccorso-gommone-con-48-migranti-nuovo-sbarco-a-lampedusa_32f6dea8-10de-4ba0-a412-cd9579232952.html",
+    "ora": "20/12 09:30",
+    "ts": 1797759031.0
+   },
+   {
+    "titolo": "Si ingrossa un fiume a Ventimiglia, 15 migranti salvati dai vigili del fuoco",
+    "descrizione": "Maltempo in Liguria, operazione di salvataggio ancora in corso",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/si-ingrossa-un-fiume-a-ventimiglia-15-migranti-salvati-dai-vigili-del-fuoco_40f5c352-e914-4afa-8ade-da1ebc5c2b57.html",
+    "ora": "20/12 09:30",
+    "ts": 1797759027.0
+   },
+   {
+    "titolo": "Naufragio Lampedusa: superstiti ancora in hotspot, ricerche dispersi sospese",
+    "descrizione": "Incerti i tempi del trasferimento a Porto Empedocle",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/naufragio-lampedusa-superstiti-ancora-in-hotspot-ricerche-dispersi-sospese_0b057234-40ef-4702-9553-1344bd0f56da.html",
+    "ora": "20/12 09:25",
+    "ts": 1797758740.0
+   },
+   {
+    "titolo": "Migranti in cattive condizioni salute trasferiti da una nave ong a Lampedusa",
+    "descrizione": "Ocean Viking li aveva salvati in mare",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/migranti-in-cattive-condizioni-salute-trasferiti-da-una-nave-ong-a-lampedusa_fe066169-93d1-421f-bb2a-7c6b090fc331.html",
+    "ora": "20/12 09:24",
+    "ts": 1797758697.0
+   },
+   {
+    "titolo": "Incendio in casa a Prato, muore un uomo, tre feriti gravi",
+    "descrizione": "Rogo divampato in una casa nella frazione di Tavola, coinvolta una famiglia",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/incendio-in-casa-a-prato-muore-un-uomo-tre-feriti-gravi_374fcc57-1e86-4644-b23e-ed7194d3f08b.html",
+    "ora": "20/12 09:02",
+    "ts": 1797757359.0
+   },
+   {
+    "titolo": "Auto contro guard-rail in tangenziale a Verona, un morto",
+    "descrizione": "Ferita lievemente la moglie che era al volante della vettura",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/auto-contro-guard-rail-in-tangenziale-a-verona-un-morto_d714f65b-66fa-435c-94ae-a08cbc9c10fb.html",
+    "ora": "20/12 09:02",
+    "ts": 1797757328.0
+   },
+   {
+    "titolo": "Ladri in contromano in tangenziale, arrestati dopo un incidente nel Bresciano",
+    "descrizione": "Alcuni feriti nell'impatto con altre auto, nessuno in gravi condizioni",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ladri-in-contromano-in-tangenziale-arrestati-dopo-un-incidente-nel-bresciano_ab58c671-f6fe-4459-8d3a-a37fa8559a71.html",
+    "ora": "20/12 08:59",
+    "ts": 1797757193.0
+   },
+   {
+    "titolo": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
     "descrizione": "'Una tragedia ma non abbiamo sbagliato nulla'. Opposizioni all'attacco: 'Vergogna'. Altri 3 dispersi, ancora sbarchi",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-    "ora": "19/12 19:20",
-    "ts": 1797708051.0
-   },
-   {
-    "titolo": "'Abusi edilizi' nella villa, processo per il figlio di Santanchè",
-    "descrizione": "L'immobile è in Versilia, inchiesta dopo controlli col drone",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/abusi-edilizi-nella-villa-processo-per-il-figlio-di-santanche_77d97681-6e98-4a70-911c-a2ce402c25b4.html",
-    "ora": "19/12 18:30",
-    "ts": 1797705051.0
-   },
-   {
-    "titolo": "A Parigi e in diverse città francesi manifestazioni sotto alta tensione",
-    "descrizione": "",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/a-parigi-e-in-diverse-citta-francesi-manifestazioni-sotto-alta-tensione_dbee4f23-91c4-42e9-a9e5-cd5bf445f961.html",
-    "ora": "19/12 18:29",
-    "ts": 1797704991.0
-   },
-   {
-    "titolo": "#AccadeOggi",
-    "descrizione": "I principali avvenimenti previsti per la giornata",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
-    "ora": "19/12 18:10",
-    "ts": 1797703834.0
-   },
-   {
-    "titolo": "Dramma nel Forlivese, lite tra vicini finisce a fucilate",
-    "descrizione": "Vecchi rancori tra due ultrasettantenni a Meldola, un ferito è grave in ospedale",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/spara-al-vicino-durante-una-lite-ferito-grave-in-ospedale_affbfb65-cec6-42aa-b754-76a36ac6c5ee.html",
-    "ora": "19/12 18:04",
-    "ts": 1797703490.0
-   },
-   {
-    "titolo": "'Cutro non fu una fatalità, quelle morti si potevano evitare'",
-    "descrizione": "In aula i consulenti delle Ong parti civili: \"Valutato superficialmente il pericolo\"",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/processo-cutro-consulente-ong-il-peggioramento-del-mare-non-era-imprevedibile_5ffddb99-f937-4e14-8f34-cf89cfb3305c.html",
-    "ora": "19/12 18:02",
-    "ts": 1797703378.0
-   },
-   {
-    "titolo": "Resta in carcere l'aggressore della studentessa a Milano",
-    "descrizione": "Le frasi sul pc: 'La voce ti vuole morta'. Il gip: 'Prove granitiche della persecuzione'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/aggredisce-una-ragazza-alluniversita-a-milano-disposto-il-carcere_57df6f3c-290f-4b6f-8dc3-4e622b3c4c5e.html",
-    "ora": "19/12 17:53",
-    "ts": 1797702823.0
-   },
-   {
-    "titolo": "Incendio in un'abitazione a Livorno, morti marito e moglie",
-    "descrizione": "Altra vittima per rogo casa Varesotto, vvf lievemente ferito per fiamme in palazzo Milano",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
-    "ora": "19/12 17:51",
-    "ts": 1797702697.0
-   },
-   {
-    "titolo": "'È violento', trasferito in carcere il 16enne dei blitz in minicar",
-    "descrizione": "In comunità da un mese, avrebbe avuto comportamenti aggressivi verso operatori e ospiti",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/banda-della-minicar-16enne-trasferito-dalla-comunita-in-carcere.-e-violento_d886e66b-4fca-4a3d-8a59-7aa1c2b4efa7.html",
-    "ora": "19/12 17:50",
-    "ts": 1797702605.0
+    "ora": "19/12 22:39",
+    "ts": 1797719948.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Inaugurata la nuova scuola di infanzia di Villa Torre a Castellalto",
+    "descrizione": "Chiusa dal 2020 per i danni del sisma, è stata demolita e ricostruita",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/inaugurata-la-nuova-scuola-di-infanzia-di-villa-torre-a-castellalto_8a777df6-8da8-4d18-b3fd-a6bb4366222a.html",
+    "ora": "19/12 21:08",
+    "ts": 1797714515.0
+   },
    {
     "titolo": "Bomba carta contro la polizia a Roseto, denuncia e Daspo per tifoso",
     "descrizione": "L'episodio prima della gara contro Livorno. Agente ferito con 10 giorni di prognosi",
@@ -191,30 +198,23 @@
    {
     "titolo": "Da Pescara app IA gratuite per controllare costi e margini",
     "descrizione": "Soluzioni per ristoranti, B, stabilimenti balneari e ricerca di appalti",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/da-pescara-app-ia-gratuite-per-controllare-costi-e-margini_28941f68-034c-4a72-8ec9-bab932d2e0a7.html",
-    "ora": "19/12 19:05",
-    "ts": 1797707128.0
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/20/da-pescara-app-ia-gratuite-per-controllare-costi-e-margini_058065e9-3fb5-4f84-add0-e402b6a74d73.html",
+    "ora": "20/12 07:20",
+    "ts": 1797751210.0
    },
    {
-    "titolo": "'Traviata' all'Aquila, 461 biglietti venduti per i due spettacoli",
-    "descrizione": "Il TSA risponde a Civico 99 in merito alla distribuzione degli inviti",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/traviata-allaquila-461-biglietti-venduti-per-i-due-spettacoli_9816237e-95ca-438a-9c4d-d415a6ba44de.html",
-    "ora": "19/12 16:41",
-    "ts": 1797698477.0
+    "titolo": "Marsilio, aumentano i contributi per la ricostruzione di Chieti e Bucchianico",
+    "descrizione": "",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/marsilio-aumentano-i-contributi-per-la-ricostruzione-di-chieti-e-bucchianico_65bd456b-f876-4a0f-b128-232e9d727e48.html",
+    "ora": "19/12 21:17",
+    "ts": 1797715071.0
    },
    {
-    "titolo": "M5S, all'ateneo 'D'Annunzio' 2.258 studenti esclusi dalle borse di studio",
-    "descrizione": "Speziale contro la Regione, 'gestite con i soldi del Pnrr, finito quello ora è il vuoto'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/m5s-allateneo-dannunzio-2.258-studenti-esclusi-dalle-borse-di-studio_470d3ba2-3733-4beb-bf89-8858e59a8275.html",
-    "ora": "19/12 16:41",
-    "ts": 1797698469.0
-   },
-   {
-    "titolo": "Inps Servizi, prosegue la mobilitazione all'Aquila, 'risparmiateci gli auguri'",
-    "descrizione": "Gli operatori, 'a gennaio torneremo a bussare alle porte di Comune e Regione'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/inps-servizi-prosegue-la-mobilitazione-allaquila-risparmiateci-gli-auguri_0f0a5c76-5fd6-4f0c-92ca-4bfdc3da7ab8.html",
-    "ora": "19/12 16:40",
-    "ts": 1797698458.0
+    "titolo": "Dissesto Chieti e Bucchianico, contributi fino al 100% per la ricostruzione",
+    "descrizione": "Via libera in Commissione Bilancio all'aumento dei ristori per le abitazioni principali",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/dissesto-chieti-e-bucchianico-contributi-fino-al-100-per-la-ricostruzione_eaee10a2-0e2c-441a-865e-5c2ad6babf59.html",
+    "ora": "19/12 21:16",
+    "ts": 1797714996.0
    }
   ]
  }
