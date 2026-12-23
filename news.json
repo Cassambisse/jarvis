@@ -1,151 +1,165 @@
 {
- "aggiornato": "2026-12-22T19:50:41.858187+00:00",
+ "aggiornato": "2026-12-23T11:15:48.357846+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Manovra, alla Camera le dichiarazioni di voto finali LA DIRETTA",
-    "descrizione": "Sull'idroelettrico impegno del governo ad avviare un tavolo di confronto. Attesa per il voto finale di Montecitorio in diretta tv poi il testo va al Senato",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html",
-    "ora": "22/12 19:35",
-    "ts": 1797968150.0
+    "titolo": "Femminicidio nel Pescarese, una giovane di 22 anni uccisa a coltellate dal padre",
+    "descrizione": "L'uomo sarebbe arrivato a Città Sant'Angelo da un'altra regione",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/femminicidio-nel-pescarese-una-giovane-di-22-anni-uccisa-a-coltellate-dal-padre_5461ce06-7856-46e8-afa9-259e27fc67eb.html",
+    "ora": "23/12 11:08",
+    "ts": 1798024117.0
    },
    {
-    "titolo": "L'Ue richiama Italia, Francia e Grecia sui controlli agli aeroporti",
-    "descrizione": "Brunner: \"Il tempo dei ritardi è finito\". Rafforzare personale e varchi automatici",
-    "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/22/lue-richiama-italia-francia-e-grecia-sui-controlli-agli-aeroporti_63d7f732-aab1-4d10-91c4-15c19622ad4d.html",
-    "ora": "22/12 19:15",
-    "ts": 1797966949.0
-   },
-   {
-    "titolo": "'Hanno ucciso Diego', condannato lo staff medico di Maradona",
-    "descrizione": "Dieci anni al neurochirurgo Leopoldo Luque e 9 alla psichiatra Agustino Cosachov per omicidio. Dieguito: 'Ora i mandanti'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/hanno-ucciso-diego-condannato-lo-staff-medico-di-maradona-_692e010f-59be-4051-92ae-fccfb610911d.html",
-    "ora": "22/12 19:13",
-    "ts": 1797966829.0
-   },
-   {
-    "titolo": "Il registro degli orfani di femminicidio diventa legge",
-    "descrizione": "La testimonianza di Giuseppe Delmonte, rimasto orfano a 18 anni. Carfagna: 'Lo Stato c'è ed è al loro fianco'",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/ok-definitivo-al-registro-degli-orfani-di-femminicidi-voto-unanime-al-senato_4ae9192e-62dc-4e79-84f7-1f9adceee874.html",
-    "ora": "22/12 18:53",
-    "ts": 1797965584.0
-   },
-   {
-    "titolo": "Via libera definitivo del Cdm alla riforma della legge quadro sull'artigianato",
-    "descrizione": "Urso: 'Momento storico, la riforma attesa da oltre 40 anni'",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_b8833d16-d100-46f9-ae5d-a0ce083e830f.html",
-    "ora": "22/12 18:50",
-    "ts": 1797965426.0
-   },
-   {
-    "titolo": "Ondata di dimissioni al Mic, ma per il ministero non c'è \"nessun caos\"",
-    "descrizione": "È bufera su Giuli, le opposizioni chiedono che riferisca in Parlamento",
-    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/22/lascia-anche-la-direttrice-generale-di-gabinetto-del-ministero-della-cultura_e1253f16-987c-43a2-ba44-43ea7846d34a.html",
-    "ora": "22/12 18:50",
-    "ts": 1797965406.0
-   },
-   {
-    "titolo": "Niente laurea honoris causa a Bebe Vio. Rappresentanti degli studenti: \"Pornografia del dolore\"",
-    "descrizione": "l Senato accademico dell'Università di Lecce vota contro il conferimento del titolo",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/niente-laurea-honoris-causa-a-bebe-vio.-studenti-pornografia-del-dolore_481341fc-b292-4686-8a4a-753c31071ef9.html",
-    "ora": "22/12 18:45",
-    "ts": 1797965144.0
-   },
-   {
-    "titolo": "No alla commissione per mettere al bando Afd, bufera su Merz",
-    "descrizione": "Il cancelliere boccia la proposta del Senato, irritazione degli alleati dei governatori Cdu",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html",
-    "ora": "22/12 18:40",
-    "ts": 1797964810.0
-   },
-   {
-    "titolo": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
-    "descrizione": "Continuano gli interrogatori dei superstiti. Alarm Phone: 'Due barche portate in Libia'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
-    "ora": "22/12 18:29",
-    "ts": 1797964152.0
+    "titolo": "Borghi come Betlemme, viaggio tra i presepi viventi d'Italia",
+    "descrizione": "Dal mare di Tricase alle grotte siciliane, dai trulli di Alberobello ai Sassi di Matera",
+    "link": "https://www.ansa.it/canale_viaggi/notizie/green/2026/12/22/borghi-come-betlemme-viaggio-tra-i-presepi-viventi-ditalia_9218bf79-52a7-4b64-8a5e-9d92ef5f2022.html",
+    "ora": "23/12 10:50",
+    "ts": 1798023032.0
    },
    {
     "titolo": "Il Natale com'era e come è diventato",
     "descrizione": "",
     "link": "https://www.ansa.it/sito/podcast/la_tendenza_della_settimana/2026/12/22/il-natale-comera-e-come-e-diventato_e4b21c1c-d9f4-4688-989b-5726c83ca6d0.html",
-    "ora": "22/12 17:33",
-    "ts": 1797960814.0
+    "ora": "23/12 10:49",
+    "ts": 1798022964.0
+   },
+   {
+    "titolo": "Violentò una tredicenne in un minimarket a Torino, l'aggressore in carcere",
+    "descrizione": "Respinto il ricorso in Cassazione, i fatti ad agosto",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/violento-una-tredicenne-in-un-minimarket-a-torino-laggressore-in-carcere_c967ce66-ef7b-43e0-a034-47966fb7b856.html",
+    "ora": "23/12 10:39",
+    "ts": 1798022382.0
+   },
+   {
+    "titolo": "Ecco le 10 notizie più lette del 2026 su ANSA.it",
+    "descrizione": "Dal rogo di Crans-Montana alla guerra in Iran, dal referendum sulla giustizia alla tragedia dei sub morti alle Maldive",
+    "link": "https://www.ansa.it/sito/notizie/speciali/2026/12/20/ecco-le-10-notizie-piu-lette-del-2026-su-ansa.it_1d68896f-7130-4392-ac23-865a9d00f791.html",
+    "ora": "23/12 10:39",
+    "ts": 1798022369.0
+   },
+   {
+    "titolo": "Clint Eastwood è morto a 96 anni",
+    "descrizione": "Repubblicano, critico di Trump, sosteneva i diritti dell'individuo e la libertà",
+    "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html",
+    "ora": "23/12 10:35",
+    "ts": 1798022123.0
+   },
+   {
+    "titolo": "Tajani: 'Azione deve dire se vuole entrare nel centrodestra'",
+    "descrizione": "'Il centro del centrodestra è Fi, se uno vuole accetti i programmi'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/tajani-azione-deve-dire-se-vuole-entrare-nel-centrodestra_e2cb7d47-7372-4f2c-b0d7-9054cf2dd604.html",
+    "ora": "23/12 09:52",
+    "ts": 1798019534.0
+   },
+   {
+    "titolo": "Polizia: 'Mamma e due figlie uccise in un raid russo a Zaporizhzhia, la città sotto assedio'",
+    "descrizione": "Morto anche un uomo in una stazione di servizio. Danneggiati edifici e infrastrutture. Raid prima della tregua di Natale",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/media-due-morti-e-18-feriti-in-un-massiccio-attacco-russo-su-kiev_82994d48-e6a9-429e-b652-5c7d024d4189.html",
+    "ora": "23/12 09:29",
+    "ts": 1798018196.0
+   },
+   {
+    "titolo": "Incendio in una casa di riposo nel Comasco, tre morti",
+    "descrizione": "La cause ancora in via di accertamento",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html",
+    "ora": "23/12 09:26",
+    "ts": 1798017982.0
+   },
+   {
+    "titolo": "Docente Università di Padova tra le top cento scienziate del mondo",
+    "descrizione": "Pubblicato il ranking di Ad Scientific Index, l'Italia seconda",
+    "link": "https://www.ansa.it/canale_legalita_scuola/notizie/universita_degli_studi_di_padova/2026/12/22/docente-universita-di-padova-tra-le-top-cento-scienziate-del-mondo-rpt_ad7161c2-331d-4e1e-ad24-2c54e2f3a77a.html",
+    "ora": "23/12 09:18",
+    "ts": 1798017484.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Un testimone: 'Vidi la borsa di Borsellino nell'ufficio di La Barbera'",
-    "descrizione": "Al processo sul 'depistaggio bis': 'Era sul divano'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/un-testimone-vidi-la-borsa-di-borsellino-nellufficio-di-la-barbera_4ab0e522-e61b-4ac4-a2b9-6172a661b487.html",
-    "ora": "22/12 19:01",
-    "ts": 1797966108.0
+    "titolo": "Da Gaza a Bologna, dopo due anni una dodicenne torna a camminare",
+    "descrizione": "Al Rizzoli operazione di nove ore per ricostruire i tessuti di una caviglia",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/da-gaza-a-bologna-dopo-due-anni-una-dodicenne-torna-a-camminare_4508ed2c-50ae-4ca4-a8d3-5bb55f440700.html",
+    "ora": "23/12 11:09",
+    "ts": 1798024158.0
    },
    {
-    "titolo": "Niente laurea honoris causa a Bebe Vio. Rappresentanti degli studenti: \"Pornografia del dolore\"",
-    "descrizione": "l Senato accademico dell'Università di Lecce vota contro il conferimento del titolo",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/niente-laurea-honoris-causa-a-bebe-vio.-studenti-pornografia-del-dolore_481341fc-b292-4686-8a4a-753c31071ef9.html",
-    "ora": "22/12 18:45",
-    "ts": 1797965144.0
+    "titolo": "Femminicidio nel Pescarese, una giovane di 22 anni uccisa a coltellate dal padre",
+    "descrizione": "L'uomo sarebbe arrivato a Città Sant'Angelo da un'altra regione",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/femminicidio-nel-pescarese-una-giovane-di-22-anni-uccisa-a-coltellate-dal-padre_5461ce06-7856-46e8-afa9-259e27fc67eb.html",
+    "ora": "23/12 11:08",
+    "ts": 1798024117.0
    },
    {
-    "titolo": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
-    "descrizione": "Continuano gli interrogatori dei superstiti. Alarm Phone: 'Due barche portate in Libia'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
-    "ora": "22/12 18:29",
-    "ts": 1797964152.0
+    "titolo": "Violentò una tredicenne in un minimarket a Torino, l'aggressore in carcere",
+    "descrizione": "Respinto il ricorso in Cassazione, i fatti ad agosto",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/violento-una-tredicenne-in-un-minimarket-a-torino-laggressore-in-carcere_c967ce66-ef7b-43e0-a034-47966fb7b856.html",
+    "ora": "23/12 10:39",
+    "ts": 1798022382.0
    },
    {
-    "titolo": "A Crans-Montana indagine 'monstre', i costi lievitano a mezzo milione di euro",
-    "descrizione": "Gli inquirenti svizzeri tracciano il bilancio. Oltre 10mila pagine di dossier e 383 parti civili",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/a-crans-montana-indagine-monstre-i-costi-lievitano-a-mezzo-milione-di-euro_31701dae-c7c3-455d-90c1-0d087b339690.html",
-    "ora": "22/12 18:05",
-    "ts": 1797962724.0
+    "titolo": "A Natale cieli prevalentemente sereni con qualche instabilità al sud",
+    "descrizione": "iLMeteo.it, oggi e domani ancora residue piogge sparse. Persiste la nebbia in Val Padana",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/a-natale-cieli-prevalentemente-sereni-con-qualche-instabilita-al-sud_f373a769-c47d-43ce-aff4-e6146faafd1c.html",
+    "ora": "23/12 10:04",
+    "ts": 1798020294.0
    },
    {
-    "titolo": "'In manovra i rimborsi degli iPhone', virale la protesta della deputata siciliana",
-    "descrizione": "Chinnici in assemblea regionale: \"Vivete a Versailles? Fuori c'è gente normale\"",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/in-manovra-i-rimborsi-degli-iphone-virale-la-protesta-della-deputata-siciliana_6ddc9e13-f9ea-4373-b642-2330a277563f.html",
-    "ora": "22/12 18:05",
-    "ts": 1797962714.0
+    "titolo": "Tangente da 30mila euro al ristorante, video incastra due militari della Gdf",
+    "descrizione": "In cambio avrebbero prospettato a un imprenditore la possibilità di evitare i controlli",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/tangente-da-30mila-euro-al-ristorante-video-incastra-due-militari-della-gdf_7e5e10b3-c15b-4ed5-8b31-40129b34a267.html",
+    "ora": "23/12 10:03",
+    "ts": 1798020193.0
    },
    {
-    "titolo": "#AccadeOggi",
-    "descrizione": "I principali avvenimenti previsti per la giornata",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
-    "ora": "22/12 17:37",
-    "ts": 1797961049.0
+    "titolo": "Incendio in una casa di riposo nel Comasco, tre morti",
+    "descrizione": "La cause ancora in via di accertamento",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html",
+    "ora": "23/12 09:26",
+    "ts": 1798017982.0
    },
    {
-    "titolo": "Garlasco, Tribunale riesame si riserva sul ricorso degli ex legali di Sempio",
-    "descrizione": "Lovati, Grassi e Soldani chiedono dissequestro dopo le perquisizioni dei giorni scorsi",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/garlasco-tribunale-riesame-si-riserva-sul-ricorso-degli-ex-legali-di-sempio_6efb3b61-2ad8-4a33-9a29-b216057952be.html",
-    "ora": "22/12 16:42",
-    "ts": 1797957747.0
+    "titolo": "Naufragio Lampedusa: in partenza 12 bare, 3 sono di bambini",
+    "descrizione": "Il parroco ha fatto una piccola cerimonia, verranno portate a Porto Empedocle",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-in-partenza-12-bare-3-sono-di-bambini_1e10a536-baf0-439e-8b0f-e50eb1a022ce.html",
+    "ora": "23/12 08:57",
+    "ts": 1798016244.0
    },
    {
-    "titolo": "La setta delle Bestie, in appello quattro condanne",
-    "descrizione": "La sentenza a Torino, gli imputati erano ventisei",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/la-setta-delle-bestie-in-appello-quattro-condanne_c73a8b2b-dccd-47a5-a2cc-8254d5f48f6c.html",
-    "ora": "22/12 15:22",
-    "ts": 1797952968.0
+    "titolo": "Bolognesi non impugnerà la condanna a risarcire Colosimo, 'darebbe un alibi'",
+    "descrizione": "'L'appello distrarrebbe dalla sua conduzione della commissione antimafia'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/bolognesi-non-impugnera-la-condanna-a-risarcire-colosimo-darebbe-un-alibi_bf12ef3f-810c-457e-bf5f-7d3260074c52.html",
+    "ora": "23/12 08:45",
+    "ts": 1798015512.0
    },
    {
-    "titolo": "Orfano di femminicidio, nel 1997 eravamo 'gli invisibili'",
-    "descrizione": "Delmonte, 'bene il registro, il prossimo passo deve essere una cabina di regia nazionale'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/orfano-di-femminicidio-nel-1997-eravamo-gli-invisibili_80937ed9-af85-42e8-ab97-a1410676dcf4.html",
-    "ora": "22/12 14:50",
-    "ts": 1797951048.0
+    "titolo": "Ex vertici della sanità trentina indagati per falsa testimonianza sull'ex primario",
+    "descrizione": "Saverio Tateo dirigeva il reparto di ginecologia dove aveva lavorato Sara Pedri",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ex-vertici-della-sanita-trentina-indagati-per-falsa-testimonianza-sullex-primario_b0cd20e1-bf6d-44cb-bc14-bc9297962af8.html",
+    "ora": "23/12 08:43",
+    "ts": 1798015433.0
    },
    {
-    "titolo": "Prete No Global, 'pressioni politiche per non fare il mio presepe alternativo'",
-    "descrizione": "don VItaliano Della Sala, 'arrivate da vertici Diocesi, con me Gesù come i bimbi di Gaza'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/prete-no-global-pressioni-politiche-per-non-fare-il-mio-presepe-alternativo_cf04d651-cadc-47f0-8b8c-32b7cf9dba3f.html",
-    "ora": "22/12 14:24",
-    "ts": 1797949460.0
+    "titolo": "Femminicidio a Cagliari, ergastolo definitivo per il marito reo confesso",
+    "descrizione": "Arrivata decisione dei giudici della Cassazione per Igor Sollai",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/femminicidio-a-cagliari-ergastolo-definitivo-per-il-marito-reo-confesso_c003deb7-33e9-41c1-b16d-5f3287b5447f.html",
+    "ora": "23/12 08:40",
+    "ts": 1798015251.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Borse di studio, Ugs 'Salgono a 3.623 gli idonei senza assegno in Abruzzo'",
+    "descrizione": "Alle graduatorie di Chieti-Pescara e Teramo si aggiungono 811 studenti dell'Aquila",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/23/borse-di-studio-ugs-salgono-a-3.623-gli-idonei-senza-assegno-in-abruzzo_f8bcbd19-0941-48fd-8076-229b89c0316e.html",
+    "ora": "23/12 10:27",
+    "ts": 1798021676.0
+   },
+   {
+    "titolo": "Giunta Abruzzo, ok a Ersi per prelievo emergenziale acqua per il Teramano",
+    "descrizione": "Ok convenzione tra Regione e Arpa per attività monitoraggio ambientale",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/23/giunta-abruzzo-ok-a-ersi-per-prelievo-emergenziale-acqua-per-il-teramano_507fecd6-1607-4c85-a8fa-e4acdc0cdda6.html",
+    "ora": "23/12 08:52",
+    "ts": 1798015979.0
+   },
    {
     "titolo": "Inaugurata a Teramo la scuola 'Gemma Marconi'",
     "descrizione": "Nuovo plesso dell'infanzia da 2,7 milioni, al via lavori dell'ex 'Regina Margherita'",
@@ -201,20 +215,6 @@
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/nel-carcere-di-teramo-un-fumetto-dei-detenuti-diventa-progetto-editoriale_6f0081d1-0b7a-4d51-94f7-d8bd469ad6fa.html",
     "ora": "19/12 12:32",
     "ts": 1797683574.0
-   },
-   {
-    "titolo": "Riqualificazione del Pontile di Roseto, consegnati lavori per 1,6 milioni",
-    "descrizione": "L'intervento, con fondi Fsc e comunali, prevede nuova pavimentazione, luci e arredi",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/18/riqualificazione-del-pontile-di-roseto-consegnati-lavori-per-16-milioni_2ddca264-da19-4eeb-b8d8-68584ac152d1.html",
-    "ora": "18/12 20:03",
-    "ts": 1797624237.0
-   },
-   {
-    "titolo": "Orafo rapinato a Teramo: due arresti, recuperati oggetti per 150 mila euro",
-    "descrizione": "In manette il basista, conoscente di fiducia, e uno degli autori del colpo",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/18/orafo-rapinato-a-teramo-due-arresti-recuperati-oggetti-per-150-mila_902af4c8-5b2f-4e0b-86c2-9c4ed6fbcb2c.html",
-    "ora": "18/12 17:38",
-    "ts": 1797615486.0
    }
   ]
  }
