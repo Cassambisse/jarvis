@@ -1,157 +1,178 @@
 {
- "aggiornato": "2026-12-23T11:15:48.357846+00:00",
+ "aggiornato": "2026-12-23T19:29:45.136457+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Femminicidio nel Pescarese, una giovane di 22 anni uccisa a coltellate dal padre",
-    "descrizione": "L'uomo sarebbe arrivato a Città Sant'Angelo da un'altra regione",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/femminicidio-nel-pescarese-una-giovane-di-22-anni-uccisa-a-coltellate-dal-padre_5461ce06-7856-46e8-afa9-259e27fc67eb.html",
-    "ora": "23/12 11:08",
-    "ts": 1798024117.0
+    "titolo": "'Raid russo contro la sede della Croce Rossa a Kiev'. Telefonata Papa-Zelensky",
+    "descrizione": "Il Cremlino: \"Reazione immediata e massiccia se Kiev violerà la tregua natalizia\". La polizia: \"Mamma e due figlie uccise in un raid russo a Zaporizhzhia, la città sotto assedio\"",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/ucraina-massicci-raid-russi.-zelensky-putin-festeggia-il-natale-con-la-morte._82994d48-e6a9-429e-b652-5c7d024d4189.html",
+    "ora": "23/12 19:06",
+    "ts": 1798052811.0
    },
    {
-    "titolo": "Borghi come Betlemme, viaggio tra i presepi viventi d'Italia",
-    "descrizione": "Dal mare di Tricase alle grotte siciliane, dai trulli di Alberobello ai Sassi di Matera",
-    "link": "https://www.ansa.it/canale_viaggi/notizie/green/2026/12/22/borghi-come-betlemme-viaggio-tra-i-presepi-viventi-ditalia_9218bf79-52a7-4b64-8a5e-9d92ef5f2022.html",
-    "ora": "23/12 10:50",
-    "ts": 1798023032.0
+    "titolo": "Allarme per la salute di Jimmy Lai, il monito di Pechino",
+    "descrizione": "'No a ingerenze straniere'. L'editore e attivista di Hong Kong sarebbe ricoverato",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/pechino-jimmy-lai-ricoverato-il-governo-di-hong-kong-tratta-tutti-allo_0031e274-2885-48db-8fa6-42963c4a12ae.html",
+    "ora": "23/12 19:00",
+    "ts": 1798052458.0
    },
    {
-    "titolo": "Il Natale com'era e come è diventato",
-    "descrizione": "",
-    "link": "https://www.ansa.it/sito/podcast/la_tendenza_della_settimana/2026/12/22/il-natale-comera-e-come-e-diventato_e4b21c1c-d9f4-4688-989b-5726c83ca6d0.html",
-    "ora": "23/12 10:49",
-    "ts": 1798022964.0
+    "titolo": "Mattarella chiama Bebe Vio, gli auguri e la promessa di visitare la sua Academy",
+    "descrizione": "Ieri la polemica legata alla bocciatura della Laurea Honoris Causa alla campionessa da parte degli studenti dell'Università del Salento",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/mattarella-chiama-bebe-vio-gli-auguri-e-la-promessa-di-visitare-la-sua-academy_b00af4f8-71b8-4663-907e-0904e536bd68.html",
+    "ora": "23/12 18:59",
+    "ts": 1798052382.0
    },
    {
-    "titolo": "Violentò una tredicenne in un minimarket a Torino, l'aggressore in carcere",
-    "descrizione": "Respinto il ricorso in Cassazione, i fatti ad agosto",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/violento-una-tredicenne-in-un-minimarket-a-torino-laggressore-in-carcere_c967ce66-ef7b-43e0-a034-47966fb7b856.html",
-    "ora": "23/12 10:39",
-    "ts": 1798022382.0
+    "titolo": "Si sblocca lo stallo in Serbia, gli studenti indicano il nome del premier",
+    "descrizione": "A due mesi dal voto scelto l'ex governatore della Banca centrale Soskic. Plauso dell'Ue",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/gli-studenti-serbi-scelgono-come-premier-lex-governatore-della-banca_87a0335e-86fb-4ac8-aa3f-644befb9cc50.html",
+    "ora": "23/12 18:55",
+    "ts": 1798052153.0
    },
    {
-    "titolo": "Ecco le 10 notizie più lette del 2026 su ANSA.it",
-    "descrizione": "Dal rogo di Crans-Montana alla guerra in Iran, dal referendum sulla giustizia alla tragedia dei sub morti alle Maldive",
-    "link": "https://www.ansa.it/sito/notizie/speciali/2026/12/20/ecco-le-10-notizie-piu-lette-del-2026-su-ansa.it_1d68896f-7130-4392-ac23-865a9d00f791.html",
-    "ora": "23/12 10:39",
-    "ts": 1798022369.0
+    "titolo": "Scialpinista italiano muore travolto da una valanga a Saint Moritz",
+    "descrizione": "Due amici feriti. Tre anni fa il 29enne aveva visto morire il compagno di cordata",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/valanga-vicino-s.moritz-su-scialpinisti-italiani-un-morto-e-due-feriti_a13b71eb-47fa-49d6-b789-f8402d60b151.html",
+    "ora": "23/12 18:52",
+    "ts": 1798051979.0
    },
    {
-    "titolo": "Clint Eastwood è morto a 96 anni",
-    "descrizione": "Repubblicano, critico di Trump, sosteneva i diritti dell'individuo e la libertà",
-    "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html",
-    "ora": "23/12 10:35",
-    "ts": 1798022123.0
+    "titolo": "L'Italia ha la prima legge sui caregiver, opposizione vota contro",
+    "descrizione": "Locatelli: 'Una svolta', L'opposizione: 'Fanno l'elemosina, un arretramento'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html",
+    "ora": "23/12 18:51",
+    "ts": 1798051906.0
    },
    {
-    "titolo": "Tajani: 'Azione deve dire se vuole entrare nel centrodestra'",
-    "descrizione": "'Il centro del centrodestra è Fi, se uno vuole accetti i programmi'",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/tajani-azione-deve-dire-se-vuole-entrare-nel-centrodestra_e2cb7d47-7372-4f2c-b0d7-9054cf2dd604.html",
-    "ora": "23/12 09:52",
-    "ts": 1798019534.0
+    "titolo": "Ammazza la moglie in Liguria, poi va fino in Abruzzo e uccide la figlia 22enne",
+    "descrizione": "Il corpo della coniuge gettato lungo una strada. Il sindaco: 'Il killer ha agito con estrema lucidità'. L'uomo era indagato per maltrattamenti",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ammazza-la-moglie-in-liguria-poi-va-fino-in-abruzzo-e-uccide-la-figlia-22enne_5461ce06-7856-46e8-afa9-259e27fc67eb.html",
+    "ora": "23/12 18:47",
+    "ts": 1798051679.0
    },
    {
-    "titolo": "Polizia: 'Mamma e due figlie uccise in un raid russo a Zaporizhzhia, la città sotto assedio'",
-    "descrizione": "Morto anche un uomo in una stazione di servizio. Danneggiati edifici e infrastrutture. Raid prima della tregua di Natale",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/media-due-morti-e-18-feriti-in-un-massiccio-attacco-russo-su-kiev_82994d48-e6a9-429e-b652-5c7d024d4189.html",
-    "ora": "23/12 09:29",
-    "ts": 1798018196.0
+    "titolo": "Gli animalisti della Peta chiedono di mandare in pensione le renne di Babbo Natale",
+    "descrizione": "La proposta: 'Sostituirle con una slitta elettrica sul portale dedicato ai bambini'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/gli-animalisti-della-peta-chiedono-di-mandare-in-pensione-le-renne-di-babbo-natale_8a6376b2-00bd-4d1c-ae6b-ab820db0d38b.html",
+    "ora": "23/12 18:13",
+    "ts": 1798049623.0
    },
    {
-    "titolo": "Incendio in una casa di riposo nel Comasco, tre morti",
-    "descrizione": "La cause ancora in via di accertamento",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html",
-    "ora": "23/12 09:26",
-    "ts": 1798017982.0
+    "titolo": "Il gatto a gravità zero, storie di scienza eccentrica anche quotidiana",
+    "descrizione": "Dai felini che cadono in piedi, al potassio poco radioattivo di una banana",
+    "link": "https://www.ansa.it/canale_scienza/notizie/libri/2026/12/23/il-gatto-a-gravita-zero-storie-di-scienza-eccentrica-anche-quotidiana_d85627fa-74bf-4374-a061-604b1659d80f.html",
+    "ora": "23/12 18:10",
+    "ts": 1798049422.0
    },
    {
-    "titolo": "Docente Università di Padova tra le top cento scienziate del mondo",
-    "descrizione": "Pubblicato il ranking di Ad Scientific Index, l'Italia seconda",
-    "link": "https://www.ansa.it/canale_legalita_scuola/notizie/universita_degli_studi_di_padova/2026/12/22/docente-universita-di-padova-tra-le-top-cento-scienziate-del-mondo-rpt_ad7161c2-331d-4e1e-ad24-2c54e2f3a77a.html",
-    "ora": "23/12 09:18",
-    "ts": 1798017484.0
+    "titolo": "Primo incontro Trump-Eisenkot, 'nessun piano immediato per l'Iran'",
+    "descrizione": "Il presidente Usa dopo l'incontro con Eisenkot, 'vediamo cosa succederà'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran.-eisenkot-teheran-paghera-un-prezzo_8301934b-7474-4f34-adf1-7d593891bbc6.html",
+    "ora": "23/12 17:45",
+    "ts": 1798047923.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Da Gaza a Bologna, dopo due anni una dodicenne torna a camminare",
-    "descrizione": "Al Rizzoli operazione di nove ore per ricostruire i tessuti di una caviglia",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/da-gaza-a-bologna-dopo-due-anni-una-dodicenne-torna-a-camminare_4508ed2c-50ae-4ca4-a8d3-5bb55f440700.html",
-    "ora": "23/12 11:09",
-    "ts": 1798024158.0
+    "titolo": "L'archivio dei servizi, il direttore dell'Aisi sentito dai pm",
+    "descrizione": "Valensise in procura nei giorni scorsi. A Parente contestata la violazione della legge sui servizi",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/larchivio-dei-servizi-il-direttore-dellaisi-sentito-dai-pm_604c2ad9-d094-4679-b0b6-99792d0df084.html",
+    "ora": "23/12 18:58",
+    "ts": 1798052339.0
    },
    {
-    "titolo": "Femminicidio nel Pescarese, una giovane di 22 anni uccisa a coltellate dal padre",
-    "descrizione": "L'uomo sarebbe arrivato a Città Sant'Angelo da un'altra regione",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/femminicidio-nel-pescarese-una-giovane-di-22-anni-uccisa-a-coltellate-dal-padre_5461ce06-7856-46e8-afa9-259e27fc67eb.html",
-    "ora": "23/12 11:08",
-    "ts": 1798024117.0
+    "titolo": "Scialpinista italiano muore travolto da una valanga a Saint Moritz",
+    "descrizione": "Due amici feriti. Tre anni fa il 29enne aveva visto morire il compagno di cordata",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/valanga-vicino-s.moritz-su-scialpinisti-italiani-un-morto-e-due-feriti_a13b71eb-47fa-49d6-b789-f8402d60b151.html",
+    "ora": "23/12 18:52",
+    "ts": 1798051979.0
    },
    {
-    "titolo": "Violentò una tredicenne in un minimarket a Torino, l'aggressore in carcere",
-    "descrizione": "Respinto il ricorso in Cassazione, i fatti ad agosto",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/violento-una-tredicenne-in-un-minimarket-a-torino-laggressore-in-carcere_c967ce66-ef7b-43e0-a034-47966fb7b856.html",
-    "ora": "23/12 10:39",
-    "ts": 1798022382.0
+    "titolo": "Incendio nella casa di riposo per anziani, 3 donne morte nel Comasco",
+    "descrizione": "Due feriti gravi, struttura aperta da pochi giorni. Il rogo forse da una coperta elettrica",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html",
+    "ora": "23/12 18:49",
+    "ts": 1798051799.0
    },
    {
-    "titolo": "A Natale cieli prevalentemente sereni con qualche instabilità al sud",
-    "descrizione": "iLMeteo.it, oggi e domani ancora residue piogge sparse. Persiste la nebbia in Val Padana",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/a-natale-cieli-prevalentemente-sereni-con-qualche-instabilita-al-sud_f373a769-c47d-43ce-aff4-e6146faafd1c.html",
-    "ora": "23/12 10:04",
-    "ts": 1798020294.0
+    "titolo": "Ammazza la moglie in Liguria, poi va fino in Abruzzo e uccide la figlia 22enne",
+    "descrizione": "Il corpo della coniuge gettato lungo una strada. Il sindaco: 'Il killer ha agito con estrema lucidità'. L'uomo era indagato per maltrattamenti",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ammazza-la-moglie-in-liguria-poi-va-fino-in-abruzzo-e-uccide-la-figlia-22enne_5461ce06-7856-46e8-afa9-259e27fc67eb.html",
+    "ora": "23/12 18:47",
+    "ts": 1798051679.0
    },
    {
-    "titolo": "Tangente da 30mila euro al ristorante, video incastra due militari della Gdf",
+    "titolo": "Il naufragio di Lampedusa, recuperato il corpo della 21esima vittima",
+    "descrizione": "Bare portate a Porto Empedocle, continuano gli interrogatori dei superstiti",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-ritrovato-cadavere-e-la-21esima-vittima_0734dbae-2fa5-4a23-8720-5f94b7d596ed.html",
+    "ora": "23/12 17:41",
+    "ts": 1798047706.0
+   },
+   {
+    "titolo": "Tangente da 30mila euro al ristorante, un video incastra due militari della Gdf",
     "descrizione": "In cambio avrebbero prospettato a un imprenditore la possibilità di evitare i controlli",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/tangente-da-30mila-euro-al-ristorante-video-incastra-due-militari-della-gdf_7e5e10b3-c15b-4ed5-8b31-40129b34a267.html",
-    "ora": "23/12 10:03",
-    "ts": 1798020193.0
+    "ora": "23/12 17:34",
+    "ts": 1798047248.0
    },
    {
-    "titolo": "Incendio in una casa di riposo nel Comasco, tre morti",
-    "descrizione": "La cause ancora in via di accertamento",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html",
-    "ora": "23/12 09:26",
-    "ts": 1798017982.0
+    "titolo": "Pillon: \"I bimbi del bosco a casa a Natale, ma incontri rimodulati\"",
+    "descrizione": "L'avvocato: 'Più che un rientro sembra allontanamento, faremo reclamo'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/pillon-i-bimbi-del-bosco-a-casa-a-natale-ma-incontri-rimodulati_82055530-61c0-4ca6-b93c-668b35c21cb1.html",
+    "ora": "23/12 17:30",
+    "ts": 1798047049.0
    },
    {
-    "titolo": "Naufragio Lampedusa: in partenza 12 bare, 3 sono di bambini",
-    "descrizione": "Il parroco ha fatto una piccola cerimonia, verranno portate a Porto Empedocle",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-in-partenza-12-bare-3-sono-di-bambini_1e10a536-baf0-439e-8b0f-e50eb1a022ce.html",
-    "ora": "23/12 08:57",
-    "ts": 1798016244.0
+    "titolo": "Accoltellò compagno e prof, i legali del 15enne 'ha chiesto scusa ai feriti'",
+    "descrizione": "Appello della difesa dopo il riesame: \"non lasciamo soli i minori in rete\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/accoltello-compagno-e-prof-i-legali-del-15enne-ha-chiesto-scusa-ai-feriti_b85e177a-1aef-482f-b681-262c88453562.html",
+    "ora": "23/12 17:12",
+    "ts": 1798045972.0
    },
    {
-    "titolo": "Bolognesi non impugnerà la condanna a risarcire Colosimo, 'darebbe un alibi'",
-    "descrizione": "'L'appello distrarrebbe dalla sua conduzione della commissione antimafia'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/bolognesi-non-impugnera-la-condanna-a-risarcire-colosimo-darebbe-un-alibi_bf12ef3f-810c-457e-bf5f-7d3260074c52.html",
-    "ora": "23/12 08:45",
-    "ts": 1798015512.0
+    "titolo": "Accoltellò due passanti a Milano, arrestato in Romania",
+    "descrizione": "Eseguito il mandato europeo per l'aggressione vicino a viale Argonne",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/accoltello-due-passanti-a-milano-arrestato-in-romania_c8661c03-c5b0-42d7-b315-0990efe57d31.html",
+    "ora": "23/12 16:32",
+    "ts": 1798043545.0
    },
    {
-    "titolo": "Ex vertici della sanità trentina indagati per falsa testimonianza sull'ex primario",
-    "descrizione": "Saverio Tateo dirigeva il reparto di ginecologia dove aveva lavorato Sara Pedri",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ex-vertici-della-sanita-trentina-indagati-per-falsa-testimonianza-sullex-primario_b0cd20e1-bf6d-44cb-bc14-bc9297962af8.html",
-    "ora": "23/12 08:43",
-    "ts": 1798015433.0
-   },
-   {
-    "titolo": "Femminicidio a Cagliari, ergastolo definitivo per il marito reo confesso",
-    "descrizione": "Arrivata decisione dei giudici della Cassazione per Igor Sollai",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/femminicidio-a-cagliari-ergastolo-definitivo-per-il-marito-reo-confesso_c003deb7-33e9-41c1-b16d-5f3287b5447f.html",
-    "ora": "23/12 08:40",
-    "ts": 1798015251.0
+    "titolo": "Ragazze morte in auto, salme alle famiglie e domani i funerali",
+    "descrizione": "Messaggio del vescovo di dolore e vicinanza letto durante la fiaccolata",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ragazze-morte-in-auto-salme-alle-famiglie-e-domani-i-funerali_a6ebb3a2-9202-4583-9e9f-b17b94a01b4d.html",
+    "ora": "23/12 15:49",
+    "ts": 1798040970.0
    }
   ],
   "abruzzo": [
    {
+    "titolo": "Famiglia nel bosco, Cantelmi 'sconcerto per rimodulazione weekend a casa'",
+    "descrizione": "Lo psichiatra 'ignorata relazione della Neuropsichiatria su necessità ricongiungimento'",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/23/famiglia-nel-bosco-cantelmi-sconcerto-per-rimodulazione-weekend-a-casa_e144fee7-8238-4588-a8d3-d35db3d7cb39.html",
+    "ora": "23/12 18:47",
+    "ts": 1798051651.0
+   },
+   {
+    "titolo": "Toppetti (FnV) 'nessuna donna deve morire per la libertà di scegliere'",
+    "descrizione": "Coordinatrice provinciale Pescara 'servono legalità, tutela delle donne e remigrazione'",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/23/toppetti-fnv-nessuna-donna-deve-morire-per-la-liberta-di-scegliere_30633c47-3069-4265-8e1f-586a9354951b.html",
+    "ora": "23/12 15:23",
+    "ts": 1798039433.0
+   },
+   {
+    "titolo": "Carcere di Teramo, intercettato drone con 800 grammi di droga",
+    "descrizione": "La Polizia Penitenziaria recupera un involucro sganciato vicino alle finestre di una cella",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/23/carcere-di-teramo-intercettato-drone-con-800-grammi-di-droga_9e26f566-85eb-4ce3-a490-acd8e655ca46.html",
+    "ora": "23/12 12:32",
+    "ts": 1798029131.0
+   },
+   {
     "titolo": "Borse di studio, Ugs 'Salgono a 3.623 gli idonei senza assegno in Abruzzo'",
     "descrizione": "Alle graduatorie di Chieti-Pescara e Teramo si aggiungono 811 studenti dell'Aquila",
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/23/borse-di-studio-ugs-salgono-a-3.623-gli-idonei-senza-assegno-in-abruzzo_f8bcbd19-0941-48fd-8076-229b89c0316e.html",
-    "ora": "23/12 10:27",
-    "ts": 1798021676.0
+    "ora": "23/12 11:21",
+    "ts": 1798024875.0
    },
    {
     "titolo": "Giunta Abruzzo, ok a Ersi per prelievo emergenziale acqua per il Teramano",
@@ -194,27 +215,6 @@
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/21/teramo-commissioni-pari-opportunita-studentesche-al-milli-e-al-di-poppa-rozzi_5ad53b5a-8451-4301-bdb8-6e4f6a2b2bd1.html",
     "ora": "21/12 19:04",
     "ts": 1797879883.0
-   },
-   {
-    "titolo": "Inaugurata la nuova scuola di infanzia di Villa Torre a Castellalto",
-    "descrizione": "Chiusa dal 2020 per i danni del sisma, è stata demolita e ricostruita",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/inaugurata-la-nuova-scuola-di-infanzia-di-villa-torre-a-castellalto_8a777df6-8da8-4d18-b3fd-a6bb4366222a.html",
-    "ora": "19/12 21:08",
-    "ts": 1797714515.0
-   },
-   {
-    "titolo": "Bomba carta contro la polizia a Roseto, denuncia e Daspo per tifoso",
-    "descrizione": "L'episodio prima della gara contro Livorno. Agente ferito con 10 giorni di prognosi",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/bomba-carta-contro-la-polizia-a-roseto-denuncia-e-daspo-per-tifoso_ab982647-6273-4b03-a210-c0759e61e2b7.html",
-    "ora": "19/12 18:39",
-    "ts": 1797705597.0
-   },
-   {
-    "titolo": "Nel carcere di Teramo un fumetto dei detenuti diventa progetto editoriale",
-    "descrizione": "Presentata alla Biblioteca la seconda edizione di 'IVANG il fumetto di evasione 2.0'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/19/nel-carcere-di-teramo-un-fumetto-dei-detenuti-diventa-progetto-editoriale_6f0081d1-0b7a-4d51-94f7-d8bd469ad6fa.html",
-    "ora": "19/12 12:32",
-    "ts": 1797683574.0
    }
   ]
  }
