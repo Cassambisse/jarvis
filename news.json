@@ -1,151 +1,158 @@
 {
- "aggiornato": "2026-12-24T11:14:43.760632+00:00",
+ "aggiornato": "2026-12-24T19:26:40.035081+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Naufragio Lampedusa, impedito ai giornalisti di documentare l'omaggio alle vittime",
-    "descrizione": "La stampa tenuta a distanza dalle forze dell'ordine",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/naufragio-lampedusa-impedito-ai-giornalisti-di-documentare-lomaggio-alle-vittime_d3ee3f0e-f3e3-415e-8fe2-e6b580b8001a.html",
-    "ora": "24/12 10:34",
-    "ts": 1798108440.0
+    "titolo": "Esposto del Codacons all'Antitrust sul caso Gucci Marmont",
+    "descrizione": "L'associazione cita la ceo Bellettini: 'Abbiamo fregato il consumatore'",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html",
+    "ora": "24/12 18:19",
+    "ts": 1798136356.0
    },
    {
-    "titolo": "Ecco i video più visti nel 2026 di ANSA.it",
-    "descrizione": "Dal maxi blitz anticamorra alla repressione in Iran, dalle testimonianze su Crans-Montana all'incidente ferroviario in Spagna",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/ecco-i-video-piu-visti-nel-2026-di-ansa.it_2217d110-0d8a-4bdf-aa8e-8aafe6712b9d.html",
-    "ora": "24/12 10:30",
-    "ts": 1798108242.0
+    "titolo": "Garlasco, il Riesame respinge i ricorsi degli ex legali di Andrea Sempio",
+    "descrizione": "Confermati i sequestri e le perquisizioni informatiche su computer e telefonini",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/garlasco-il-riesame-respinge-i-ricorsi-degli-ex-legali-di-andrea-sempio_4cca3d0f-19c8-4a55-bf35-af99bc71a8df.html",
+    "ora": "24/12 18:16",
+    "ts": 1798136177.0
    },
    {
-    "titolo": "Zelensky chiede una tregua ininterrotta per due settimane. Mosca: 'Non è stata discussa'",
-    "descrizione": "Ue: 'Sia estesa fino all'8 gennaio'. Negoziatore ucraino: 'Attivato un meccanismo di monitoraggio per il rispetto del cessate il fuoco natalizio con la partecipazione di rappresentanti russi e ucraini'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-    "ora": "24/12 10:25",
-    "ts": 1798107908.0
+    "titolo": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
+    "descrizione": "La premier in visita al contingente: 'Da più di 30 anni l'Italia protagonista della pace in Bosnia-Erzegovina'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
+    "ora": "24/12 18:10",
+    "ts": 1798135819.0
    },
    {
-    "titolo": "Aggredisce più volte la compagna e la ferisce con un coltello, arrestato nel Veneziano",
-    "descrizione": "La Polizia interviene a Chioggia, eseguito l'arresto in flagranza differita",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/aggredisce-piu-volte-la-compagna-e-la-ferisce-con-un-coltello-arrestato-nel-veneziano_dafa1563-ab5f-455b-abda-a65ef116e5f6.html",
-    "ora": "24/12 10:18",
-    "ts": 1798107521.0
+    "titolo": "Pizzaballa: 'Nessun'arma può estinguere il desiderio di vita a Gaza'",
+    "descrizione": "Da Betlemme: 'Dobbiamo essere la loro voce ma oggi celebriamo la speranza del Natale'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/pizzaballa-nessunarma-puo-estinguere-il-desiderio-di-vita-a-gaza_7b6f490d-7a99-418a-a489-603b5e4edd22.html",
+    "ora": "24/12 18:09",
+    "ts": 1798135746.0
    },
    {
-    "titolo": "Tennis, Sinner: 'Buon Natale a tutti, ci vediamo in campo nel 2027'",
-    "descrizione": "L'altoatesino trascorrerà le feste a Sesto Pusteria con la famiglia",
-    "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/24/tennis-sinner-buon-natale-a-tutti-ci-vediamo-in-campo-nel-2027_ed9a391c-fc7a-4062-b4cc-a75ba695d1b8.html",
-    "ora": "24/12 09:44",
-    "ts": 1798105484.0
+    "titolo": "Putin: 'Nessuno ci ha chiesto di prolungare la tregua'. E mette in dubbio la 'legittimità' di Zelensky per firmare la pace",
+    "descrizione": "Zelensky e l'Ue chiedono di estenderla di due settimane. Kiev: 'Già 100 violazioni'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+    "ora": "24/12 17:52",
+    "ts": 1798134762.0
    },
    {
-    "titolo": "Natale con la Superluna più spettacolare dal 2018",
-    "descrizione": "Alle ore 02:28 del 24 dicembre la Luna piena alla distanza minima",
-    "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
-    "ora": "24/12 09:02",
-    "ts": 1798102931.0
+    "titolo": "Mosca: 'Il no al coro russo nella basilica di Sant'Ignazio a Roma va oltre la cancel culture'",
+    "descrizione": "Zakharova: 'Deplorevole che nella vicenda siano coinvolti soggetti legati al Vaticano'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/mosca-il-no-al-coro-russo-nella-basilica-di-santignazio-a-roma-va-oltre-la-cancel-culture_0b580a07-15c0-4f45-87b7-decfce7b1967.html",
+    "ora": "24/12 17:52",
+    "ts": 1798134740.0
    },
    {
-    "titolo": "Francia, uomo getta dalla finestra le gemelline di 3 mesi della sua ex compagna",
-    "descrizione": "Le piccole sono in pericolo di vita",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/francia-uomo-getta-dalla-finestra-le-gemelline-di-3-mesi-della-sua-ex-compagna_f9cd0adb-45f9-4e82-8ab3-625b9feaa56b.html",
-    "ora": "24/12 08:59",
-    "ts": 1798102774.0
+    "titolo": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
+    "descrizione": "L'ad di OpenAI chiede l'intervento del governo per vigilare sui modelli più avanzati",
+    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
+    "ora": "24/12 17:04",
+    "ts": 1798131883.0
    },
    {
-    "titolo": "Chiuso il 'divorzio del secolo' in Corea Sud, magnate pagherà 700 milioni all'ex moglie",
-    "descrizione": "Corte respinge il ricorso del presidente di Sk Group, conclusa vicenda durata 9 anni",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/chiuso-il-divorzio-del-secolo-in-corea-sud-magnate-paghera-700-milioni_7e9d945b-58ba-463f-933e-4f7431734b19.html",
-    "ora": "24/12 08:39",
-    "ts": 1798101598.0
+    "titolo": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
+    "descrizione": "La ragazza ripeteva: 'Voglio stare lontana da lui'. La moglie colpita con diverse coltellate a torace e addome. Settimana prossima sarà fissata l'autopsia",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
+    "ora": "24/12 16:09",
+    "ts": 1798128569.0
    },
    {
-    "titolo": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
-    "descrizione": "'Colpite centrale elettrica, torre distillazione e raffineria di Riad'",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_688ef0fe-b571-42a7-a483-7aff5f2d9c77.html",
-    "ora": "24/12 07:58",
-    "ts": 1798099137.0
+    "titolo": "Roberto Vecchioni torna a teatro, dal 18 marzo in tour",
+    "descrizione": "Il via da Modena, al centro il sogno come atto di resistenza, desiderio e condivisione",
+    "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/24/roberto-vecchioni-torna-a-teatro-dal-18-marzo-in-tour_68f3cc57-b9e0-4dc2-a3bb-3b1411a3d5a0.html",
+    "ora": "24/12 14:19",
+    "ts": 1798121948.0
    },
    {
-    "titolo": "Mentana conduce il suo ultimo TgLa7: \"Fiero della nostra libertà\"",
-    "descrizione": "Il direttore saluta dopo 16 anni: \"Questo tg non ha avuto nessun servizio commissionato\"",
-    "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html",
-    "ora": "24/12 07:54",
-    "ts": 1798098895.0
+    "titolo": "Corte ordina a Meta di interrompere la vendita degli occhiali smart nei Paesi Bassi",
+    "descrizione": "La sentenza: 'Minaccia inaccettabile per la privacy'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/corte-ordina-a-meta-di-interrompere-la-vendita-degli-occhiali-smart-nei-paesi_0f902f4f-9dfe-4aec-ac49-8967c8772f86.html",
+    "ora": "24/12 14:15",
+    "ts": 1798121723.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Naufragio Lampedusa, impedito ai giornalisti di documentare l'omaggio alle vittime",
-    "descrizione": "La stampa tenuta a distanza dalle forze dell'ordine",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/naufragio-lampedusa-impedito-ai-giornalisti-di-documentare-lomaggio-alle-vittime_d3ee3f0e-f3e3-415e-8fe2-e6b580b8001a.html",
-    "ora": "24/12 11:10",
-    "ts": 1798110632.0
+    "titolo": "Vigili del fuoco intervengono per un incendio e salvano due gattini",
+    "descrizione": "L'operazione in Polesine, a uno degli animali è stato somministrato ossigeno",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/vigili-del-fuoco-intervengono-per-un-incendio-e-salvano-due-gattini_afcf8fc3-2789-4265-8619-b7b0f0cb4872.html",
+    "ora": "24/12 19:19",
+    "ts": 1798139943.0
    },
    {
-    "titolo": "Procuratore di Agrigento: 'Da rivedere l'atteggiamento del Paese sui migranti'",
-    "descrizione": "Di Leo: \"Immagini che non lasciano segno su chi si tiene a distanza dai cadaveri'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/procuratore-di-agrigento-da-rivedere-latteggiamento-del-paese-sui-migranti_67af70fc-a276-4798-9d50-3115052abfef.html",
-    "ora": "24/12 11:10",
-    "ts": 1798110607.0
+    "titolo": "Duemila babbi Natale in bicicletta a Padova per raccolta fondi solidale",
+    "descrizione": "Iniziativa benefica per Ail e Fondazione Celeghin",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duemila-babbi-natale-in-bicicletta-a-padova-per-raccolta-fondi-solidale_bd8ffbcd-7bef-489c-b30c-6b4f415ef680.html",
+    "ora": "24/12 18:55",
+    "ts": 1798138503.0
    },
    {
-    "titolo": "Ecco i video più visti nel 2026 di ANSA.it",
-    "descrizione": "Dal maxi blitz anticamorra alla repressione in Iran, dalle testimonianze su Crans-Montana all'incidente ferroviario in Spagna",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/ecco-i-video-piu-visti-nel-2026-di-ansa.it_2217d110-0d8a-4bdf-aa8e-8aafe6712b9d.html",
-    "ora": "24/12 10:30",
-    "ts": 1798108242.0
+    "titolo": "Garlasco, il Riesame respinge i ricorsi degli ex legali di Andrea Sempio",
+    "descrizione": "Confermati i sequestri e le perquisizioni informatiche su computer e telefonini",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/garlasco-il-riesame-respinge-i-ricorsi-degli-ex-legali-di-andrea-sempio_4cca3d0f-19c8-4a55-bf35-af99bc71a8df.html",
+    "ora": "24/12 18:16",
+    "ts": 1798136177.0
    },
    {
-    "titolo": "Aggredisce più volte la compagna e la ferisce con un coltello, arrestato nel Veneziano",
-    "descrizione": "La Polizia interviene a Chioggia, eseguito l'arresto in flagranza differita",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/aggredisce-piu-volte-la-compagna-e-la-ferisce-con-un-coltello-arrestato-nel-veneziano_dafa1563-ab5f-455b-abda-a65ef116e5f6.html",
-    "ora": "24/12 10:18",
-    "ts": 1798107521.0
+    "titolo": "A Courmayeur tre giorni di sci e arrampicata per persone con disabilità",
+    "descrizione": "\"La montagna non più come barriera, ma come opportunità\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/a-courmayeur-tre-giorni-di-sci-e-arrampicata-per-persone-con-disabilita_dadf8eb8-e272-403b-be76-3e45d9c1bba7.html",
+    "ora": "24/12 17:58",
+    "ts": 1798135106.0
    },
    {
-    "titolo": "Incendio in residenza per anziani, il ferito è ancora grave",
-    "descrizione": "Ieri tre vittime nel Comasco, ferita in ospedale anche la badante",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/incendio-in-residenza-per-anziani-il-ferito-e-ancora-grave_2f585085-22ac-4488-b43e-20cb1fdbee49.html",
-    "ora": "24/12 10:05",
-    "ts": 1798106750.0
+    "titolo": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
+    "descrizione": "La ragazza ripeteva: 'Voglio stare lontana da lui'. La moglie colpita con diverse coltellate a torace e addome. Settimana prossima sarà fissata l'autopsia",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
+    "ora": "24/12 16:09",
+    "ts": 1798128569.0
    },
    {
-    "titolo": "Neonata in fin di vita: 'Non rinnovato il contratto di lavoro al padre'",
-    "descrizione": "La denuncia di Borrelli (Avs): \"Zero umanità, inconcepibile essere trattati così\"",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/neonata-in-fin-di-vita-non-rinnovato-il-contratto-di-lavoro-al-padre_3e577c5f-4b83-46ba-a196-86553d84e16c.html",
-    "ora": "24/12 09:39",
-    "ts": 1798105192.0
+    "titolo": "Duplice femminicidio, madre ha rivelato dove viveva figlia",
+    "descrizione": "Lo ha raccontato El Haouzi agli inquirenti",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-madre-ha-rivelato-dove-viveva-figlia_5a290f18-78ec-426b-845c-cc8437ffc6d4.html",
+    "ora": "24/12 15:09",
+    "ts": 1798124991.0
    },
    {
-    "titolo": "Incidente nella notte a Pesaro, morte due persone",
-    "descrizione": "Coinvolta un'auto con cinque persone a bordo",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/incidente-nella-notte-a-pesaro-morte-due-persone_58365c29-e5f3-456b-9351-ae6207b6cfb2.html",
-    "ora": "24/12 09:30",
-    "ts": 1798104648.0
+    "titolo": "Attentato a Ranucci, interrogatorio in carcere per Lavitola",
+    "descrizione": "Sentito dagli inquirenti a Rebibbia. Verso immediato per la banda",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/attentato-a-ranucci-interrogatorio-in-carcere-per-lavitola_a5d8a202-70e4-4486-b4c1-4e5ce79b4e90.html",
+    "ora": "24/12 15:00",
+    "ts": 1798124411.0
    },
    {
-    "titolo": "Doppia truffa da 400mila euro a Milano, raggirata designer del lusso",
-    "descrizione": "Prima finti idraulici, poi finti carabinieri. Spariti gioielli e lingotti",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/doppia-truffa-da-400mila-euro-a-milano-raggirata-designer-del-lusso_8c2e2def-92df-49eb-98a8-dd34376d29c9.html",
-    "ora": "24/12 09:17",
-    "ts": 1798103831.0
+    "titolo": "Umilia, isola per anni e sfregia la moglie, arrestato",
+    "descrizione": "Ordinanza di custodia cautelare in carcere emessa dal gip per un 53enne",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/umilia-isola-per-anni-e-sfregia-la-moglie-arrestato-_f051bf8c-1436-4575-a9cc-2546e23ddaa8.html",
+    "ora": "24/12 14:59",
+    "ts": 1798124349.0
    },
    {
-    "titolo": "Sequestrate due tonnellate di fuochi d'artificio nel Reggino",
-    "descrizione": "Controlli della Guardia di finanza a Oppido Mamertina e Delianuova, due denunciati",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/sequestrate-due-tonnellate-di-fuochi-dartificio-nel-reggino_16835c2e-509d-471f-a47f-057c530f8425.html",
-    "ora": "24/12 06:56",
-    "ts": 1798095410.0
+    "titolo": "Umilia, isola per anni e sfregia la moglie, arrestato nel Modenese",
+    "descrizione": "Ordinanza di custodia cautelare in carcere emessa dal gip per un 53enne",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/umilia-isola-per-anni-e-sfregia-la-moglie-arrestato-nel-modenese_2f5ddc78-43f8-4969-8e34-d0233af0511e.html",
+    "ora": "24/12 14:52",
+    "ts": 1798123969.0
    },
    {
-    "titolo": "Morto in carcere il boss della 'ndrangheta Pino Piromalli",
-    "descrizione": "Aveva 81 anni e da tempo era ammalato",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/morto-in-carcere-il-boss-della-ndrangheta-pino-piromalli_1fa45583-e726-4b6e-a82d-d5b6638a7df9.html",
-    "ora": "23/12 21:40",
-    "ts": 1798062031.0
+    "titolo": "Oltre mille persone in una discoteca che può contenerne 245, licenza sospesa",
+    "descrizione": "Decisione del questore nel Comasco, locale chiuso per 15 giorni",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/oltre-mille-persone-in-una-discoteca-che-puo-contenerne-245-licenza_e42a59d7-414e-4b69-99ba-856d7cb58a0b.html",
+    "ora": "24/12 14:37",
+    "ts": 1798123028.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Nuovo ospedale Teramo, ok all'unanimità del Niv al progetto",
+    "descrizione": "Soddisfazione del dg Di Giosia, 'già disponibili 124 milioni'",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/24/nuovo-ospedale-teramo-ok-allunanimita-del-niv-al-progetto_83e274cc-09d4-4519-aa8d-5ce704bf6fd5.html",
+    "ora": "24/12 17:10",
+    "ts": 1798132229.0
+   },
    {
     "titolo": "Toppetti (FnV) 'nessuna donna deve morire per la libertà di scegliere'",
     "descrizione": "Coordinatrice provinciale Pescara 'servono legalità, tutela delle donne e remigrazione'",
@@ -208,13 +215,6 @@
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/22/marsilio-126-milioni-di-euro-per-i-servizi-infanzia-e-anziani-a-teramo_f928c261-9688-4269-b52c-169c699d3512.html",
     "ora": "22/12 14:52",
     "ts": 1797951150.0
-   },
-   {
-    "titolo": "Fuochi d'artificio provocano incendio in una palazzina, ferito un 54enne",
-    "descrizione": "Nel Teramano. Sul posto vigili del fuoco, polizia e carabinieri con gli artificieri",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/21/fuochi-dartificio-provocano-incendio-in-una-palazzina-ferito-un-54enne_126b2651-b003-4f3c-a777-5528c6fff5cb.html",
-    "ora": "21/12 22:33",
-    "ts": 1797892399.0
    }
   ]
  }
