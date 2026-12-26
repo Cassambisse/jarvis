@@ -1,148 +1,148 @@
 {
- "aggiornato": "2026-12-26T10:51:58.205451+00:00",
+ "aggiornato": "2026-12-26T17:56:44.643421+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Mosca, l'operazione speciale militare continua dopo la tregua. Bombardata Kiev",
-    "descrizione": "Metà della capitale ucraina è senz'acqua a seguito degli attacchi. Nella regione di Zaporizhzhia una donna uccisa",
+    "titolo": "Nevicate record e caldo, sulle Alpi è allarme valanghe",
+    "descrizione": "Il rischio non ferma i turisti in Alto Adige. Spazzaneve investe un uomo a Campo Felice",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/nevicate-record-e-caldo-sulle-alpi-e-allarme-valanghe-_df7278f0-b9f8-452d-8762-4d6b9af6f4e0.html",
+    "ora": "26/12 17:41",
+    "ts": 1798306895.0
+   },
+   {
+    "titolo": "Pranzi di Natale una trappola per i colossi Nfl, multa per ogni chilo di troppo",
+    "descrizione": "Regole precise nella lega di football per rispettare il peso forma anche durante le feste",
+    "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/26/pranzi-di-natale-una-trappola-per-i-colossi-nfl-multa-per-ogni_80055097-454b-4e75-83e5-1ca6ad58e9bc.html",
+    "ora": "26/12 17:19",
+    "ts": 1798305561.0
+   },
+   {
+    "titolo": "Studente 19enne accoltellato dal branco alla stazione Termini",
+    "descrizione": "Il giovane con la fidanzata alla fermata del bus, rapinato dell'orologio e del cellulare",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-una-banda-di-ragazzi-a-termini_766687a2-cc42-4194-9115-2901e1d70590.html",
+    "ora": "26/12 17:15",
+    "ts": 1798305352.0
+   },
+   {
+    "titolo": "Trump firmerà la stretta sui chip, l'ira cinese: 'Sarà il caos'",
+    "descrizione": "Il presidente Usa rinuncia al veto, per Pechino 'la misura danneggerà le relazioni'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/trump-firmera-la-stretta-sui-chip-lira-cinese-sara-il-caos_745a9b41-af22-4f53-b07c-4bbb52048b97.html",
+    "ora": "26/12 17:08",
+    "ts": 1798304886.0
+   },
+   {
+    "titolo": "Italiani sempre più proprietari di casa, ai massimi dal 2004",
+    "descrizione": "Il 77% possiede quella in cui vive. Da gennaio obbligo telelettura riscaldamento",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html",
+    "ora": "26/12 17:02",
+    "ts": 1798304538.0
+   },
+   {
+    "titolo": "Ucraina: finita la tregua, Kiev di nuovo sotto attacco e senz'acqua",
+    "descrizione": "Zelensky: 'Mosca sta preparando un nuovo massiccio attacco contro l'Ucraina'. Russia: 'L'operazione speciale va avanti'. E per il 2027 chiama alle armi 286mila russi tra i 18 e i 30 anni",
     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html",
-    "ora": "26/12 10:36",
-    "ts": 1798281418.0
+    "ora": "26/12 16:54",
+    "ts": 1798304097.0
    },
    {
-    "titolo": "Díaz-Canel: \"Se qualcuno fa un passo falso con Cuba troverà l'inferno\"",
-    "descrizione": "La popolazione è invitata a \"restare in allerta\" anche durante le festività",
+    "titolo": "Duplice femminicidio, il medico legale: 'Fatiha è stata colpita con accanimento'",
+    "descrizione": "Il gip conferma il carcere per il 49enne: 'Sussiste la premeditazione'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-i-medici-fatiha-e-stata-colpita-con-accanimento_ba3dcd0e-6363-415c-8cb8-34ac821cea99.html",
+    "ora": "26/12 16:43",
+    "ts": 1798303402.0
+   },
+   {
+    "titolo": "Israele: ultimatum ad Hamas: 'Tempo fino al 15 aprile per disarmarsi'",
+    "descrizione": "Media: 'Kushner incontra il leader a Istanbul, il gruppo vuole diventare un partito'. Quattro morti in un raid su Gaza",
+    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+    "ora": "26/12 16:35",
+    "ts": 1798302920.0
+   },
+   {
+    "titolo": "Trump valuta l'offensiva, nave da guerra Usa al largo di Cuba",
+    "descrizione": "A bordo soldati ed elicotteri, si teme per il 3 gennaio. La Cina minaccia una risposta. L'Avana: 'Troveranno l'inferno'",
     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
-    "ora": "26/12 10:33",
-    "ts": 1798281203.0
+    "ora": "26/12 16:28",
+    "ts": 1798302504.0
    },
    {
-    "titolo": "Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano",
-    "descrizione": "Incendio divampato nella loro abitazione. Tragedia nella notte a Maracalagonis",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_8839a765-3e80-47c6-a22e-9856f0753d61.html",
-    "ora": "26/12 10:05",
-    "ts": 1798279511.0
-   },
-   {
-    "titolo": "Duplice femminicidio, convalidato l'arresto del 49enne",
-    "descrizione": "L'uomo non ha risposto alle domande del gip",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-convalidato-larresto-del-49enne_ba3dcd0e-6363-415c-8cb8-34ac821cea99.html",
-    "ora": "26/12 10:01",
-    "ts": 1798279318.0
-   },
-   {
-    "titolo": "Donazione multiorgano a Frosinone. Trapianti a Bergamo, Palermo e Roma",
-    "descrizione": "Arrivato allo Spaziani con un trauma da caduta. La moglie ha autorizzato il prelievo",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/donazione-multiorgano-a-frosinone.-trapianti-a-bergamo-palermo-e-roma_99c1b2eb-7c02-4246-ba1f-132928d9189c.html",
-    "ora": "26/12 09:57",
-    "ts": 1798279027.0
-   },
-   {
-    "titolo": "In Brasile almeno 14 morti nell'incendio di una casa di riposo",
-    "descrizione": "Il rogo è divampato la notte di Natale; altre sette persone sono state tratte in salvo e trasportate in ospedale",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/in-brasile-almeno-14-morti-nellincendio-di-una-casa-di-riposo_4d040369-292c-4902-bd2b-3cc6cb47bf10.html",
-    "ora": "26/12 09:29",
-    "ts": 1798277362.0
-   },
-   {
-    "titolo": "'Pellegrinaggio' di turisti a Casere nonostante il rischio valanghe",
-    "descrizione": "Polemiche sui social, 'altri poi devono rischiare la vita per loro'",
-    "link": "https://www.ansa.it/trentino/notizie/2026/12/26/pellegrinaggio-di-turisti-a-casere-nonostante-il-rischio-valanghe_69a941a0-9f00-4489-a86b-586f4bd10840.html",
-    "ora": "26/12 09:24",
-    "ts": 1798277082.0
-   },
-   {
-    "titolo": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
-    "descrizione": "Tutti tratti salvo. Alcuni trasportati in ospedale per accertamenti",
-    "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/si-rompe-il-ghiaccio-turisti-italiani-finiscono-nel-lago-di-st.-moritz_b3f2d89b-730f-473c-9cb2-28d016c45e3d.html",
-    "ora": "26/12 09:06",
-    "ts": 1798275986.0
-   },
-   {
-    "titolo": "In Ecuador almeno 17 morti nelle frane causate dal maltempo",
-    "descrizione": "Nella regione di Esmeraldas sulla costa",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/ecuador-almeno-17-morti-nelle-frane-causate-dal-maltempo_1c716e40-7194-44e7-9231-cb58e203f70d.html",
-    "ora": "26/12 08:48",
-    "ts": 1798274894.0
-   },
-   {
-    "titolo": "Il Papa: 'Bambini in Ucraina e Gaza ancora avvolti da buio e freddo'",
-    "descrizione": "Leone pronuncia l'Urbi et Orbi: 'Troppi conflitti e violazioni del diritto umanitario nel mondo'.",
-    "link": "https://www.ansa.it/vaticano/notizie/2026/12/25/il-papa-guerre-ingiustizie-e-tecnologie-disprezzano-il-volto-umano-_58e2e95f-65c4-4d2a-962b-619938cca9a3.html",
-    "ora": "26/12 08:43",
-    "ts": 1798274603.0
+    "titolo": "Il Papa: 'Ipocrita chi chiede la pace ma vuole la guerra'",
+    "descrizione": "'L''umanità si svegli, dall'Ucraina a Gaza, ingiustizie e tecnologie violano la dignità'",
+    "link": "https://www.ansa.it/vaticano/notizie/2026/12/26/il-papa-troppe-volte-si-chiede-la-pace-ma-si-vuole-la-guerra_d0815523-aad8-4f8b-88c7-8f36b6a725a9.html",
+    "ora": "26/12 16:11",
+    "ts": 1798301507.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano",
-    "descrizione": "Incendio divampato nella loro abitazione. Tragedia nella notte a Maracalagonis",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_8839a765-3e80-47c6-a22e-9856f0753d61.html",
-    "ora": "26/12 10:05",
-    "ts": 1798279511.0
+    "titolo": "Duplice femminicidio, il medico legale: 'Fatiha è stata colpita con accanimento'",
+    "descrizione": "Il gip conferma il carcere per il 49enne: 'Sussiste la premeditazione'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-i-medici-fatiha-e-stata-colpita-con-accanimento_ba3dcd0e-6363-415c-8cb8-34ac821cea99.html",
+    "ora": "26/12 17:48",
+    "ts": 1798307293.0
    },
    {
-    "titolo": "Duplice femminicidio, convalidato l'arresto del 49enne",
-    "descrizione": "L'uomo non ha risposto alle domande del gip",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-convalidato-larresto-del-49enne_ba3dcd0e-6363-415c-8cb8-34ac821cea99.html",
-    "ora": "26/12 10:01",
-    "ts": 1798279318.0
+    "titolo": "'Le ho uccise con lo stesso coltello', la confessione del femminicida",
+    "descrizione": "Agli investigatori: 'Mia moglie vicino al fiume, poi sono andato in Abruzzo'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/le-ho-uccise-con-lo-stesso-coltello-la-confessione-del-femminicida_51f8fca0-6236-4e57-8a74-4de2e3179c59.html",
+    "ora": "26/12 17:46",
+    "ts": 1798307189.0
    },
    {
-    "titolo": "Donazione multiorgano a Frosinone. Trapianti a Bergamo, Palermo e Roma",
-    "descrizione": "Arrivato allo Spaziani con un trauma da caduta. La moglie ha autorizzato il prelievo",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/donazione-multiorgano-a-frosinone.-trapianti-a-bergamo-palermo-e-roma_99c1b2eb-7c02-4246-ba1f-132928d9189c.html",
-    "ora": "26/12 09:57",
-    "ts": 1798279027.0
+    "titolo": "Nevicate record e caldo, sulle Alpi è allarme valanghe",
+    "descrizione": "Il rischio non ferma i turisti in Alto Adige. Spazzaneve investe un uomo a Campo Felice",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/nevicate-record-e-caldo-sulle-alpi-e-allarme-valanghe-_df7278f0-b9f8-452d-8762-4d6b9af6f4e0.html",
+    "ora": "26/12 17:41",
+    "ts": 1798306895.0
    },
    {
-    "titolo": "Ferito con un coltello conficcato nella fronte a Milano, è grave",
-    "descrizione": "Indaga la Polizia di Stato, l'uomo non è in pericolo di vita",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/ferito-con-un-coltello-conficcato-nella-fronte-a-milano-e-grave_5953cd5c-1474-4542-a19b-6a95214a97b7.html",
-    "ora": "26/12 09:27",
-    "ts": 1798277222.0
+    "titolo": "Rissa in corso Como a Milano, un ragazzo di 22 anni è grave in ospedale",
+    "descrizione": "Non è in pericolo di vita, sette giovani denunciati",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/rissa-in-corso-como-a-milano-un-ragazzo-di-22-anni-e-grave-in-ospedale_0a2f306b-0adb-4f23-a2f0-b000ca76a7e9.html",
+    "ora": "26/12 17:33",
+    "ts": 1798306431.0
+   },
+   {
+    "titolo": "Precipita durante il volo in parapendio nel Varesotto, morta 24enne",
+    "descrizione": "Operazioni di soccorso rese difficili dalla zona impervia",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/precipita-durante-il-volo-in-parapendio-nel-varesotto-morta-24enne_a66e3b88-dc34-4071-9774-8ba3b4c63cc2.html",
+    "ora": "26/12 17:28",
+    "ts": 1798306099.0
    },
    {
     "titolo": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
     "descrizione": "Tutti tratti salvo. Alcuni trasportati in ospedale per accertamenti",
     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/si-rompe-il-ghiaccio-turisti-italiani-finiscono-nel-lago-di-st.-moritz_b3f2d89b-730f-473c-9cb2-28d016c45e3d.html",
-    "ora": "26/12 09:06",
-    "ts": 1798275986.0
+    "ora": "26/12 17:17",
+    "ts": 1798305478.0
    },
    {
-    "titolo": "Tre morti nel Cagliaritano, sindaca 'perdita immensa, dolore straziante'",
-    "descrizione": "L'incendio in casa probabilmente causato da un corto circuito",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/tre-morti-nel-cagliaritano-sindaca-perdita-immensa-dolore-straziante_95300087-8454-4fd8-b47a-25cfa372189c.html",
-    "ora": "26/12 08:41",
-    "ts": 1798274472.0
+    "titolo": "Studente 19enne accoltellato dal branco alla stazione Termini",
+    "descrizione": "Il giovane con la fidanzata alla fermata del bus, rapinato dell'orologio e del cellulare",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-una-banda-di-ragazzi-a-termini_766687a2-cc42-4194-9115-2901e1d70590.html",
+    "ora": "26/12 17:15",
+    "ts": 1798305352.0
    },
    {
-    "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
-    "descrizione": "'Sottrazione di alcuni dati relativi a transazioni di pagamento'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html",
-    "ora": "26/12 07:48",
-    "ts": 1798271280.0
+    "titolo": "La piccola Concetta morta a Natale, la famiglia accusa i medici",
+    "descrizione": "Bimba in coma subito dopo la nascita. Il legale: 'Gli inquirenti valutino le responsabilità'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/la-piccola-concetta-morta-a-natale-la-famiglia-accusa-i-medici_762bad19-078e-4400-8b30-570179eb64d6.html",
+    "ora": "26/12 17:09",
+    "ts": 1798304983.0
    },
    {
-    "titolo": "++ Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano ++",
-    "descrizione": "Incendio divampato nella loro abitazione. Tragedia nella notte a Maracalagonis",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_25e9b2ba-a548-4e04-831e-3592f6674bfd.html",
-    "ora": "26/12 07:31",
-    "ts": 1798270271.0
+    "titolo": "Cybersicurezza: 'Nel 2027 inizieremo a perdere fiducia nel digitale'",
+    "descrizione": "L'esperto: 'Con l'IA ci viene chiesto di accordare alle tecnologie affidamento senza precedenti'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_91429724-5bbb-4d7c-99d1-37580ce38c5a.html",
+    "ora": "26/12 16:57",
+    "ts": 1798304246.0
    },
    {
-    "titolo": "Incidente stradale nell'Astigiano, gravissimo un bimbo di 4 anni",
-    "descrizione": "Era sull'auto guidata dal padre, ferito in modo più lieve. Non coinvolte altre vetture",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/incidente-stradale-nellastigiano-gravissimo-un-bimbo-di-4-anni_bd5a767c-f417-4b10-a975-3d2833df2e42.html",
-    "ora": "25/12 22:08",
-    "ts": 1798236529.0
-   },
-   {
-    "titolo": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
-    "descrizione": "'Già informati tutti i clienti interessati dalla vicenda'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_d3cafb77-85cc-4c9d-8218-a037a0c11bfd.html",
-    "ora": "25/12 17:20",
-    "ts": 1798219247.0
+    "titolo": "Una mandibola al titanio su misura, 18enne può riaprire la bocca",
+    "descrizione": "Intervento alle Molinette di Torino su un giovane lombardo: 'Caso delicato e complesso'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/una-mandibola-al-titanio-su-misura-18enne-puo-riaprire-la-bocca_c4f10bbd-ffc3-4a63-8508-ad1f0a4099f4.html",
+    "ora": "26/12 16:50",
+    "ts": 1798303854.0
    }
   ],
   "abruzzo": [
