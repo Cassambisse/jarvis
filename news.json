@@ -1,151 +1,158 @@
 {
- "aggiornato": "2026-12-27T10:59:45.938480+00:00",
+ "aggiornato": "2026-12-27T18:23:37.648813+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Lunedì il funerale di Riccardo Argint, ucciso con una coltellata",
-    "descrizione": "Secondo i primi risultati dell'autopsia colpito da un unico fendente violento",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lunedi-il-funerale-di-riccardo-argint-ucciso-con-una-coltellata_cc5614a1-a72c-4876-9131-1b7b7a45cc4d.html",
-    "ora": "27/12 10:52",
-    "ts": 1798368730.0
+    "titolo": "La piazza di Netanyahu infiamma Tel Aviv, scontri e feriti",
+    "descrizione": "Oltre 100 arresti, nel mirino delle violenze anche i giornalisti. Eisenkot: 'Linea dura'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_c24d74a9-c90b-48c3-bd76-483ca3b30b23.html",
+    "ora": "27/12 18:19",
+    "ts": 1798395557.0
    },
    {
-    "titolo": "Studente 19enne accoltellato a Termini, fermato anche un 21enne",
-    "descrizione": "I carabinieri avevano fermato due connazionali di 28 e 30 anni",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/studente-19enne-accoltellato-a-termini-fermato-anche-un-21enne_c181321e-9de5-4837-90dc-55482e2a8ef0.html",
-    "ora": "27/12 10:47",
-    "ts": 1798368477.0
+    "titolo": "Ucraina: Putin non ferma i raid ma evoca la pace, 'mi fido di Trump'",
+    "descrizione": "Ancora 13 morti, Kiev al buio. Paura in Polonia per un allarme aereo",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/ucraina-putin-prima-arriva-la-pace-meglio-e-mi-fido-di-trump_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
+    "ora": "27/12 18:17",
+    "ts": 1798395458.0
    },
    {
-    "titolo": "Morte avvelenate: Pietracatella ricorda le vittime ad un anno dalla scomparsa",
-    "descrizione": "Una messa in memoria di Sara e Antonella mentre proseguono le indagini",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morte-avvelenate-pietracatella-ricorda-le-vittime-a-un-anno-dalla-scomparsa_d8ef85a2-2dde-46d0-9c58-3c0573dc9a52.html",
-    "ora": "27/12 10:44",
-    "ts": 1798368264.0
-   },
-   {
-    "titolo": "Urne aperte in Serbia per eleggere il nuovo presidente, verso una nuova vittoria degli studenti",
-    "descrizione": "Ma il candidato Saičić teme una bassa affluenza dopo il boicottaggio di Vučić",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/la-serbia-elegge-il-nuovo-presidente-verso-una-nuova-vittoria-degli-studenti_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
-    "ora": "27/12 10:41",
-    "ts": 1798368101.0
-   },
-   {
-    "titolo": "L'Idf attacca il villaggio libanese di Nabi Sheet dopo l'ordine di evacuazione",
-    "descrizione": "Primo annuncio di questo genere da settembre e dopo l'uccisione di un alto comandante di Hezbollah",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/lidf-attacca-il-villaggio-libanese-di-nabi-sheet-dopo-lordine-di-evacuazione_266a494b-8069-4be1-922c-fb72a27750b9.html",
-    "ora": "27/12 10:36",
-    "ts": 1798367772.0
-   },
-   {
-    "titolo": "Zelensky: 'In 7 giorni oltre 2.800 droni, bombe e missili sull'Ucraina nonostante tregua'",
-    "descrizione": "'Quattro morti nei raid nella notte e stamattina. Ci aspettiamo una risposta dai partner'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/zelensky-in-7-giorni-oltre-2.800-droni-bombe-e-missili-sullucraina-nonostante-tregua_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
-    "ora": "27/12 10:19",
-    "ts": 1798366777.0
+    "titolo": "La manovra blindata all'esame della commissione Bilancio, al via i lavori",
+    "descrizione": "Alle 17 il termine per la presentazione degli emendamenti",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+    "ora": "27/12 17:44",
+    "ts": 1798393486.0
    },
    {
     "titolo": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
     "descrizione": "Nave avvistata al largo dell'isola. Il no Maga e il monito di Pechino. Diaz-Canel: 'Sarà l'inferno'. Il Congresso mette in guardia Trump su Cuba, 'non è una minaccia imminente'",
     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
-    "ora": "27/12 10:10",
-    "ts": 1798366213.0
+    "ora": "27/12 17:37",
+    "ts": 1798393025.0
    },
    {
-    "titolo": "L'esperto: \"Nel 2027 potremmo iniziare a perdere fiducia nel digitale\"",
-    "descrizione": "Curioni: \"Con l'IA ci viene chiesto di accordare alle tecnologie affidamento senza precedenti\"",
-    "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_93539ab8-552f-412f-a932-ccc7e14d84c7.html",
-    "ora": "27/12 09:18",
-    "ts": 1798363091.0
+    "titolo": "Lite in piazza fra giovani per la droga, gravissimo un 23enne",
+    "descrizione": "L'episodio nel cremonese. 15enne accoltellato a Forlì vicino alla pista di pattinaggio",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html",
+    "ora": "27/12 17:36",
+    "ts": 1798392988.0
    },
    {
-    "titolo": "Morto uno scialpinista travolto da una valanga in val d'Ultimo",
-    "descrizione": "Incidenti sulla Cima Gioveretto, decesso all'ospedale di Bolzano",
+    "titolo": "Un anno dal giallo della ricina, il paese ricorda Sara e Antonella",
+    "descrizione": "Dall'intossicazione all'avvelenamento, le indagini ancora senza un colpevole",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morte-avvelenate-pietracatella-ricorda-le-vittime-a-un-anno-dalla-scomparsa_d8ef85a2-2dde-46d0-9c58-3c0573dc9a52.html",
+    "ora": "27/12 16:45",
+    "ts": 1798389942.0
+   },
+   {
+    "titolo": "Malore sul motoscafo, 30enne muore in laguna a Venezia",
+    "descrizione": "L'incidente nella zona di San Giobbe, l'uomo sbalzato dall'imbarcazione",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/incidente-mortale-nella-laguna-di-venezia-barca-sequestrata_6585c6ab-e333-4d3b-bf4c-e37e443532d5.html",
+    "ora": "27/12 16:15",
+    "ts": 1798388100.0
+   },
+   {
+    "titolo": "Scialpinista muore travolto dalla valanga in val d'Ultimo",
+    "descrizione": "L'incidente sulla Cima Gioveretto, la vittima era una guida alpina esperta",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morto-uno-scialpinista-travolto-da-una-valanga-in-val-dultimo_01060c9c-dd7b-48b4-965b-65e8ed5ed259.html",
-    "ora": "27/12 08:55",
-    "ts": 1798361734.0
+    "ora": "27/12 15:40",
+    "ts": 1798386045.0
    },
    {
-    "titolo": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
-    "descrizione": "Focolaio esploso a maggio. Il conflitto nell'est del Paese ostacola i soccorsi",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/oltre-7mila-morti-per-lepidemia-di-ebola-nella-repubblica-democratica-del_f7d01ed3-dea0-4027-a477-af36b3af9bca.html",
-    "ora": "27/12 08:50",
-    "ts": 1798361431.0
+    "titolo": "In Serbia alle 12 crolla l'affluenza alle presidenziali rispetto alle politiche",
+    "descrizione": "Al 12% rispetto al 34% di ottobre, ong denuncia assenza scrutatori del partito di Vučić",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/la-serbia-elegge-il-nuovo-presidente-verso-una-nuova-vittoria-degli-studenti_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+    "ora": "27/12 15:36",
+    "ts": 1798385818.0
+   },
+   {
+    "titolo": "Atletica: muore al fronte campione ostacoli ucraino Viktor Solianov",
+    "descrizione": "L'annuncio della federatletica di Kiev: 'eroe caduto'",
+    "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/27/atletica-muore-al-fronte-campione-ostacoli-ucraino-viktor-solianov_0d9f493a-c294-4cc2-9815-392732f6ba1d.html",
+    "ora": "27/12 14:31",
+    "ts": 1798381875.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Lunedì il funerale di Riccardo Argint, ucciso con una coltellata",
-    "descrizione": "Secondo i primi risultati dell'autopsia colpito da un unico fendente violento",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lunedi-il-funerale-di-riccardo-argint-ucciso-con-una-coltellata_cc5614a1-a72c-4876-9131-1b7b7a45cc4d.html",
-    "ora": "27/12 10:52",
-    "ts": 1798368730.0
+    "titolo": "13enne perde una mano per un petardo, spunta la pista della baby gang",
+    "descrizione": "L'ordigno forse lanciato da alcuni coetanei. Consiglieri comunali: 'Il colpevole confessi'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/13enne-perde-una-mano-per-un-petardo-spunta-la-pista-della-baby_ba40cebc-9d10-4736-a2b0-f7e7cbb074e6.html",
+    "ora": "27/12 17:36",
+    "ts": 1798392993.0
    },
    {
-    "titolo": "Studente 19enne accoltellato a Termini, fermato anche un 21enne",
-    "descrizione": "I carabinieri avevano fermato due connazionali di 28 e 30 anni",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/studente-19enne-accoltellato-a-termini-fermato-anche-un-21enne_c181321e-9de5-4837-90dc-55482e2a8ef0.html",
-    "ora": "27/12 10:47",
-    "ts": 1798368477.0
+    "titolo": "Lite in piazza fra giovani per la droga, gravissimo un 23enne",
+    "descrizione": "L'episodio nel cremonese. 15enne accoltellato a Forlì vicino alla pista di pattinaggio",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html",
+    "ora": "27/12 17:36",
+    "ts": 1798392988.0
    },
    {
-    "titolo": "Morte avvelenate: Pietracatella ricorda le vittime ad un anno dalla scomparsa",
-    "descrizione": "Una messa in memoria di Sara e Antonella mentre proseguono le indagini",
+    "titolo": "A Milano il lavoro non sfama, dalla Caritas aiuti alimentari a 23 mila persone",
+    "descrizione": "Fanzago: 'Aumentano le richieste e diminuiscono le donazioni, ma la povertà non c'è solo a Natale'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/a-milano-il-lavoro-non-sfama-dalla-caritas-aiuti-alimentari-a-23-mila-persone_26629c6f-76de-4a64-8c39-df15a1fa1a21.html",
+    "ora": "27/12 17:16",
+    "ts": 1798391816.0
+   },
+   {
+    "titolo": "Precipita per 20 metri su sentiero nel Bellunese, morta un'escursionista",
+    "descrizione": "L'incidente forse risale a giorni fa, l'allarme nel pomeriggio di oggi",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/precipita-per-20-metri-su-sentiero-nel-bellunese-morta-unescursionista_a5b3d196-490f-45d9-8425-da8f3e5f27c7.html",
+    "ora": "27/12 16:55",
+    "ts": 1798390527.0
+   },
+   {
+    "titolo": "Un anno dal giallo della ricina, il paese ricorda Sara e Antonella",
+    "descrizione": "Dall'intossicazione all'avvelenamento, le indagini ancora senza un colpevole",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morte-avvelenate-pietracatella-ricorda-le-vittime-a-un-anno-dalla-scomparsa_d8ef85a2-2dde-46d0-9c58-3c0573dc9a52.html",
-    "ora": "27/12 10:44",
-    "ts": 1798368264.0
+    "ora": "27/12 16:45",
+    "ts": 1798389942.0
    },
    {
-    "titolo": "Nasconde zaino con la droga davanti alla caserma dei carabinieri, denunciato",
-    "descrizione": "Un 24enne era andato al Comando provinciale dell'Arma per fare una denuncia",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/nasconde-zaino-con-la-droga-davanti-alla-caserma-dei-carabinieri-denunciato_b65b591e-30c2-4af1-82a3-913f548de93b.html",
-    "ora": "27/12 09:49",
-    "ts": 1798364982.0
+    "titolo": "Malore sul motoscafo, 30enne muore in laguna a Venezia",
+    "descrizione": "L'incidente nella zona di San Giobbe, l'uomo sbalzato dall'imbarcazione",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/incidente-mortale-nella-laguna-di-venezia-barca-sequestrata_6585c6ab-e333-4d3b-bf4c-e37e443532d5.html",
+    "ora": "27/12 16:15",
+    "ts": 1798388100.0
    },
    {
-    "titolo": "Morto uno scialpinista travolto da una valanga in val d'Ultimo",
-    "descrizione": "Incidenti sulla Cima Gioveretto, decesso all'ospedale di Bolzano",
+    "titolo": "Calciatore assolto dall'accusa di violenza sessuale su 14enne",
+    "descrizione": "La Cassazione ribalta sentenza contro l'ex di Messina e Padova Carmine Catella",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/calciatore-assolto-in-cassazione-da-una-violenza-sessuale-su-una-minorenne_bbd968e6-c106-4b65-9969-842d2a2bf27f.html",
+    "ora": "27/12 16:10",
+    "ts": 1798387848.0
+   },
+   {
+    "titolo": "Incidente col parapendio, l'istruttore indagato per omicidio colposo",
+    "descrizione": "Per la morte di Camilla Leoni, sequestrato il parapendio",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/incidente-col-parapendio-listruttore-indagato-per-omicidio-colposo_878f70a1-cc1f-466a-8b69-4d19563c51cd.html",
+    "ora": "27/12 16:05",
+    "ts": 1798387559.0
+   },
+   {
+    "titolo": "Scialpinista muore travolto dalla valanga in val d'Ultimo",
+    "descrizione": "L'incidente sulla Cima Gioveretto, la vittima era una guida alpina esperta",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morto-uno-scialpinista-travolto-da-una-valanga-in-val-dultimo_01060c9c-dd7b-48b4-965b-65e8ed5ed259.html",
-    "ora": "27/12 08:55",
-    "ts": 1798361734.0
+    "ora": "27/12 15:40",
+    "ts": 1798386045.0
    },
    {
-    "titolo": "Nevicate record e caldo, sulle Alpi è allarme valanghe",
-    "descrizione": "Il rischio non ferma i turisti in Alto Adige. Spazzaneve investe un uomo a Campo Felice",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/nevicate-record-e-caldo-sulle-alpi-e-allarme-valanghe-_df7278f0-b9f8-452d-8762-4d6b9af6f4e0.html",
-    "ora": "27/12 08:54",
-    "ts": 1798361649.0
-   },
-   {
-    "titolo": "Studente 19enne accoltellato dal branco alla stazione Termini, fermate due persone dai carabinieri",
-    "descrizione": "Il giovane rapinato dell'orologio e del cellulare",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-accoltellato-dal-branco-alla-stazione-termini-fermate-due_766687a2-cc42-4194-9115-2901e1d70590.html",
-    "ora": "27/12 08:53",
-    "ts": 1798361587.0
-   },
-   {
-    "titolo": "Donazione multiorgano a Frosinone. Trapianti a Bergamo, Palermo e Roma",
-    "descrizione": "Arrivato allo Spaziani con un trauma da caduta. La moglie ha autorizzato il prelievo",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/donazione-multiorgano-a-frosinone.-trapianti-a-bergamo-palermo-e-roma_99c1b2eb-7c02-4246-ba1f-132928d9189c.html",
-    "ora": "27/12 08:51",
-    "ts": 1798361513.0
-   },
-   {
-    "titolo": "#AccadeOggi",
-    "descrizione": "I principali avvenimenti previsti per la giornata",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
-    "ora": "27/12 07:14",
-    "ts": 1798355662.0
-   },
-   {
-    "titolo": "Incidente nautico in laguna Venezia, muore un trentenne",
-    "descrizione": "Accertamenti per escludere altre persone coinvolte, fitta nebbia in zona",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/incidente-nautico-in-laguna-venezia-muore-un-trentenne_8e99a7dd-f755-4c5f-a7ef-813f77de7e5d.html",
-    "ora": "26/12 21:51",
-    "ts": 1798321892.0
+    "titolo": "Rapinano un 19enne, quattro ragazzini arrestati per rapina nel Comasco",
+    "descrizione": "Recuperato lo smart phone del giovane, i quattro in carcere a Milano",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/rapinano-un-19enne-quattro-ragazzini-arrestati-per-rapina-nel-comasco_d1e02970-5b68-458a-a03b-afecc3162e02.html",
+    "ora": "27/12 15:34",
+    "ts": 1798385688.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Prima un incidente in auto poi due aggressioni, 24enne bloccato nel Teramano",
+    "descrizione": "Il giovane è stato rintracciato nudo e in ipotermia in una scarpata",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/27/prima-un-incidente-in-auto-poi-due-aggressioni-24enne-bloccato-nel-teramano_bea9d106-0550-4b73-bc63-c31c9636d072.html",
+    "ora": "27/12 15:37",
+    "ts": 1798385829.0
+   },
    {
     "titolo": "Nuovo ospedale Teramo, ok all'unanimità del Niv al progetto",
     "descrizione": "Soddisfazione del dg Di Giosia, 'già disponibili 124 milioni'",
@@ -208,13 +215,6 @@
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/22/babbo-natale-in-autoscala-e-spiderman-dal-tetto-sorpresa-in-ospedale_4b758bf6-8675-4426-aa15-649ea16adcdd.html",
     "ora": "22/12 18:26",
     "ts": 1797964000.0
-   },
-   {
-    "titolo": "Marsilio, 12,6 milioni di euro per i servizi infanzia e anziani a Teramo",
-    "descrizione": "Inaugurata la scuola 'Gemma Marconi' e consegnati i lavori futura RSA con 40 posti letto",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/22/marsilio-126-milioni-di-euro-per-i-servizi-infanzia-e-anziani-a-teramo_f928c261-9688-4269-b52c-169c699d3512.html",
-    "ora": "22/12 14:52",
-    "ts": 1797951150.0
    }
   ]
  }
