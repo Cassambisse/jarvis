@@ -1,151 +1,179 @@
 {
- "aggiornato": "2026-12-28T12:53:15.494680+00:00",
+ "aggiornato": "2026-12-28T23:15:15.233096+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Ripartono i lavori in commissione al Senato, la manovra in aula alle 15",
-    "descrizione": "Domani attesa l'approvazione definitiva con la fiducia",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ripartono-i-lavori-in-commissione-al-senato-la-manovra-in-aula-alle-15_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html",
-    "ora": "28/12 12:47",
-    "ts": 1798462053.0
+    "titolo": "Ultima battaglia in Aula sulla manovra. Il governo pone la fiducia, le opposizioni all'attacco",
+    "descrizione": "Voto finale in Senato. Dalle 11 le dichiarazioni di voto in diretta tv, poi la chiama",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html",
+    "ora": "28/12 20:51",
+    "ts": 1798491107.0
    },
    {
-    "titolo": "Tajani: 'Non abbiamo bisogno di un'altra guerra, gli Usa fermino gli attacchi'",
-    "descrizione": "Il ministro: 'Circa 600 italiani vivono là, non abbiamo notizie preoccupanti per alcuno di loro'. Schlein e Conte: 'Il governo condanni'",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/tajani-convoca-una-riunione-su-cuba-schlein-il-governo-condanni-lattacco-usa_c7652dba-7837-4c32-802e-f72513026926.html",
-    "ora": "28/12 12:45",
-    "ts": 1798461912.0
+    "titolo": "La tela di Putin. Vede Fico e parla con Stubb, 'nostro il missile abbattuto'",
+    "descrizione": "'Possibili premesse per ripristinare i rapporti con l'Ue'. Sette morti nei raid russi",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/bombardato-un-ponte-autostradale-nella-regione-ucraina-di-kharkiv_3b1b0bdf-fefa-49bc-a6c5-68df66f0e7be.html",
+    "ora": "28/12 20:51",
+    "ts": 1798491069.0
+   },
+   {
+    "titolo": "Tennis: Musetti superlativo al Six Kings Slam, batte Alcaraz e vola in finale contro Djokovic",
+    "descrizione": "L'italiano vince 6-4, 7-5 con un break per set: 'La Davis mi ha dato tanta fiducia'. Il serbo ha superato in due set il n.1 del mondo Zverev",
+    "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-impresa-di-musetti-al-six-kings-slam-batte-alcaraz-ed-e-in-finale_160daab4-73d8-443d-8607-385b828ba633.html",
+    "ora": "28/12 20:33",
+    "ts": 1798490038.0
+   },
+   {
+    "titolo": "L'attacco Usa a Cuba, i danni a L'Avana e le reazioni",
+    "descrizione": "La festa a Miami, l'attesa sull'isola",
+    "link": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/28/lattacco-usa-a-cuba-i-danni-a-lavana-e-le-reazioni_c9d22534-3bf9-41e0-b627-23e9b687eb9a.html",
+    "ora": "28/12 20:32",
+    "ts": 1798489961.0
+   },
+   {
+    "titolo": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
+    "descrizione": "L'Agenzia Ue: 'Stop ai voli fino al 4 gennaio'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
+    "ora": "28/12 20:27",
+    "ts": 1798489647.0
+   },
+   {
+    "titolo": "Attacco Usa a Cuba, L'Avana piomba nel silenzio: 'Non sappiamo cosa ci accadrà'",
+    "descrizione": "Paura e rassegnazione di chi cerca di sopravvivere, senza acqua e tra le immondizie",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/attacco-usa-a-cuba-lavana-piomba-nel-silenzio-non-sappiamo-cosa_5909262f-4c3c-4a9b-a1fe-307ef6ecf005.html",
+    "ora": "28/12 20:05",
+    "ts": 1798488351.0
+   },
+   {
+    "titolo": "Donna uccisa in un b&b a Milano, fermato un amico",
+    "descrizione": "Vittima una 42enne dello Sri Lanka residente in Italia, sul corpo segni di percosse",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/donna-trovata-morta-in-un-b-a-milano-un-fermo-per-omicidio_0af15cd6-8a85-4978-a515-c343b54de7f4.html",
+    "ora": "28/12 19:55",
+    "ts": 1798487702.0
    },
    {
     "titolo": "Ecco chi comanda all'Avana: i pilastri del potere a Cuba",
     "descrizione": "Potere spartito tra i Castro e i vertici politico-militari, mentre la gente è stremata",
     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/ecco-chi-comanda-allavana-i-pilastri-del-potere-a-cuba_5660465d-0113-44ab-8a89-b6fd40b0555f.html",
-    "ora": "28/12 12:43",
-    "ts": 1798461800.0
+    "ora": "28/12 19:46",
+    "ts": 1798487208.0
    },
    {
-    "titolo": "E' morto Alessandro Falciai, trovate due lettere ai familiari in cui spiega il gesto",
-    "descrizione": "Per gli inquirenti non ci sono dubbi sul gesto volontario con cui si è tolto la vita",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html",
-    "ora": "28/12 12:33",
-    "ts": 1798461223.0
+    "titolo": "Il turismo a Cuba crollato del 90%, 20mila l'anno dall'Italia",
+    "descrizione": "Pileri (Fiavet), 'Due miei clienti ora a Varadero, vogliono continuare la vacanza'",
+    "link": "https://www.ansa.it/canale_viaggi/notizie/mondo/2026/12/28/il-turismo-a-cuba-crollato-del-90-20mila-lanno-dallitalia_adf836f7-b095-4b74-bb23-c502bd28cc4d.html",
+    "ora": "28/12 19:31",
+    "ts": 1798486301.0
    },
    {
-    "titolo": "L'attacco Usa a Cuba spinge il greggio e soprattutto il gas",
-    "descrizione": "Il petrolio Wti sopra gli 81 dollari, i future sul metano sopra i 65 euro",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lattacco-usa-a-cuba-spinge-il-greggio-e-soprattutto-il-gas_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html",
-    "ora": "28/12 12:18",
-    "ts": 1798460314.0
-   },
-   {
-    "titolo": "Violenze in Mozambico, decapitati 34 cristiani",
-    "descrizione": "Lo riferisce la fondazione pontificia Aiuto alla Chiesa che Soffre. Tajani: 'Attacco inaccettabile contro civili innocenti e contro la libertà religiosa'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/violenze-in-mozambico-decapitati-34-cristiani_a43ba857-b113-483c-a8f4-e901f510a35b.html",
-    "ora": "28/12 12:15",
-    "ts": 1798460136.0
-   },
-   {
-    "titolo": "Le famiglie italiane non saranno alla commemorazione di Crans-Montana",
-    "descrizione": "Hanno declinato l'invito del Cantone del Vallese alla cerimonia del primo gennaio: 'Vivremo nel riserbo e nell'intimità questo difficile periodo di ricordi e di dolore'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-famiglie-dei-sopravvissuti-al-rogo-di-crans-montana-anniversario-insieme-ma-lontani-dai_4e60372a-51d2-4895-8894-8be4392af1f3.html",
-    "ora": "28/12 11:48",
-    "ts": 1798458492.0
-   },
-   {
-    "titolo": "Cuba, l’isola che (manca poco) non c’è",
-    "descrizione": "",
-    "link": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/11/24/cuba-lisola-che-manca-poco-non-ce_04688075-5dd6-4e69-84f0-674adfd20ad7.html",
-    "ora": "28/12 11:35",
-    "ts": 1798457702.0
-   },
-   {
-    "titolo": "All'Italia l'ultima rata del Pnnr. Fitto: 'Un percorso importante per il Paese'",
-    "descrizione": "Bruxelles eroga 28,4 miliardi. 'Riforme e investimenti per la modernizzazione'",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html",
-    "ora": "28/12 11:28",
-    "ts": 1798457328.0
-   },
-   {
-    "titolo": "L’arte come strumento di pensiero. Il punto di vista di Luigi Fassi",
-    "descrizione": "",
-    "link": "https://www.ansa.it/sito/podcast/una_cura_per_arte/2026/12/28/larte-come-strumento-di-pensiero.-il-punto-di-vista-di-luigi-fassi_b271496f-8b60-4522-8ff6-0828ad5d71f9.html",
-    "ora": "28/12 11:02",
-    "ts": 1798455723.0
+    "titolo": "Quasi 80 le donne uccise in Italia nel 2026",
+    "descrizione": "Da Federica accoltellata ad Anguillara a Fatiha e sua madre, una catena di delitti",
+    "link": "https://www.ansa.it/donne/notizie/2026/12/28/quasi-80-le-donne-uccise-in-italia-nel-2026-_a896c0df-5db3-4544-bba2-d3f301d33acb.html",
+    "ora": "28/12 19:04",
+    "ts": 1798484641.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Medico cubano in Calabria, non vogliamo guerra ma cambiamento politico",
-    "descrizione": "",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/medico-cubano-in-calabria-non-vogliamo-guerra-ma-cambiamento-politico_4f82d194-8795-4adf-9c11-f1163ffad14f.html",
-    "ora": "28/12 12:47",
-    "ts": 1798462029.0
+    "titolo": "Un'anziana e la badante morte in casa, la 90enne aveva cuscino sul volto",
+    "descrizione": "E' successo a Castiglione del Lago, ipotesi omicidio-suicidio ma nessun punto fermo",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/unanziana-e-la-badante-trovate-morte-in-casa-tra-le-ipotesi-lomicidio-suicidio_d95ae3cb-c193-4dce-ab3e-6490cfa4a5b3.html",
+    "ora": "28/12 20:31",
+    "ts": 1798489863.0
    },
    {
-    "titolo": "Donna morta dopo una caduta dall'auto nel sud della Sardegna, attesa per l'autopsia",
-    "descrizione": "Proseguono le indagini dei carabinieri, sentito ma non indagato l'ex compagno",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/donna-morta-dopo-una-caduta-dallauto-nel-sud-della-sardegna_d4fe188c-f0cf-4625-bd66-92c433748b63.html",
-    "ora": "28/12 12:22",
-    "ts": 1798460551.0
-   },
-   {
-    "titolo": "Attesa dalla figlia a Trieste anziana sbaglia aereo e finisce a Parigi",
-    "descrizione": "L'80enne era partita da Atene e doveva arrivare a Venezia",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/attesa-dalla-figlia-a-trieste-anziana-sbaglia-aereo-e-finisce-a-parigi_df8cb8aa-bcd6-4885-a392-eebda3146097.html",
-    "ora": "28/12 12:19",
-    "ts": 1798460390.0
-   },
-   {
-    "titolo": "Morto Alessandro Falciai, trovate due lettere ai familiari in cui spiega gesto",
-    "descrizione": "Per gli inquirenti si tratta di una \"vicenda personale\". Disposta l'autopsia",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/morto-alessandro-falciai-trovate-due-lettere-ai-familiari-in-cui-spiega-gesto_aab407ed-29c1-4c9e-a409-cff87f645bc2.html",
-    "ora": "28/12 12:17",
-    "ts": 1798460224.0
-   },
-   {
-    "titolo": "Le famiglie italiane non saranno alla commemorazione di Crans-Montana",
-    "descrizione": "Hanno declinato l'invito del Cantone del Vallese alla cerimonia del primo gennaio: 'Vivremo nel riserbo e nell'intimità questo difficile periodo di ricordi e di dolore'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-famiglie-dei-sopravvissuti-al-rogo-di-crans-montana-anniversario-insieme-ma-lontani-dai_4e60372a-51d2-4895-8894-8be4392af1f3.html",
-    "ora": "28/12 11:48",
-    "ts": 1798458492.0
-   },
-   {
-    "titolo": "Donna trovata morta in un b&b a Milano, un fermo per omicidio",
-    "descrizione": "I carabinieri: 'Sul corpo segni di tumefazione, dall'uomo dichiarazioni contraddittorie'",
+    "titolo": "Donna uccisa in un b&b a Milano, fermato un amico",
+    "descrizione": "Vittima una 42enne dello Sri Lanka residente in Italia, sul corpo segni di percosse",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/donna-trovata-morta-in-un-b-a-milano-un-fermo-per-omicidio_0af15cd6-8a85-4978-a515-c343b54de7f4.html",
-    "ora": "28/12 10:28",
-    "ts": 1798453728.0
+    "ora": "28/12 19:55",
+    "ts": 1798487702.0
    },
    {
-    "titolo": "Oltre 171mila fuochi d'artificio sequestrati nel Foggiano, più di 50 kg di esplosivo",
-    "descrizione": "Operazione della guardia di finanza, quattro i denunciati",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/oltre-171mila-fuochi-dartificio-sequestrati-nel-foggiano-piu-di-50-kg-di-esplosivo_b7c172d8-0e04-4269-bf45-715c4f5b1e60.html",
-    "ora": "28/12 10:21",
-    "ts": 1798453270.0
+    "titolo": "Uccide la moglie e il pm lo ferma per omicidio: 'Non ci sono elementi per il femminicidio'",
+    "descrizione": "Gli inquirenti, 'tensioni e contrasti familiari'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/donna-trovata-morta-in-casa-a-torino-indagine-per-sospetto-femminicidio_d25a4b1c-1da4-4f63-8961-b4d211d7aab3.html",
+    "ora": "28/12 19:53",
+    "ts": 1798487617.0
    },
    {
-    "titolo": "Attentato a Ranucci, giudizio immediato per la banda",
-    "descrizione": "Udienza a Velletri il 16 febbraio",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/attentato-a-ranucci-giudizio-immediato-per-la-banda_64d61370-cfa3-45bb-964b-32b63bca5c94.html",
-    "ora": "28/12 10:13",
-    "ts": 1798452828.0
+    "titolo": "Mobilitazioni in tutta Italia per Cuba. 'Yankee go home'",
+    "descrizione": "A Firenze tensioni con esponenti Pd. Il 9 gennaio manifestazione nazionale. Parte Flotilla",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-piazze-italiane-si-mobilitano-per-cuba.-tensioni-a-firenze-contestata-la-delegazione-pd_21be016d-9556-4165-a012-729748968bf2.html",
+    "ora": "28/12 19:50",
+    "ts": 1798487437.0
    },
    {
-    "titolo": "Tempo stabile fino metà settimana, poi fine anno con la pioggia",
-    "descrizione": "Dal 30 dicembre previste anche nevicate su Alpi e Prealpi",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/tempo-stabile-fino-meta-settimana-poi-fine-anno-con-la-pioggia_eb57ac24-c6ab-4d38-b057-39ab02f24023.html",
-    "ora": "28/12 10:02",
-    "ts": 1798452147.0
+    "titolo": "Anziana morta con badante, aveva cuscino sul volto",
+    "descrizione": "Varie ipotesi al vaglio, nella casa nessuna evidenza considerata definitiva",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/anziana-morta-con-badante-aveva-cuscino-sul-volto_53fe0f75-9467-43b4-9244-8a8ec7910e68.html",
+    "ora": "28/12 19:40",
+    "ts": 1798486800.0
    },
    {
-    "titolo": "Antigone, a Regina Coeli il 75/o suicidio in carcere del 2026",
-    "descrizione": "'E' uno degli istituti più sovraffollati d'Italia'",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/antigone-a-regina-coeli-il-75o-suicidio-in-carcere-del-2026_18a4ec66-532f-4d51-ab04-fe851e117719.html",
-    "ora": "28/12 09:57",
-    "ts": 1798451868.0
+    "titolo": "Un italiano a Cuba: 'Gli attacchi hanno rotto una finta normalità'",
+    "descrizione": "Boriglione (Arcs) all'ANSA: 'Totale incertezza da mesi, ora siamo più preoccupati'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/un-italiano-a-cuba-totale-incertezza-da-mesi-ora-piu-preoccupati_565901d1-9443-4f39-9192-d8ef48f6a217.html",
+    "ora": "28/12 18:56",
+    "ts": 1798484181.0
+   },
+   {
+    "titolo": "L'addio commosso a Riccardo Argint, il padre: 'Perdonami, dovevo dirti dei no'",
+    "descrizione": "Chiesa gremita ai funerali del 16enne accoltellato l'8 dicembre",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/i-funerali-di-riccardo-argint-il-padre-perdonami-nellultimo-anno-non-sono-stato_0388090b-ef6b-468d-b27c-585d1b6999d3.html",
+    "ora": "28/12 18:50",
+    "ts": 1798483836.0
+   },
+   {
+    "titolo": "In Calabria 320 medici cubani: 'Non vogliamo la guerra'",
+    "descrizione": "C'è chi chiede un cambio politico e chi condanna gli Usa. Occhiuto: Pronti a ricongiungimenti",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/medico-cubano-in-calabria-non-vogliamo-guerra-ma-cambiamento-politico_4f82d194-8795-4adf-9c11-f1163ffad14f.html",
+    "ora": "28/12 18:37",
+    "ts": 1798483079.0
+   },
+   {
+    "titolo": "Un anno fa la strage di Crans, dalla maxi-perizia attesi nuovi dettagli",
+    "descrizione": "Il primo gennaio prevista commemorazione ufficiale, ma le famiglie italiane non ci saranno",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-famiglie-dei-sopravvissuti-al-rogo-di-crans-montana-anniversario-insieme-ma-lontani-dai_4e60372a-51d2-4895-8894-8be4392af1f3.html",
+    "ora": "28/12 18:32",
+    "ts": 1798482760.0
+   },
+   {
+    "titolo": "La partita dei risarcimenti per Crans, stime fino a un miliardo",
+    "descrizione": "Ma potrebbero mancare i soldi. Ancora incerta la possibilità di un accordo stragiudiziale",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/la-partita-dei-risarcimenti-per-crans-stime-fino-a-un-miliardo_e9f953c7-dc9e-4419-b6a7-2ed65ca85dbb.html",
+    "ora": "28/12 18:13",
+    "ts": 1798481586.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Supercoppa basket donne, Panthers Roseto escono in semifinale contro Schio",
+    "descrizione": "Sconfitta netta, 61-94, per la storica apparizione nella competizione",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/28/supercoppa-basket-donne-panthers-roseto-escono-in-semifinale-contro-schio_f5b443a8-346a-4d39-b8f7-27ccb121585c.html",
+    "ora": "28/12 21:12",
+    "ts": 1798492340.0
+   },
+   {
+    "titolo": "Investito da un'auto nel Teramano, muore anziano",
+    "descrizione": "La vittima aveva 84 anni, chiusa la statale 259",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/28/investito-da-unauto-nel-teramano-muore-anziano_7032ccd3-0fb0-47e7-af49-7dea90b118ea.html",
+    "ora": "28/12 21:12",
+    "ts": 1798492327.0
+   },
+   {
+    "titolo": "Teramo Ambiente, nel 2027 più riuso e stop agli abbandoni",
+    "descrizione": "Presentati il calendario, la campagna 'Ogni cosa al suo posto' e il Centro del Riuso",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/28/teramo-ambiente-nel-2027-piu-riuso-e-stop-agli-abbandoni_3bb25ea9-2c46-491e-8f38-53e80bb0713f.html",
+    "ora": "28/12 17:26",
+    "ts": 1798478804.0
+   },
+   {
+    "titolo": "Cuba, domani presìdi di solidarietà all'Aquila e a Teramo",
+    "descrizione": "Nel capoluogo mobilitazione di 17 sigle tra associazioni, sindacati e partiti",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/28/cuba-domani-presidi-di-solidarieta-allaquila-e-a-teramo_2d040089-c6a0-4a0a-811c-2b0009662310.html",
+    "ora": "28/12 16:51",
+    "ts": 1798476660.0
+   },
    {
     "titolo": "Prima un incidente in auto poi due aggressioni, 24enne bloccato nel Teramano",
     "descrizione": "Il giovane è stato rintracciato nudo e in ipotermia in una scarpata",
@@ -161,60 +189,32 @@
     "ts": 1798132229.0
    },
    {
-    "titolo": "Toppetti (FnV) 'nessuna donna deve morire per la libertà di scegliere'",
-    "descrizione": "Coordinatrice provinciale Pescara 'servono legalità, tutela delle donne e remigrazione'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/23/toppetti-fnv-nessuna-donna-deve-morire-per-la-liberta-di-scegliere_30633c47-3069-4265-8e1f-586a9354951b.html",
-    "ora": "23/12 22:08",
-    "ts": 1798063734.0
+    "titolo": "Consiglio Abruzzo: ok Defr, si va a oltranza su bilancio e finanziaria",
+    "descrizione": "Centrodestra vuole chiudere, campo largo presenta 700 emendamenti",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/28/consiglio-abruzzo-ok-defr-si-va-a-oltranza-su-bilancio-e-finanziaria_822b1160-d6f7-4f8d-9c55-87f21a89e81b.html",
+    "ora": "28/12 21:47",
+    "ts": 1798494469.0
    },
    {
-    "titolo": "Duplice femminicidio: Bignami (FdI), piena luce su verità e matrice di sopraffazione",
-    "descrizione": "",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/23/duplice-femminicidio-bignami-fdi-piena-luce-su-verita-e-matrice-di-sopraffazione_9bdbd6bf-1ce8-4fe5-a4d8-6b08c4145b16.html",
-    "ora": "23/12 22:06",
-    "ts": 1798063587.0
+    "titolo": "Cuba, sei presìdi in Abruzzo e Molise contro l'attacco Usa",
+    "descrizione": "Cgil, 'il governo condanni l'aggressione e chieda lo stop alle ostilità'",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/28/cuba-sei-presidi-in-abruzzo-e-molise-contro-lattacco-usa_37a5c839-72e9-46e5-b282-23316bd43a3d.html",
+    "ora": "28/12 21:12",
+    "ts": 1798492377.0
    },
    {
-    "titolo": "Famiglia nel bosco, Cantelmi 'sconcerto per rimodulazione weekend a casa'",
-    "descrizione": "Lo psichiatra 'ignorata relazione della Neuropsichiatria su necessità ricongiungimento'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/23/famiglia-nel-bosco-cantelmi-sconcerto-per-rimodulazione-weekend-a-casa_e144fee7-8238-4588-a8d3-d35db3d7cb39.html",
-    "ora": "23/12 18:47",
-    "ts": 1798051651.0
+    "titolo": "Cervelli in fuga dall'Abruzzo, a Pescara il corteo delle valigie",
+    "descrizione": "Hanno sfilato 35 persone, tra studenti e lavoratori fuori sede rientrati per le feste",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/28/cervelli-in-fuga-dallabruzzo-a-pescara-il-corteo-delle-valigie_df2e746a-5177-4e69-bb45-a293e1e000ae.html",
+    "ora": "28/12 17:27",
+    "ts": 1798478830.0
    },
    {
-    "titolo": "Carcere di Teramo, intercettato drone con 800 grammi di droga",
-    "descrizione": "La Polizia Penitenziaria recupera un involucro sganciato vicino alle finestre di una cella",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/23/carcere-di-teramo-intercettato-drone-con-800-grammi-di-droga_9e26f566-85eb-4ce3-a490-acd8e655ca46.html",
-    "ora": "23/12 12:32",
-    "ts": 1798029131.0
-   },
-   {
-    "titolo": "All'Aquila presenze in crescita del 45,2% già prima della Capitale cultura",
-    "descrizione": "Unico Comune non costiero tra i primi dieci d'Abruzzo per pernottamenti",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/28/allaquila-presenze-in-crescita-del-452-gia-prima-della-capitale-cultura_f08318ae-ae90-416f-a438-6c6f186d3e07.html",
-    "ora": "28/12 12:15",
-    "ts": 1798460152.0
-   },
-   {
-    "titolo": "'Fatiha uccisa con accanimento', resta in carcere il femminicida",
-    "descrizione": "Gip, 'voleva assoggettare la figlia in quanto donna'. Il 30 autopsia sulla madre",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/26/duplice-femminicidio-convalidato-larresto-del-49enne_76c79b70-ec9b-4cb2-a216-29b4d5e28528.html",
-    "ora": "27/12 15:29",
-    "ts": 1798385370.0
-   },
-   {
-    "titolo": "'Partire sia una scelta', a Bari corteo dei fuorisede contro la fuga dei cervelli",
-    "descrizione": "Circa un centinaio per le vie del centro, 'nel 2025 via dalla Puglia 9.396 giovani'",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/27/partire-sia-una-scelta-a-bari-corteo-dei-fuorisede-contro-la-fuga_601556f7-81fb-459f-ac87-047deef4e475.html",
-    "ora": "27/12 14:38",
-    "ts": 1798382294.0
-   },
-   {
-    "titolo": "Duplice femminicidio, 'Fatiha colpita con accanimento'",
-    "descrizione": "Eseguita l'autopsia, la 22enne morta per shock emorragico, più di 6 coltellate",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/26/duplice-femminicidio-fatiha-colpita-con-accanimento_66e4967e-ff90-46d6-aa9c-8bd2786f41b6.html",
-    "ora": "26/12 16:13",
-    "ts": 1798301619.0
+    "titolo": "Pd, '45 milioni di tasse da restituire, tagli ai servizi e sanità in rosso'",
+    "descrizione": "Attacco a Marsilio su bilancio 'meno risorse a trasporti, turismo, agricoltura e ricerca'",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/28/pd-45-milioni-di-tasse-da-restituire-tagli-ai-servizi-e-sanita-in-rosso_c3cb59fa-6a96-4a56-924e-6c689d976935.html",
+    "ora": "28/12 17:27",
+    "ts": 1798478820.0
    }
   ]
  }
