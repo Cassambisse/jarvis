@@ -1,151 +1,158 @@
 {
- "aggiornato": "2026-12-31T11:59:34.044067+00:00",
+ "aggiornato": "2026-12-31T20:26:52.147803+00:00",
  "sezioni": {
   "prime": [
    {
-    "titolo": "Tensioni a Bologna durante lo sgombero di un rave party",
-    "descrizione": "Alla ex caserma Stamoto, lanciate bombe carta contro la polizia",
+    "titolo": "Mattarella: 'Ordine internazionale in frantumi, i più forti non si spartiscano i Continenti'",
+    "descrizione": "'Non dimentichiamo chi soffre, chi è solo, chi non può festeggiare'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
+    "ora": "31/12 20:25",
+    "ts": 1798748724.0
+   },
+   {
+    "titolo": "Kiev, tre morti e 11 feriti in violazioni della tregua da parte dei russi",
+    "descrizione": "Le forze armate ucraine riportano di diversi attacchi con droni e artiglieria",
+    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+    "ora": "31/12 20:18",
+    "ts": 1798748333.0
+   },
+   {
+    "titolo": "Trump: 'Lavoriamo all'evacuazione degli americani da Cuba'",
+    "descrizione": "Gli 007 Usa non hanno riscontrato la presenza dei missili citati da Trump. Avvistati veicoli militari armati e soldati a L'Avana",
+    "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+    "ora": "31/12 19:53",
+    "ts": 1798746784.0
+   },
+   {
+    "titolo": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
+    "descrizione": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale. Il capo dei pompieri si dimette in polemica con il Comune",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
+    "ora": "31/12 19:24",
+    "ts": 1798745079.0
+   },
+   {
+    "titolo": "Trump ad Axios: 'Non abbiamo ancora deciso su nuovi attacchi all'Iran'",
+    "descrizione": "All'indomani dell'incontro con i principali consiglieri per la sicurezza nazionale",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/trump-ad-axios-non-abbiamo-ancora-deciso-su-nuovi-attacchi-alliran_0162d42d-82d2-4769-a06f-3cf8317ef622.html",
+    "ora": "31/12 18:59",
+    "ts": 1798743547.0
+   },
+   {
+    "titolo": "Avvocato americano cita in giudizio Bocelli dopo un furto subito nella sua villa in affitto",
+    "descrizione": "Sottratti oltre mezzo milione di euro, sei orologi di pregio, tre borse e denaro contante",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/avvocato-americano-cita-in-giudizio-bocelli-dopo-un-furto-subito-nella-sua_fab0fe69-f7b9-4151-b670-957a480ce930.html",
+    "ora": "31/12 18:54",
+    "ts": 1798743252.0
+   },
+   {
+    "titolo": "Capodanno, un 15enne ferito gravemente a una mano da un petardo a Genova",
+    "descrizione": "Nel Napoletano sequestrate 300 'bombe 100', a Milano 43 chili di botti in un ristorante",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/capodanno-un-15enne-ferito-gravemente-a-una-mano-da-un-petardo-a-genova_741bce7f-4a7d-42f9-857e-6d1021729b49.html",
+    "ora": "31/12 18:05",
+    "ts": 1798740332.0
+   },
+   {
+    "titolo": "Il Papa: 'Guardiamo il mondo dal basso, con gli occhi di chi soffre'",
+    "descrizione": "Leone XIV prega per Roma: 'Possiamo diventare tessitori di speranza'. A San Pietro anche il sindaco Gualtieri",
+    "link": "https://www.ansa.it/vaticano/notizie/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_1d8d7ce4-95e2-4c32-b427-996c774c5aad.html",
+    "ora": "31/12 17:49",
+    "ts": 1798739346.0
+   },
+   {
+    "titolo": "Tensioni a Bologna durante lo sgombero di un rave party, circa 200 identificati e 26 agenti feriti",
+    "descrizione": "La polizia entra nell'area dell'ex caserma Stamoto, utilizzati lacrimogeni e idrante. All'interno restano centinaia di persone",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/tensioni-a-bologna-durante-lo-sgombero-di-un-rave-party_5f988b57-f5fc-459e-94e4-50f591aa22d5.html",
-    "ora": "31/12 11:51",
-    "ts": 1798717883.0
-   },
-   {
-    "titolo": "Da Meloni a Federica Brignone, le donne protagoniste del 2026",
-    "descrizione": "Tra geopolitica e sport, le conquiste sotto i riflettori",
-    "link": "https://www.ansa.it/donne/notizie/2026/12/30/tra-geopolitica-e-sport-le-donne-protagoniste-del-2026_7efe6d70-9bac-4128-b0ec-638ff4a4fe29.html",
-    "ora": "31/12 11:50",
-    "ts": 1798717812.0
-   },
-   {
-    "titolo": "'Trump sta valutando una nuova ondata di attacchi contro l'Iran'. Araghchi: 'Pronti alla guerra'",
-    "descrizione": "Teheran afferma che 13 navi hanno urtato mine vicino a Hormuz nelle ultime due notti",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/liran-afferma-che-13-navi-hanno-urtato-mine-vicino-a-hormuz-nelle_0162d42d-82d2-4769-a06f-3cf8317ef622.html",
-    "ora": "31/12 11:36",
-    "ts": 1798717003.0
-   },
-   {
-    "titolo": "La Route 66 diventa patrimonio storico negli Usa",
-    "descrizione": "Trump firma la legge. Da Chicago a Santa Monica, il simbolo del sogno americano",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/la-route-66-diventa-patrimonio-storico-negli-usa_5b4df820-0fd0-438c-9384-2204c3ca4f67.html",
-    "ora": "31/12 11:25",
-    "ts": 1798716315.0
-   },
-   {
-    "titolo": "Intrappolato con il braccio nel tombino, liberato dai pompieri",
-    "descrizione": "Il 22enne a Verona stava cercando di recuperare le chiavi che gli erano cadute",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/intrappolato-con-il-braccio-nel-tombino-liberato-dai-pompieri_a370f8f5-1781-447f-ae67-0732e3dc8eae.html",
-    "ora": "31/12 11:20",
-    "ts": 1798716040.0
+    "ora": "31/12 17:47",
+    "ts": 1798739265.0
    },
    {
     "titolo": "Valanga su un villaggio nel Kashmir in India, 28 morti e 60 dispersi",
     "descrizione": "Al momento si ha notizia di 28 persone decedute e 63 disperse.",
     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html",
-    "ora": "31/12 11:09",
-    "ts": 1798715398.0
-   },
-   {
-    "titolo": "Entra in vigore la tregua, Mosca denuncia violazioni ucraine",
-    "descrizione": "'Tredici attacchi con artiglieria e mortai. Ma generale diminuzione degli scontri'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/mosca-denuncia-sporadiche-violazioni-ucraine-del-cessate-il-fuoco_4f7aff4a-8e82-4ec0-a8ca-fdc1c1485834.html",
-    "ora": "31/12 10:54",
-    "ts": 1798714491.0
-   },
-   {
-    "titolo": "Il mondo entra nel 2027, nell'atollo di Kiritimati è già scattata la mezzanotte",
-    "descrizione": "E' 13 ore più avanti rispetto all'Italia",
-    "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/il-mondo-entra-nel-2027-nellatollo-di-kiritimati-gia-scattata-la-mezzanotte_3e711bbe-d6ed-452d-91a6-2ab9bab62a91.html",
-    "ora": "31/12 10:47",
-    "ts": 1798714060.0
-   },
-   {
-    "titolo": "Mattarella: 'Stagione difficile, ritrovare la fiducia e ricercare la pace'",
-    "descrizione": "Preoccupazione per le violazioni internazionali. Nel discorso nessuna invasione di campo",
-    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
-    "ora": "31/12 10:34",
-    "ts": 1798713291.0
-   },
-   {
-    "titolo": "L'allarme da Anthropic: 'Abbiamo impedito un attacco hacker'",
-    "descrizione": "Lo annuncia il ceo Dario Amodei",
-    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/lallarme-da-anthropic-abbiamo-impedito-un-attacco-hacker_29e0d73e-e7c4-49af-8eea-7bb4ecb988a9.html",
-    "ora": "31/12 10:32",
-    "ts": 1798713155.0
+    "ora": "31/12 16:55",
+    "ts": 1798736124.0
    }
   ],
   "cronaca": [
    {
-    "titolo": "Tensioni a Bologna durante lo sgombero di un rave party",
-    "descrizione": "Alla ex caserma Stamoto, lanciate bombe carta contro la polizia",
+    "titolo": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
+    "descrizione": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale. Il capo dei pompieri si dimette in polemica con il Comune",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
+    "ora": "31/12 19:24",
+    "ts": 1798745079.0
+   },
+   {
+    "titolo": "Avvocato americano cita in giudizio Bocelli dopo un furto subito nella sua villa in affitto",
+    "descrizione": "Sottratti oltre mezzo milione di euro, sei orologi di pregio, tre borse e denaro contante",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/avvocato-americano-cita-in-giudizio-bocelli-dopo-un-furto-subito-nella-sua_fab0fe69-f7b9-4151-b670-957a480ce930.html",
+    "ora": "31/12 18:54",
+    "ts": 1798743252.0
+   },
+   {
+    "titolo": "Capodanno, un 15enne ferito gravemente a una mano da un petardo a Genova",
+    "descrizione": "Nel Napoletano sequestrate 300 'bombe 100', a Milano 43 chili di botti in un ristorante",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/capodanno-un-15enne-ferito-gravemente-a-una-mano-da-un-petardo-a-genova_741bce7f-4a7d-42f9-857e-6d1021729b49.html",
+    "ora": "31/12 18:05",
+    "ts": 1798740332.0
+   },
+   {
+    "titolo": "Alta Velocità Roma-Napoli, la circolazione dei treni è tornata regolare",
+    "descrizione": "Rfi: 'Dalle 14.10 terminati i rallentamenti per la presenza di persone vicino a binari'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/disagi-sullalta-velocita-roma-napoli-ritardi-fino-a-70-minuti_43f8803d-c21e-44d4-a45d-292dc923ab37.html",
+    "ora": "31/12 18:03",
+    "ts": 1798740236.0
+   },
+   {
+    "titolo": "#AccadeOggi",
+    "descrizione": "I principali avvenimenti previsti per la giornata",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
+    "ora": "31/12 17:52",
+    "ts": 1798739549.0
+   },
+   {
+    "titolo": "Tensioni a Bologna durante lo sgombero di un rave party, circa 200 identificati e 26 agenti feriti",
+    "descrizione": "La polizia entra nell'area dell'ex caserma Stamoto, utilizzati lacrimogeni e idrante. All'interno restano centinaia di persone",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/tensioni-a-bologna-durante-lo-sgombero-di-un-rave-party_5f988b57-f5fc-459e-94e4-50f591aa22d5.html",
-    "ora": "31/12 11:51",
-    "ts": 1798717883.0
+    "ora": "31/12 17:47",
+    "ts": 1798739265.0
    },
    {
-    "titolo": "Intrappolato con il braccio nel tombino, liberato dai pompieri",
-    "descrizione": "Il 22enne a Verona stava cercando di recuperare le chiavi che gli erano cadute",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/intrappolato-con-il-braccio-nel-tombino-liberato-dai-pompieri_a370f8f5-1781-447f-ae67-0732e3dc8eae.html",
-    "ora": "31/12 11:20",
-    "ts": 1798716040.0
+    "titolo": "Crans-Montana, un sopravvissuto: 'Attratto dalle fiamme non ho visto il pericolo'",
+    "descrizione": "A un anno dalla tragedia Bachar Fleury racconta su Instagram l'incubo del Constellation",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-un-sopravvissuto-attratto-dalle-fiamme-non-ho-visto-il-pericolo_f10353e7-8a9d-4d71-85b7-ebc8c66038a3.html",
+    "ora": "31/12 17:01",
+    "ts": 1798736517.0
    },
    {
-    "titolo": "Inchiesta sanità a Catania: legale, archiviazione per l'avvocato Di Rosa",
-    "descrizione": "Accolta la richiesta del pm di archiviazione anche per altri 11",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/inchiesta-sanita-a-catania-legale-archiviazione-per-lavvocato-di-rosa_31546412-5396-4e31-8a70-132144bac907.html",
-    "ora": "31/12 11:04",
-    "ts": 1798715088.0
+    "titolo": "Il Papa, 'guardiamo il mondo dal basso, con gli occhi di chi soffre'",
+    "descrizione": "Leone XIV prega per Roma, '\"possiamo diventare tessitori di speranza\"",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_5bce1932-3715-4d6f-b1e7-13240c2be9da.html",
+    "ora": "31/12 16:42",
+    "ts": 1798735339.0
    },
    {
-    "titolo": "Arrestato l'uomo che ha tentato di dare fuoco a un poliziotto a Catania",
-    "descrizione": "È un 46enne più volte sanzionato per avere svolto l'attività di parcheggiatore abusivo",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/arrestato-luomo-che-ha-tentato-di-dare-fuoco-a-un-poliziotto-a-catania_943f02f0-9048-4341-a1be-13a625b97b4d.html",
-    "ora": "31/12 09:46",
-    "ts": 1798710365.0
+    "titolo": "Bambino cade dalla seggiovia a Roccaraso, trasportato in ospedale",
+    "descrizione": "L'incidente nella stazione sciistica dell'Aremogna. In elisoccorso con traumi alle gambe",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/bambino-cade-dalla-seggiovia-a-roccaraso-trasportato-in-ospedale_df822543-33c9-4863-b91e-af29f84434d3.html",
+    "ora": "31/12 15:54",
+    "ts": 1798732471.0
    },
    {
-    "titolo": "Capodanno con freddo, nevicate sulle Alpi",
-    "descrizione": "Per l'arrivo di una nuova perturbazione",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/capodanno-con-freddo-nevicate-sulle-alpi_de66abee-c78f-4232-9c86-0311cbc5c1f4.html",
-    "ora": "31/12 09:43",
-    "ts": 1798710196.0
-   },
-   {
-    "titolo": "Uomo trovato morto in strada a Firenze, per la polizia potrebbe essere un omicidio",
-    "descrizione": "Vittima era in strada, indaga la polizia",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/uomo-trovato-morto-a-firenze-ipotesi-omicidio_3bc43ab1-7c29-45d9-8c29-5b8955e6b2f3.html",
-    "ora": "31/12 09:42",
-    "ts": 1798710159.0
-   },
-   {
-    "titolo": "Italiano 32enne muore a Berlino dopo gli spari della polizia",
-    "descrizione": "'Brandiva un coltello rifiutandosi di gettarlo'. L'uomo era bergamasco",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/italiano-32enne-muore-a-berlino-dopo-gli-spari-della-polizia_062fcac2-52bf-4fbc-93f6-7b50b52ccf25.html",
-    "ora": "31/12 09:09",
-    "ts": 1798708145.0
-   },
-   {
-    "titolo": "Capodanno, sequestrate 300 'bombe 100' in un garage nel Napoletano",
-    "descrizione": "Scovati dai carabinieri tra città e provincia 668 botti illegali, un arresto e 3 denunce",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/capodanno-sequestrate-300-bombe-100-in-un-garage-nel-napoletano_741bce7f-4a7d-42f9-857e-6d1021729b49.html",
-    "ora": "31/12 09:00",
-    "ts": 1798707631.0
-   },
-   {
-    "titolo": "Bologna: Lethicia Willians uccisa a botte e bruciata, indagato il proprietario di casa",
-    "descrizione": "Lo strazio della famiglia in Brasile. Le indagini sulla prostituzione",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/giovane-uccisa-a-bologna-probabilmente-e-stata-picchiata-a-morte_05b6a238-7cfc-4d1b-93d0-c466c0c3afc8.html",
-    "ora": "31/12 08:20",
-    "ts": 1798705253.0
-   },
-   {
-    "titolo": "Il Comune Crans-Montana oggi rimuoverà il telo bianco davanti a memoriale",
-    "descrizione": "Dopo le proteste dei genitori delle vittime, sarà sostituito con delle barriere di dimensioni ridotte",
-    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/il-comune-crans-montana-oggi-rimuovera-il-telo-bianco-davanti-a-memoriale_b77fb1c6-d14f-4631-830c-8792b43a3626.html",
-    "ora": "31/12 08:17",
-    "ts": 1798705055.0
+    "titolo": "Famiglia del bosco, legale chiede l'immediato ricongiungimento",
+    "descrizione": "Reclamo in Corte Appello per tutelare serenità dei bimbi come indicato da Neuropsichiatria",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/famiglia-del-bosco-legale-chiede-limmediato-ricongiungimento_7aa65e1b-ef3c-42a1-9210-cb432bd6e6d0.html",
+    "ora": "31/12 15:49",
+    "ts": 1798732167.0
    }
   ],
   "abruzzo": [
+   {
+    "titolo": "Famiglia del bosco, legale chiede l'immediato ricongiungimento",
+    "descrizione": "Reclamo in Corte Appello per tutelare serenità dei bimbi come indicato da Neuropsichiatria",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/31/famiglia-del-bosco-legale-chiede-limmediato-ricongiungimento_8d78e2b7-00cb-4256-bf4b-5676070115d1.html",
+    "ora": "31/12 16:03",
+    "ts": 1798733006.0
+   },
    {
     "titolo": "Teramo-Mare, ricorso al Tar sul quarto lotto: associazioni contro il decreto Via",
     "descrizione": "ForumAmbientalista e Osservatorio Val Tordino impugnano l'ok del Ministero dell'Ambiente",
@@ -196,25 +203,18 @@
     "ts": 1798385829.0
    },
    {
-    "titolo": "Ivan Graziani, 30 anni senza il talento incompreso del rock",
-    "descrizione": "Morto il 1 gennaio 1997 a 51 anni, i testi e le note in filodiffusione per ricordarlo",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/31/ivan-graziani-30-anni-senza-il-talento-incompreso-del-rock_01ed0e05-0eaf-4f3b-91e9-94956cf34cfa.html",
-    "ora": "31/12 11:33",
-    "ts": 1798716783.0
-   },
-   {
-    "titolo": "Comune L'Aquila, si dimette l'assessore Colonna, da domani passa a Fi",
-    "descrizione": "\"Sono un uomo coerente e cambiando partito vado via. Grazie a Biondi e FdI\"",
-    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/31/comune-laquila-si-mette-lassessore-colonna-da-domani-passa-a-fi_d580d239-08a0-45a5-88b0-d263cbfcde09.html",
-    "ora": "31/12 11:24",
-    "ts": 1798716276.0
+    "titolo": "Bambino cade dalla seggiovia a Roccaraso, trasportato in ospedale",
+    "descrizione": "L'incidente nella stazione sciistica dell'Aremogna. In elisoccorso con traumi alle gambe",
+    "link": "https://www.ansa.it/abruzzo/notizie/2026/12/31/bambino-cade-dalla-seggiovia-a-roccaraso-trasportato-in-ospedale_24e9b715-7f13-469c-bdb0-1f6fcec8c0b9.html",
+    "ora": "31/12 16:10",
+    "ts": 1798733404.0
    },
    {
     "titolo": "Comune Chieti, ecco il progetto di recupero della sede storica",
     "descrizione": "Previsto investimento di 7 milioni di euro",
     "link": "https://www.ansa.it/abruzzo/notizie/2026/12/31/comune-chieti-ecco-il-progetto-di-recupero-della-sede-storica_f065f425-67fc-4178-b224-3f18731e3833.html",
-    "ora": "31/12 10:23",
-    "ts": 1798712606.0
+    "ora": "31/12 13:15",
+    "ts": 1798722902.0
    }
   ]
  }
